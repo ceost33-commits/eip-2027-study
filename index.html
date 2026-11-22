@@ -1,0 +1,1159 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#4f46e5">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="format-detection" content="telephone=no">
+<title>정처기 필기 30일 합격 · 2027 1회 대비</title>
+<meta name="description" content="정보처리기사 필기 30일 합격 패키지. 2027년 신규 출제기준 4과목 80문항 기준 로드맵·암기노트·실전 CBT·오답노트를 오프라인 단일 파일로.">
+<style>
+:root{
+  --bg:#f2f4f9;
+  --bg2:#e9edf7;
+  --card:#ffffff;
+  --card-soft:#f7f8fc;
+  --ink:#141a2b;
+  --ink2:#48506a;
+  --ink3:#7b849e;
+  --line:#e2e6f0;
+  --brand:#4f46e5;
+  --brand2:#6d63f2;
+  --brand-soft:#eceafd;
+  --accent:#0d9488;
+  --accent-soft:#e3f5f1;
+  --warn:#d97706;
+  --warn-soft:#fdf3e2;
+  --bad:#dc2626;
+  --bad-soft:#fdecec;
+  --good:#0f9d58;
+  --good-soft:#e6f6ee;
+  --shadow:0 1px 2px rgba(20,26,43,.05),0 10px 30px rgba(20,26,43,.06);
+  --shadow-lg:0 12px 40px rgba(20,26,43,.14);
+  --r:18px;
+  --r-sm:12px;
+  --safe-b:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0d1018; --bg2:#121722; --card:#171c29; --card-soft:#1d2332;
+    --ink:#eef1f8; --ink2:#aab3c9; --ink3:#7d879e; --line:#283042;
+    --brand:#8b84ff; --brand2:#a49dff; --brand-soft:#232043;
+    --accent:#2dd4bf; --accent-soft:#11302e;
+    --warn:#fbbf24; --warn-soft:#33290f;
+    --bad:#f87171; --bad-soft:#35191c;
+    --good:#4ade80; --good-soft:#0f2d1d;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 10px 30px rgba(0,0,0,.25);
+    --shadow-lg:0 14px 44px rgba(0,0,0,.45);
+  }
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{
+  font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR","Malgun Gothic",system-ui,sans-serif;
+  background:radial-gradient(1200px 500px at 50% -180px,var(--bg2),var(--bg) 70%) no-repeat,var(--bg);
+  color:var(--ink);
+  font-size:16px; line-height:1.6;
+  -webkit-text-size-adjust:100%;
+  padding-bottom:calc(86px + var(--safe-b));
+}
+h1,h2,h3,h4,p{margin:0}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+button:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid color-mix(in srgb,var(--brand) 45%,transparent);outline-offset:2px;border-radius:8px}
+a{color:var(--brand)}
+.wrap{max-width:1000px;margin:0 auto;padding:0 16px}
+.top{position:sticky;top:0;z-index:40;background:var(--bg);background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.top .inner{max-width:1000px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:10px}
+.brand{display:flex;align-items:center;gap:8px;font-weight:800;letter-spacing:-.02em;font-size:16px}
+.brand .em{font-size:18px;filter:saturate(1.1)}
+.tag{font-size:11px;font-weight:700;color:var(--brand);background:var(--brand-soft);padding:3px 8px;border-radius:999px;letter-spacing:0}
+.topstat{margin-left:auto;font-size:12px;color:var(--ink2);display:flex;gap:10px;font-variant-numeric:tabular-nums}
+.topstat b{color:var(--ink)}
+main{padding:18px 0 8px}
+/* ---------- tabbar ---------- */
+.tabbar{z-index:45;display:grid;grid-template-columns:repeat(4,1fr);gap:6px;background:var(--card);background:color-mix(in srgb,var(--card) 92%,transparent);border:1px solid var(--line);border-radius:16px;padding:6px;box-shadow:var(--shadow);max-width:1000px;margin:0 auto}
+.tabbar .tabbtn{display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 4px;border-radius:11px;font-size:12px;font-weight:700;color:var(--ink3);transition:.18s;min-height:52px;justify-content:center}
+.tabbar .tabbtn .ic{font-size:17px;line-height:1.1}
+.tabbar .tabbtn.on{background:var(--brand);color:#fff;box-shadow:0 6px 16px color-mix(in srgb,var(--brand) 35%,transparent)}
+@media (max-width:719px){
+  .tabbar{position:fixed;left:0;right:0;bottom:0;margin:0;border-radius:0;border-left:0;border-right:0;border-bottom:0;grid-template-columns:repeat(4,1fr);padding:6px 8px calc(6px + var(--safe-b));gap:2px;background:color-mix(in srgb,var(--card) 96%,transparent);box-shadow:0 -8px 30px rgba(20,26,43,.10)}
+  .tabbar .tabbtn{min-height:48px}
+}
+/* ---------- generic ---------- */
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow)}
+.pad{padding:18px}
+.sec{margin:22px 0 10px;display:flex;align-items:flex-end;gap:8px;justify-content:space-between;flex-wrap:wrap}
+.sec h2{font-size:17px;letter-spacing:-.02em}
+.sec .muted{font-size:12.5px;color:var(--ink3)}
+.muted{color:var(--ink2);font-size:13.5px}
+.tiny{font-size:12px;color:var(--ink3)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:11px 16px;border-radius:12px;font-weight:700;font-size:14px;background:var(--card-soft);border:1px solid var(--line);transition:.15s;white-space:nowrap}
+.btn:hover{border-color:color-mix(in srgb,var(--brand) 40%,var(--line))}
+.btn:active{transform:translateY(1px)}
+.btn.primary{background:linear-gradient(135deg,var(--brand),var(--brand2));color:#fff;border-color:transparent;box-shadow:0 8px 20px color-mix(in srgb,var(--brand) 30%,transparent)}
+.btn.ghost{background:transparent}
+.btn.sm{padding:8px 12px;font-size:13px;border-radius:10px}
+.btn.danger{color:var(--bad);border-color:color-mix(in srgb,var(--bad) 30%,var(--line))}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.pill{display:inline-flex;align-items:center;gap:5px;font-size:11.5px;font-weight:800;padding:4px 9px;border-radius:999px;background:var(--card-soft);color:var(--ink2);border:1px solid var(--line)}
+.pill.s1{background:#eef2ff;color:#3949ab;border-color:#dfe5ff}
+.pill.s2{background:#e8f7f4;color:#0f766e;border-color:#d5efea}
+.pill.s3{background:#fff2e8;color:#b45309;border-color:#ffe3cc}
+.pill.s4{background:#fdeef4;color:#be185d;border-color:#fbdcE8}
+@media (prefers-color-scheme: dark){
+  .pill.s1{background:#1d2450;color:#b9c3ff;border-color:#2b3466}
+  .pill.s2{background:#0f2f2c;color:#7fe0d0;border-color:#1b4641}
+  .pill.s3{background:#35230f;color:#fbc98a;border-color:#4a3417}
+  .pill.s4{background:#3a1122;color:#f9a8c6;border-color:#571b33}
+}
+.progress{height:10px;border-radius:999px;background:var(--card-soft);overflow:hidden;border:1px solid var(--line)}
+.progress i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,var(--brand),var(--accent));transition:width .45s ease}
+.zebra{color:var(--ink2)}
+/* ---------- hero ---------- */
+.hero{position:relative;overflow:hidden;background:#3b3486;background:linear-gradient(140deg,color-mix(in srgb,var(--brand) 92%,#000),#2a2470);color:#fff;border-radius:22px;padding:22px 20px;box-shadow:var(--shadow-lg)}
+.hero:before{content:"";position:absolute;right:-70px;top:-90px;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.22),transparent 65%)}
+.hero .eyebrow{font-size:12px;letter-spacing:.02em;opacity:.85;font-weight:700}
+.hero h1{font-size:26px;line-height:1.25;margin:6px 0 6px;letter-spacing:-.03em}
+.hero .sub{font-size:13.5px;opacity:.86}
+.hero .row{display:flex;align-items:center;gap:16px;justify-content:space-between;margin-top:16px;flex-wrap:wrap}
+.ring{--p:0;width:78px;height:78px;border-radius:50%;flex:none;display:grid;place-items:center;background:rgba(255,255,255,.22);background:conic-gradient(#fff calc(var(--p)*1%), rgba(255,255,255,.22) 0);position:relative}
+.ring:after{content:"";position:absolute;inset:8px;border-radius:50%;background:#312a86;background:color-mix(in srgb,var(--brand) 85%,#1b1747)}
+.ring span{position:relative;font-weight:900;font-size:17px;letter-spacing:-.02em}
+.hero-stats{display:flex;gap:8px;flex-wrap:wrap}
+.hstat{background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.18);padding:8px 11px;border-radius:12px;font-size:12px;backdrop-filter:blur(4px)}
+.hstat b{font-size:15px;display:block;line-height:1.25}
+.hero .next{margin-top:14px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:12px 13px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.hero .next .txt{font-size:13px;flex:1;min-width:170px}
+.hero .next b{font-size:14px}
+.hero .next .go{background:#fff;color:#2a2470;font-weight:800;font-size:13px;padding:9px 13px;border-radius:10px}
+/* ---------- roadmap ---------- */
+.phase{display:flex;align-items:center;gap:10px;margin:24px 2px 10px;color:var(--ink2);font-size:12.5px;font-weight:800;letter-spacing:.02em}
+.phase:after{content:"";flex:1;height:1px;background:var(--line)}
+.day{background:var(--card);border:1px solid var(--line);border-radius:16px;margin:8px 0;box-shadow:var(--shadow);overflow:hidden;transition:border-color .2s,box-shadow .2s}
+.day.next{border-color:color-mix(in srgb,var(--brand) 45%,var(--line));box-shadow:0 8px 26px color-mix(in srgb,var(--brand) 14%,transparent)}
+.day.done{opacity:.72}
+.day-head{display:flex;gap:12px;align-items:center;padding:14px 14px;cursor:pointer;user-select:none}
+.check{width:26px;height:26px;flex:none;border-radius:9px;border:1.5px solid color-mix(in srgb,var(--ink3) 55%,transparent);display:grid;place-items:center;font-size:14px;color:transparent;font-weight:900;background:var(--card);transition:.18s;position:relative}
+.check:after{content:"";position:absolute;inset:-9px}
+.day.done .check{background:var(--good);border-color:var(--good);color:#fff}
+.day-title{flex:1;min-width:0}
+.day-title .dn{font-size:11.5px;font-weight:800;color:var(--brand);letter-spacing:.04em}
+.day.done .dn{color:var(--ink3)}
+.day-title h3{font-size:15px;letter-spacing:-.02em;line-height:1.4;margin-top:1px}
+.day-title p{font-size:12px;color:var(--ink3);margin-top:2px}
+.caret{color:var(--ink3);font-size:12px;transition:transform .2s;flex:none}
+.day.open .caret{transform:rotate(180deg)}
+.day-body{display:none;padding:0 14px 14px 52px;border-top:1px dashed var(--line);padding-top:12px}
+.day.open .day-body{display:block}
+.blocks{display:grid;gap:8px}
+@media(min-width:700px){.blocks{grid-template-columns:1fr 1fr 1fr}}
+.blk{background:var(--card-soft);border:1px solid var(--line);border-radius:12px;padding:10px 11px}
+.blk b{display:block;font-size:11.5px;letter-spacing:.02em;margin-bottom:4px;color:var(--brand)}
+.blk.b2 b{color:var(--accent)}
+.blk.b3 b{color:var(--warn)}
+.blk p{font-size:13px;color:var(--ink2);line-height:1.55}
+.kbox{margin-top:9px;font-size:13px;background:var(--brand-soft);border:1px solid color-mix(in srgb,var(--brand) 18%,transparent);color:var(--ink);padding:10px 11px;border-radius:12px}
+.kbox b{color:var(--brand);font-size:11.5px;display:block;margin-bottom:3px;letter-spacing:.02em}
+.day-actions{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+/* ---------- notes ---------- */
+.chips{display:flex;gap:7px;overflow-x:auto;padding:3px 1px 8px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;padding:8px 13px;border-radius:999px;border:1px solid var(--line);background:var(--card);font-size:13px;font-weight:700;color:var(--ink2);transition:.15s}
+.chip.on{background:var(--ink);color:var(--card);border-color:var(--ink)}
+.searchbox{display:flex;align-items:center;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:13px;padding:0 12px;box-shadow:var(--shadow);margin:2px 0 12px}
+.searchbox input{flex:1;border:0;background:transparent;padding:12px 0;font-size:14.5px;color:var(--ink);min-width:0}
+.searchbox input::placeholder{color:var(--ink3)}
+.searchbox .ico{color:var(--ink3);font-size:15px}
+.note{background:var(--card);border:1px solid var(--line);border-radius:14px;margin:8px 0;box-shadow:var(--shadow);overflow:hidden}
+.note summary{list-style:none;cursor:pointer;padding:14px 15px;display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.note summary::-webkit-details-marker{display:none}
+.note summary .nt{font-weight:800;font-size:14.5px;letter-spacing:-.01em;flex:1;min-width:140px}
+.note summary .plus{color:var(--ink3);font-size:16px;font-weight:700}
+.note[open] summary .plus{transform:rotate(45deg)}
+.note-body{padding:2px 15px 16px;font-size:14px;color:var(--ink2);border-top:1px dashed var(--line)}
+.note-body h4{font-size:13.5px;color:var(--ink);margin:12px 0 5px}
+.note-body p{margin:6px 0}
+.note-body ul,.note-body ol{margin:6px 0;padding-left:20px}
+.note-body li{margin:3px 0}
+.note-body b{color:var(--ink)}
+.tbl{width:100%;border-collapse:collapse;margin:0;font-size:12.8px}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:9px 0}
+.tbl th,.tbl td{border:1px solid var(--line);padding:7px 9px;text-align:left;vertical-align:top}
+.tbl th{background:var(--card-soft);color:var(--ink);font-weight:800}
+.tbl td{color:var(--ink2)}
+.tip{background:var(--warn-soft);border:1px solid color-mix(in srgb,var(--warn) 22%,transparent);padding:9px 11px;border-radius:10px;font-size:13px;margin:10px 0;color:var(--ink)}
+.tip b{color:var(--warn)}
+.trap{background:var(--bad-soft);border:1px solid color-mix(in srgb,var(--bad) 20%,transparent);padding:9px 11px;border-radius:10px;font-size:13px;margin:10px 0;color:var(--ink)}
+.trap b{color:var(--bad)}
+.ok{background:var(--good-soft);border:1px solid color-mix(in srgb,var(--good) 20%,transparent);padding:9px 11px;border-radius:10px;font-size:13px;margin:10px 0;color:var(--ink)}
+.ok b{color:var(--good)}
+.code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;background:var(--card-soft);border:1px solid var(--line);border-radius:10px;padding:10px 11px;font-size:12.5px;line-height:1.55;overflow-x:auto;white-space:pre;color:var(--ink);margin:9px 0}
+/* ---------- cbt home ---------- */
+.exam-hero{background:linear-gradient(150deg,#1c1a4d,#312a86 60%,#4f46e5);color:#fff;border-radius:20px;padding:20px;box-shadow:var(--shadow-lg);position:relative;overflow:hidden}
+.exam-hero:after{content:"CBT";position:absolute;right:14px;bottom:-14px;font-size:74px;font-weight:900;letter-spacing:-.05em;opacity:.09}
+.exam-hero h2{font-size:21px;letter-spacing:-.02em}
+.exam-hero p{font-size:13px;opacity:.85;margin-top:4px}
+.starters{display:grid;gap:10px;margin-top:14px}
+@media(min-width:760px){.starters{grid-template-columns:1fr 1fr}}
+.starter{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:15px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:9px}
+.starter .head{display:flex;align-items:center;gap:8px}
+.starter h3{font-size:15px;letter-spacing:-.01em}
+.starter .meta{font-size:12.5px;color:var(--ink3);display:flex;gap:8px;flex-wrap:wrap}
+.starter .row{display:flex;gap:8px;align-items:center;margin-top:auto}
+.selectbox{flex:1;display:flex;align-items:center;gap:6px;background:var(--card-soft);border:1px solid var(--line);border-radius:10px;padding:0 9px;font-size:12.5px;color:var(--ink3)}
+.selectbox select{border:0;background:transparent;font:inherit;color:var(--ink);padding:9px 0;flex:1;min-width:0}
+.selectbox select:focus{outline:none}
+.hist{display:grid;gap:7px}
+.histrow{display:flex;align-items:center;gap:10px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--card);font-size:13px}
+.histrow .sc{font-weight:900;font-size:15px;font-variant-numeric:tabular-nums;margin-left:auto}
+.histrow .bd{font-size:11px;font-weight:800;padding:3px 7px;border-radius:999px}
+.bd.pass{background:var(--good-soft);color:var(--good)}
+.bd.fail{background:var(--bad-soft);color:var(--bad)}
+/* ---------- exam ---------- */
+.exambar{position:sticky;top:52px;z-index:30;background:var(--bg);background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid var(--line);border-radius:14px;padding:9px 11px;display:flex;align-items:center;gap:9px;box-shadow:var(--shadow)}
+.exambar .ttl{font-size:13px;font-weight:800;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap} 
+.exambar .timer{font-variant-numeric:tabular-nums;font-weight:900;font-size:15px;background:var(--card);border:1px solid var(--line);padding:5px 9px;border-radius:9px}
+.exambar .timer.warn{color:var(--bad);border-color:color-mix(in srgb,var(--bad) 40%,var(--line));background:var(--bad-soft)}
+.qcard{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;margin-top:12px;box-shadow:var(--shadow)}
+.qmeta{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.qmeta .num{font-size:12px;font-weight:900;color:var(--ink3);font-variant-numeric:tabular-nums}
+.qtext{font-size:15.5px;line-height:1.7;white-space:pre-wrap;word-break:keep-all;overflow-wrap:anywhere;letter-spacing:-.01em;font-weight:600}
+.opts{display:grid;gap:9px;margin-top:15px}
+.opt{display:flex;gap:10px;text-align:left;padding:12px 13px;border:1.5px solid var(--line);border-radius:13px;background:var(--card);transition:.14s;align-items:flex-start;line-height:1.55;font-size:14.3px;word-break:keep-all}
+.opt:hover{border-color:color-mix(in srgb,var(--brand) 40%,var(--line));background:var(--card-soft)}
+.opt .num{flex:none;width:22px;height:22px;border-radius:50%;border:1.5px solid var(--line);display:grid;place-items:center;font-size:11.5px;font-weight:800;color:var(--ink3);margin-top:1px}
+.opt.sel{border-color:var(--brand);background:var(--brand-soft)}
+.opt.sel .num{background:var(--brand);border-color:var(--brand);color:#fff}
+.opt.correct{border-color:var(--good);background:var(--good-soft)}
+.opt.correct .num{background:var(--good);border-color:var(--good);color:#fff}
+.opt.wrong{border-color:var(--bad);background:var(--bad-soft)}
+.opt.wrong .num{background:var(--bad);border-color:var(--bad);color:#fff}
+.opt.dim{opacity:.55}
+.explain{margin-top:14px;border-top:1px dashed var(--line);padding-top:12px;font-size:13.8px;color:var(--ink2);line-height:1.65;word-break:keep-all}
+.explain .hd{display:flex;align-items:center;gap:7px;font-weight:900;font-size:13px;color:var(--ink);margin-bottom:5px}
+.explain .hd .res{font-size:11px;padding:3px 8px;border-radius:999px}
+.explain .hd .res.o{background:var(--good-soft);color:var(--good)}
+.explain .hd .res.x{background:var(--bad-soft);color:var(--bad)}
+.exp{background:var(--card-soft);border:1px solid var(--line);border-radius:12px;padding:11px 12px;margin-top:10px;font-size:13.5px;color:var(--ink2);line-height:1.65;white-space:pre-wrap;word-break:keep-all;overflow-wrap:anywhere}
+.exp.correct{border-left:4px solid var(--good)}
+.exp.wrong{border-left:4px solid var(--bad)}
+.navbar{display:flex;gap:8px;align-items:center;margin:14px 0 0}
+.navbar .grow{flex:1}
+.gridnav{display:none;grid-template-columns:repeat(auto-fill,minmax(38px,1fr));gap:6px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;margin-top:10px;box-shadow:var(--shadow)}
+.gridnav.on{display:grid}
+.gbtn{height:38px;border-radius:9px;border:1px solid var(--line);background:var(--card-soft);font-size:12.5px;font-weight:800;color:var(--ink2);font-variant-numeric:tabular-nums}
+.gbtn.ans{background:var(--brand-soft);border-color:color-mix(in srgb,var(--brand) 35%,var(--line));color:var(--brand)}
+.gbtn.cur{background:var(--brand);border-color:var(--brand);color:#fff}
+.gbtn.ok{background:var(--good-soft);border-color:var(--good);color:var(--good)}
+.gbtn.no{background:var(--bad-soft);border-color:var(--bad);color:var(--bad)}
+.legend{display:flex;gap:12px;flex-wrap:wrap;font-size:11.5px;color:var(--ink3);margin-top:9px}
+.legend i{display:inline-block;width:9px;height:9px;border-radius:3px;margin-right:4px}
+/* ---------- result ---------- */
+.rhero{text-align:center;padding:26px 18px;border-radius:22px;border:1px solid var(--line);background:var(--card);box-shadow:var(--shadow-lg);position:relative;overflow:hidden}
+.rhero.pass{background:linear-gradient(160deg,#0e7a52,#0f9d58);border-color:transparent;color:#fff}
+.rhero.fail{background:linear-gradient(160deg,#7f1d1d,#b91c1c);border-color:transparent;color:#fff}
+.rhero .bd{display:inline-block;font-size:12px;font-weight:900;padding:5px 12px;border-radius:999px;background:rgba(255,255,255,.2);letter-spacing:.03em}
+.rhero .big{font-size:52px;font-weight:900;letter-spacing:-.05em;line-height:1.1;margin:8px 0 2px;font-variant-numeric:tabular-nums}
+.rhero .big small{font-size:18px;font-weight:700;opacity:.8;margin-left:2px}
+.rhero .sub{font-size:13px;opacity:.9}
+.subj{margin:8px 0;border:1px solid var(--line);border-radius:14px;padding:12px 13px;background:var(--card)}
+.subj .row1{display:flex;align-items:center;gap:8px;font-size:13.5px;flex-wrap:wrap}
+.subj .sc{margin-left:auto;font-weight:900;font-variant-numeric:tabular-nums}
+.subj .sc.low{color:var(--bad)}
+.subj .bar{height:8px;border-radius:999px;background:var(--card-soft);margin-top:8px;overflow:hidden;border:1px solid var(--line)}
+.subj .bar i{display:block;height:100%;border-radius:999px;background:var(--brand)}
+.subj .bar i.low{background:var(--bad)}
+.subj .bar i.hi{background:var(--good)}
+.rules{font-size:13px;color:var(--ink2);background:var(--card-soft);border:1px solid var(--line);border-radius:12px;padding:11px 13px;margin-top:12px}
+.rules b{color:var(--ink)}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.actions .btn{flex:1;min-width:130px}
+/* ---------- review / wrong ---------- */
+.rev{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin:9px 0;box-shadow:var(--shadow)}
+.rev .qtext{font-size:14.5px}
+.rev .mini{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px;align-items:center}
+.rev .myans{font-size:12.5px;color:var(--ink3);margin-top:8px}
+.rev .myans b{color:var(--ink2)}
+.rev .exp{margin-top:9px}
+details.rev>summary{list-style:none;cursor:pointer}
+details.rev>summary::-webkit-details-marker{display:none}
+.empty{text-align:center;padding:44px 20px;border:1.5px dashed var(--line);border-radius:18px;background:var(--card);color:var(--ink2)}
+.empty .em{font-size:36px;display:block;margin-bottom:8px}
+.empty h3{font-size:16px;color:var(--ink);margin-bottom:5px}
+.empty p{font-size:13.5px;margin-bottom:14px}
+/* ---------- modal / toast ---------- */
+.modal{position:fixed;inset:0;z-index:80;background:rgba(10,12,20,.5);display:grid;place-items:center;padding:20px;backdrop-filter:blur(3px)}
+.modal .box{background:var(--card);border-radius:18px;padding:20px;max-width:420px;width:100%;box-shadow:var(--shadow-lg);border:1px solid var(--line)}
+.modal h3{font-size:17px;margin-bottom:8px;letter-spacing:-.02em}
+.modal p{font-size:14px;color:var(--ink2);white-space:pre-line}
+.modal .acts{display:flex;gap:8px;margin-top:16px}
+.modal .acts .btn{flex:1}
+#toast{position:fixed;left:50%;bottom:calc(100px + var(--safe-b));transform:translate(-50%,20px);background:var(--ink);color:var(--card);padding:10px 16px;border-radius:999px;font-size:13px;font-weight:700;opacity:0;pointer-events:none;transition:.25s;z-index:90;box-shadow:var(--shadow-lg);max-width:90vw;text-align:center}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+@media (prefers-color-scheme: dark){#toast{background:#eef1f8;color:#141a2b}}
+@media (max-width:520px){
+  body{font-size:15.5px}
+  .hero h1{font-size:22px}
+  .hero{padding:18px 16px}
+  .qcard{padding:15px 14px}
+  .qtext{font-size:15px}
+  .opt{font-size:14px;padding:11px 12px}
+  .day-body{padding-left:14px}
+  .exambar{top:50px}
+  .rhero .big{font-size:44px}
+}
+@media (prefers-reduced-motion: reduce){*{transition:none!important;animation:none!important}}
+
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="inner">
+    <div class="brand"><span class="em">📚</span> 정처기 필기 30일 <span class="tag">2027 1회</span></div>
+    <div class="topstat" id="topstat"></div>
+  </div>
+</header>
+<div class="wrap" style="margin-top:12px">
+  <nav class="tabbar" id="tabbar" aria-label="학습 탭">
+    <button class="tabbtn on" data-tab="road" type="button"><span class="ic">🗓</span>로드맵</button>
+    <button class="tabbtn" data-tab="notes" type="button"><span class="ic">📝</span>암기노트</button>
+    <button class="tabbtn" data-tab="cbt" type="button"><span class="ic">🎯</span>모의고사</button>
+    <button class="tabbtn" data-tab="wrong" type="button"><span class="ic">🔁</span>오답노트</button>
+  </nav>
+</div>
+<main>
+  <div class="wrap" id="view"></div>
+</main>
+<div id="toast" role="status" aria-live="polite"></div>
+<script>
+window.__EIP_DATA__ = {"questions":[{"id":"S1-01","s":1,"topic":"요구사항 확인 · UML","q":"UML 관계 중 전체와 부분의 관계에서 부분이 전체의 생명주기에 종속되어, 전체가 제거되면 부분도 함께 제거되는 관계는?","o":["연관(Association) 관계","집합(Aggregation) 관계","포함(Composition) 관계","일반화(Generalization) 관계"],"a":2,"e":"정답 ③ 포함 관계는 전체와 부분이 강한 소유 관계로, 전체 객체가 소멸하면 부분 객체도 함께 소멸한다(예: 주문과 주문 항목). ① 연관은 사물 간에 단순히 연결이 있는 관계, ② 집합은 부분이 독립적으로 존재할 수 있는 약한 소유 관계(예: 팀과 선수), ④ 일반화는 상위(부모)와 하위(자식) 사물의 상속 관계다."},{"id":"S1-02","s":1,"topic":"요구사항 확인 · 럼바우","q":"럼바우(Rumbaugh) 객체지향 분석 기법에서 '객체 모델링'에 사용하는 다이어그램은?","o":["객체 다이어그램","상태 다이어그램","자료 흐름도(DFD)","유스케이스 다이어그램"],"a":0,"e":"정답 ① 럼바우의 객체 모델링은 객체 다이어그램으로 시스템의 정적 구조(객체·속성·관계)를 표현한다. ② 상태 다이어그램은 동적 모델링, ③ 자료 흐름도는 기능 모델링에 사용한다. ④ 유스케이스 다이어그램은 UML에서 사용자의 요구 기능을 표현하는 것으로 럼바우의 3가지 모델링에는 포함되지 않는다."},{"id":"S1-03","s":1,"topic":"애플리케이션 테스트 · 순환 복잡도","q":"제어 흐름 그래프에서 노드가 8개, 간선(화살표)이 10개일 때 맥케이브(McCabe)의 순환 복잡도 V(G)는?","o":["2","3","4","6"],"a":2,"e":"정답 ③ V(G) = 간선 수 - 노드 수 + 2 = 10 - 8 + 2 = 4이다. 순환 복잡도는 프로그램이 가질 수 있는 독립적인 경로의 수를 뜻하며, 10 이하가 권장된다. ① 2는 간선-노드만 계산한 값, ②와 ④는 노드·간선 수를 잘못 적용한 값이다."},{"id":"S1-04","s":1,"topic":"소프트웨어 개발 방법론 · XP","q":"익스트림 프로그래밍(XP)의 핵심 가치 5가지에 해당하지 않는 것은?","o":["의사소통(Communication)","단순성(Simplicity)","문서화(Documentation)","용기(Courage)"],"a":2,"e":"정답 ③ XP의 5가지 핵심 가치는 의사소통, 단순성, 피드백, 용기, 존중이다. XP는 문서보다 코드와 짧은 주기의 피드백을 중시하므로 '문서화'는 핵심 가치가 아니다. ①·②·④는 모두 XP의 핵심 가치이며, 여기에 피드백과 존중을 더하면 5가지가 된다."},{"id":"S1-05","s":1,"topic":"화면 설계 · UI 설계 도구","q":"UI 설계 도구 중 화면의 뼈대와 영역 배치를 선과 도형으로 간단히 표현하여, 디자인 전에 구조를 검토하는 데 사용하는 것은?","o":["스토리보드","와이어프레임","목업(Mockup)","프로토타입"],"a":1,"e":"정답 ② 와이어프레임은 색상·이미지 없이 레이아웃과 정보 구조만 표현한다. ① 스토리보드는 화면 흐름과 상세 설명·인터랙션까지 문서로 정리한 것, ③ 목업은 실제 화면과 유사하게 시각적으로 만든 정적 모형, ④ 프로토타입은 실제 동작을 흉내 내 상호작용까지 검증하는 모형이다."},{"id":"S1-06","s":1,"topic":"애플리케이션 설계 · 결합도","q":"모듈 간 결합도가 가장 높아 가장 바람직하지 않은 것은?","o":["자료 결합도(Data Coupling)","스탬프 결합도(Stamp Coupling)","제어 결합도(Control Coupling)","내용 결합도(Content Coupling)"],"a":3,"e":"정답 ④ 내용 결합도는 한 모듈이 다른 모듈의 내부 변수나 코드에 직접 접근하는 경우로 결합도가 가장 높다. 결합도는 자료 → 스탬프 → 제어 → 외부 → 공통 → 내용 순으로 강해지므로 ① 자료 결합도가 가장 낮아 가장 좋고, ②·③은 그 중간 단계다."},{"id":"S1-07","s":1,"topic":"애플리케이션 설계 · 응집도","q":"응집도가 가장 낮아 가장 바람직하지 않은 것은?","o":["기능적 응집도","순차적 응집도","교환적 응집도","우연적 응집도"],"a":3,"e":"정답 ④ 우연적 응집도는 모듈 내 요소들이 아무 관련 없이 모여 있는 경우로 응집도가 가장 낮다. 응집도는 기능적 > 순차적 > 교환적(통신적) > 절차적 > 시간적 > 논리적 > 우연적 순으로 낮아지므로 ①이 가장 좋고 ②·③은 상대적으로 높은 편이다."},{"id":"S1-08","s":1,"topic":"애플리케이션 설계 · 아키텍처 패턴","q":"컴파일러나 신호 처리처럼 데이터를 단계별로 변환·처리하며, 각 처리기가 독립적으로 동작하는 아키텍처 패턴은?","o":["계층(Layered) 패턴","파이프-필터(Pipe-Filter) 패턴","클라이언트-서버 패턴","브로커(Broker) 패턴"],"a":1,"e":"정답 ② 파이프-필터는 데이터 스트림을 여러 처리 단계(필터)로 나누고 파이프로 연결한다. ① 계층은 하위 계층에만 의존하는 층 구조, ③ 클라이언트-서버는 서비스 요청자와 제공자를 분리한 구조, ④ 브로커는 분산 환경에서 컴포넌트 간 통신을 중개하는 패턴이다."},{"id":"S1-09","s":1,"topic":"애플리케이션 설계 · 디자인 패턴","q":"다음 GoF 디자인 패턴 중 구조(Structural) 패턴에 해당하는 것은?","o":["옵서버(Observer) 패턴","전략(Strategy) 패턴","퍼사드(Facade) 패턴","빌더(Builder) 패턴"],"a":2,"e":"정답 ③ 퍼사드는 복잡한 서브시스템에 단순한 인터페이스를 제공하는 구조 패턴이다. ① 옵서버와 ② 전략은 행위(Behavioral) 패턴, ④ 빌더는 생성(Creational) 패턴이다. 구조 패턴에는 어댑터, 브리지, 컴포지트, 데코레이터, 플라이웨이트, 프록시 등이 있다."},{"id":"S1-10","s":1,"topic":"애플리케이션 설계 · SOLID","q":"'상위 모듈이 하위 모듈의 구현에 의존해서는 안 되며, 추상화에 의존해야 한다'는 객체지향 설계 원칙은?","o":["단일 책임 원칙(SRP)","개방-폐쇄 원칙(OCP)","리스코프 치환 원칙(LSP)","의존관계 역전 원칙(DIP)"],"a":3,"e":"정답 ④ DIP(의존관계 역전 원칙)는 구체적 구현이 아닌 추상화(인터페이스)에 의존하도록 설계하는 원칙이다. ① SRP는 클래스가 하나의 책임만 갖는 것, ② OCP는 확장에는 열려 있고 변경에는 닫혀 있어야 한다는 것, ③ LSP는 하위 타입이 상위 타입을 대신해도 문제가 없어야 한다는 원칙이다."},{"id":"S1-11","s":1,"topic":"인터페이스 구현 · EAI","q":"EAI 구축 유형 중 중앙의 허브를 통해 모든 시스템을 연결하는 방식으로, 확장성과 유지보수성은 좋지만 허브 장애 시 전체에 영향을 주는 것은?","o":["Point-to-Point","Hub & Spoke","Message Bus","Hybrid"],"a":1,"e":"정답 ② Hub & Spoke는 중앙 허브가 메시지를 중계하여 시스템 간 연결 수를 줄인다. ① Point-to-Point는 시스템끼리 1:1로 직접 연결해 시스템이 늘수록 복잡해진다. ③ Message Bus는 애플리케이션 사이에 미들웨어 버스를 두어 결합도를 낮추고 확장성을 높인다. ④ Hybrid는 그룹 내는 허브, 그룹 간은 버스로 연결하는 혼합 방식이다."},{"id":"S1-12","s":1,"topic":"소프트웨어 개발 방법론 · 생명주기","q":"나선형(Spiral) 모델의 각 단계 진행 순서로 옳은 것은?","o":["계획 수립 → 위험 분석 → 개발 → 고객 평가","위험 분석 → 계획 수립 → 고객 평가 → 개발","고객 평가 → 개발 → 위험 분석 → 계획 수립","개발 → 계획 수립 → 고객 평가 → 위험 분석"],"a":0,"e":"정답 ① 나선형은 계획 수립 → 위험 분석 → 개발 → 고객 평가를 반복하며 점진적으로 완성한다. 특히 매 주기마다 위험 분석을 수행해 대규모·고위험 프로젝트에 적합하다. ②~④는 순서가 바뀐 오답으로, 위험 분석이 개발 뒤에 오거나 고객 평가가 먼저 오면 나선형의 핵심 구조가 성립하지 않는다."},{"id":"S1-13","s":1,"topic":"소프트웨어 개발 방법론 · 비용산정","q":"COCOMO 모델에서 규모가 30만 라인을 넘고 복잡도가 매우 높으며 하드웨어·규제 등의 제약이 큰 프로젝트에 적용하는 유형은?","o":["조직형(Organic)","반분리형(Semi-Detached)","내장형(Embedded)","혼합형(Mixed)"],"a":2,"e":"정답 ③ 내장형은 대규모·고복잡도에 강한 제약이 있는 프로젝트 유형이다. ① 조직형은 5만 라인 이하의 소규모, ② 반분리형은 5만~30만 라인 정도의 중간 규모다. ④ 혼합형은 COCOMO의 유형이 아니다."},{"id":"S1-14","s":1,"topic":"소프트웨어 개발 방법론 · 프레임워크","q":"다음 중 소프트웨어 개발 프레임워크의 특징으로 가장 적절한 것은?","o":["모듈화·재사용성·확장성과 함께 '제어의 역흐름'을 제공한다","모든 코드가 자동 생성되어 개발자가 코드를 작성할 필요가 없다","프레임워크 없이는 같은 기능을 구현할 수 없도록 종속을 강제한다","상향식으로 개발자가 전체 흐름을 직접 제어한다"],"a":0,"e":"정답 ① 프레임워크는 모듈화, 재사용성, 확장성, 제어의 역흐름(IoC)을 특징으로 한다. ②는 과장된 설명으로, 프레임워크를 써도 비즈니스 로직은 개발자가 작성한다. ③은 프레임워크의 목적(표준화·생산성)과 다르다. ④는 반대로 프레임워크가 전체 흐름을 제어하고 개발자는 그 틀에 맞춰 구현한다."},{"id":"S1-15","s":1,"topic":"애플리케이션 테스트 · 테스트 기법","q":"다음 중 화이트박스 테스트 기법에 해당하지 않는 것은?","o":["기초 경로 검사","조건 검사","루프 검사","경계값 분석"],"a":3,"e":"정답 ④ 경계값 분석은 입력값의 경계에서 오류가 발생하기 쉽다는 점을 이용하는 블랙박스 테스트 기법이다. ① 기초 경로 검사, ② 조건 검사, ③ 루프 검사는 모두 소스 코드의 내부 구조를 보며 테스트 케이스를 설계하는 화이트박스 기법이다."},{"id":"S1-16","s":1,"topic":"애플리케이션 테스트 · 테스트 오라클","q":"테스트 오라클 중 모든 입력값에 대해 정확한 기대 결과를 항상 제공하는 오라클은?","o":["참(True) 오라클","샘플링(Sampling) 오라클","휴리스틱(Heuristic) 오라클","추정(Estimation) 오라클"],"a":0,"e":"정답 ① 참 오라클은 모든 입력에 대해 정확한 결과를 비교할 수 있지만 구현 비용이 크다. ② 샘플링 오라클은 일부 입력에만 기대 결과를 제공하고, ③ 휴리스틱 오라클은 일부는 정확히 판정하고 나머지는 추정으로 처리하며, ④ 추정 오라클은 결과를 추정해 비교한다."},{"id":"S1-17","s":1,"topic":"애플리케이션 테스트 · 통합 테스트","q":"하향식(Top-Down) 통합 테스트에서 아직 개발되지 않은 하위 모듈을 대신하는 것은?","o":["드라이버(Driver)","스텁(Stub)","슈트(Suite)","목 오브젝트(Mock Object)"],"a":1,"e":"정답 ② 하향식에서는 상위 모듈부터 통합하므로 하위 모듈 대신 스텁을 사용한다. ① 드라이버는 상향식(Bottom-Up)에서 상위 모듈 대신 테스트를 호출하는 역할이다. ③ 슈트는 테스트 케이스의 집합, ④ 목 오브젝트는 행위를 검증하기 위한 가짜 객체다."},{"id":"S1-18","s":1,"topic":"제품 소프트웨어 패키징 · DRM","q":"DRM(디지털 저작권 관리) 구성 요소 중 콘텐츠 사용 권한과 라이선스를 발급·관리하며 결제·정산을 담당하는 곳은?","o":["콘텐츠 제공자(Content Provider)","패키저(Packager)","클리어링 하우스(Clearing House)","DRM 컨트롤러"],"a":2,"e":"정답 ③ 클리어링 하우스는 라이선스 발급·관리와 결제·정산을 담당한다. ① 콘텐츠 제공자는 콘텐츠를 소유·공급하고, ② 패키저는 콘텐츠를 암호화해 배포 가능한 형태로 묶으며, ④ DRM 컨트롤러는 배포된 콘텐츠의 사용 권한을 제어한다."},{"id":"S1-19","s":1,"topic":"통합 구현 · 형상 관리","q":"소프트웨어 형상 관리(SCM)에 대한 설명으로 옳지 않은 것은?","o":["소프트웨어 변경을 식별·통제·감사하고 상태를 기록한다","형상 항목을 선정하고 기준선(Baseline)을 설정한다","변경 요청은 영향 분석 후 승인 여부를 결정한다","개발이 완료된 후에는 형상 관리를 적용하지 않는다"],"a":3,"e":"정답 ④ 형상 관리는 개발이 끝난 유지보수 단계까지 계속 적용되어 변경을 통제한다. ①은 형상 관리의 정의, ② 기준선은 공식적으로 승인된 형상 항목의 집합, ③은 변경 통제 절차다. 형상 관리 활동은 형상 식별, 형상 통제, 형상 감사, 형상 기록으로 이루어진다."},{"id":"S1-20","s":1,"topic":"인터페이스 구현 · AJAX","q":"AJAX에 대한 설명으로 옳지 않은 것은?","o":["자바스크립트를 이용해 서버와 비동기로 데이터를 교환한다","페이지 전체를 다시 로드하지 않고 일부 영역만 갱신할 수 있다","XML 외에 JSON 등 다양한 형식을 사용할 수 있다","모든 처리를 서버에서 렌더링해 화면 전체를 새로 그린다"],"a":3,"e":"정답 ④ AJAX는 브라우저에서 비동기 요청을 보내 필요한 데이터만 받아 화면 일부를 갱신한다. 서버가 화면 전체를 렌더링해 새로 그리는 것은 전통적인 동기 방식이다. ①~③은 모두 AJAX의 올바른 특징이다."},{"id":"S2-01","s":2,"topic":"SQL 응용 · 트리거","q":"데이터베이스 트리거(Trigger)에 대한 설명으로 옳지 않은 것은?","o":["INSERT·UPDATE·DELETE 이벤트가 발생하면 자동으로 실행된다","데이터 무결성과 일관성 유지를 위해 사용할 수 있다","변경 전(OLD)·후(NEW) 데이터를 참조할 수 있다","사용자나 애플리케이션이 직접 호출해 실행한다"],"a":3,"e":"정답 ④ 트리거는 정해진 이벤트가 발생할 때 DBMS가 자동으로 실행하며, 일반 프로시저처럼 사용자가 직접 호출할 수 없다. ①~③은 트리거의 대표적인 특징이다. 트리거는 이벤트, 조건(WHEN), 동작(BEGIN~END)으로 구성된다."},{"id":"S2-02","s":2,"topic":"SQL 응용 · DCL","q":"다음 중 데이터 제어어(DCL)에 해당하는 것은?","o":["COMMIT","GRANT","ALTER","SELECT"],"a":1,"e":"정답 ② GRANT는 사용자에게 권한을 부여하는 DCL이다(REVOKE와 함께 DCL). ① COMMIT은 트랜잭션을 확정하는 TCL, ③ ALTER는 테이블 구조를 변경하는 DDL, ④ SELECT는 데이터를 조회하는 DML이다."},{"id":"S2-03","s":2,"topic":"SQL 응용 · 윈도우 함수","q":"점수 컬럼 값이 100, 100, 90인 행에 DENSE_RANK() OVER (ORDER BY 점수 DESC)를 적용한 결과는?","o":["1, 1, 3","1, 2, 3","1, 1, 2","2, 2, 3"],"a":2,"e":"정답 ③ DENSE_RANK는 동일 값에 같은 순위를 주고 다음 순위를 건너뛰지 않는다. ① 1, 1, 3은 RANK의 결과(동순위 뒤 순위를 건너뜀), ② 1, 2, 3은 ROW_NUMBER(무조건 1씩 증가)의 결과다. ④는 정렬 방향이나 순위 부여 방식을 잘못 적용한 값이다."},{"id":"S2-04","s":2,"topic":"SQL 응용 · 그룹 함수","q":"지역과 부서가 모두 NULL이 아닌 값일 때 GROUP BY ROLLUP(지역, 부서)로 생성되는 결과 집합의 수는?","o":["1개","2개","3개","4개"],"a":2,"e":"정답 ③ ROLLUP은 인수 순서대로 (지역,부서) → (지역) → 전체 합계의 3단계 소계를 만든다. ④ 4개는 CUBE(지역,부서)의 결과로 (지역,부서)·(지역)·(부서)·전체가 생성된다. ①·②는 소계 단계를 누락한 값이다."},{"id":"S2-05","s":2,"topic":"SQL 활용 · GROUP BY/HAVING","q":"사원 테이블의 부서별 인원이 영업 3명, 개발 2명, 총무 1명일 때 다음 SQL의 결과 행 수는?\n\nSELECT 부서, COUNT(*) FROM 사원 GROUP BY 부서 HAVING COUNT(*) >= 2;","o":["1행","2행","3행","6행"],"a":1,"e":"정답 ② 부서별로 묶으면 영업 3, 개발 2, 총무 1이 되고, HAVING COUNT(*) >= 2 조건에서 총무가 제외되어 영업·개발 2행만 남는다. ① 1행은 조건을 더 강하게 잘못 적용한 경우, ③ 3행은 HAVING을 무시한 부서 수, ④ 6행은 결과 행 수가 아니라 전체 사원 수다."},{"id":"S2-06","s":2,"topic":"SQL 활용 · OUTER JOIN","q":"사원 A 테이블은 3행, 부서 B 테이블은 4행이다. A의 1행은 B에 일치하는 값이 없고, 나머지 2행은 각각 B의 1행과 일치한다. A LEFT OUTER JOIN B의 결과 행 수는?","o":["2행","3행","4행","12행"],"a":1,"e":"정답 ② LEFT OUTER JOIN은 왼쪽 테이블(A)의 모든 행을 유지하므로, 일치하지 않는 1행은 B 컬럼이 NULL인 채로 남고 나머지 2행이 각각 1행씩 연결되어 총 3행이 된다. ① 2행은 INNER JOIN의 결과, ③ 4행은 RIGHT OUTER JOIN에서 나올 수 있는 값, ④ 12행은 조건 없는 CROSS JOIN의 결과다."},{"id":"S2-07","s":2,"topic":"SQL 활용 · 서브쿼리","q":"다중 행 서브쿼리에서 사용할 수 없는 비교 연산자는?","o":["IN","ANY","ALL","="],"a":3,"e":"정답 ④ '='는 한 행만 반환하는 단일 행 서브쿼리에서 사용하며, 서브쿼리가 여러 행을 반환하면 오류가 발생한다. ① IN, ② ANY, ③ ALL은 여러 행 결과와 비교할 수 있는 다중 행 연산자다."},{"id":"S2-08","s":2,"topic":"SQL 활용 · 뷰","q":"뷰(View)에 대한 설명으로 옳지 않은 것은?","o":["논리적 데이터 독립성을 제공한다","사용자에게 필요한 데이터만 보여 주어 보안을 강화할 수 있다","데이터를 실제로 저장하지 않는 가상 테이블이다","뷰를 생성하면 검색 성능을 높이는 인덱스가 자동으로 만들어진다"],"a":3,"e":"정답 ④ 일반 뷰는 정의만 저장하는 가상 테이블로, 인덱스가 자동 생성되지 않는다. ①~③은 뷰의 대표적인 장점이다. 뷰의 단점은 정의를 변경하기 어렵고, 잘못 정의하면 성능이 저하될 수 있다는 점이다."},{"id":"S2-09","s":2,"topic":"SQL 활용 · 인덱스","q":"인덱스(Index)에 대한 설명으로 옳지 않은 것은?","o":["검색 속도를 향상시킨다","인덱스 컬럼을 자주 갱신하면 성능이 저하될 수 있다","별도의 저장 공간이 필요하다","인덱스가 많을수록 INSERT·UPDATE·DELETE 성능이 항상 좋아진다"],"a":3,"e":"정답 ④ 인덱스는 조회는 빠르게 하지만 데이터 변경 시 인덱스도 함께 갱신해야 하므로 DML 성능은 오히려 나빠질 수 있다. ①~③은 인덱스의 특징이며, 그래서 변경이 많은 컬럼에는 인덱스를 최소화하는 것이 좋다."},{"id":"S2-10","s":2,"topic":"SQL 활용 · 집합 연산자","q":"두 SELECT 결과를 합치면서 중복된 행을 제거하는 집합 연산자는?","o":["UNION","UNION ALL","INTERSECT","MINUS"],"a":0,"e":"정답 ① UNION은 합집합을 구하며 중복 행을 제거한다. ② UNION ALL은 중복을 제거하지 않아 상대적으로 빠르다. ③ INTERSECT는 교집합, ④ MINUS(EXCEPT)는 차집합이다. 집합 연산자는 두 SELECT의 컬럼 수와 데이터 타입이 같아야 한다."},{"id":"S2-11","s":2,"topic":"논리 데이터베이스 설계 · 정규화","q":"이행적 함수 종속(A→B, B→C이므로 A→C)을 제거하는 정규형은?","o":["제1정규형(1NF)","제2정규형(2NF)","제3정규형(3NF)","BCNF"],"a":2,"e":"정답 ③ 3NF는 기본키가 아닌 모든 속성이 기본키에 이행적 함수 종속을 갖지 않도록 분해한다. ① 1NF는 모든 속성이 원자값을 갖도록(반복 그룹 제거), ② 2NF는 기본키에 부분 함수 종속인 속성을 분리, ④ BCNF는 모든 결정자가 후보키가 되도록 강화한 정규형이다."},{"id":"S2-12","s":2,"topic":"논리 데이터베이스 설계 · 정규화 목적","q":"정규화의 목적으로 가장 거리가 먼 것은?","o":["삽입·삭제·갱신 이상현상을 제거한다","데이터 중복을 최소화한다","데이터 무결성을 유지한다","조회 성능을 높이기 위해 데이터 중복을 최대한 허용한다"],"a":3,"e":"정답 ④ 정규화는 중복을 줄여 이상현상을 없애는 작업이며, 성능을 위해 중복을 늘리는 것은 반정규화다. ①~③은 정규화의 대표적인 목적이다."},{"id":"S2-13","s":2,"topic":"논리 데이터베이스 설계 · E-R 다이어그램","q":"E-R 다이어그램에서 타원(○)으로 표현되는 요소는?","o":["개체(Entity)","속성(Attribute)","관계(Relationship)","카디널리티(Cardinality)"],"a":1,"e":"정답 ② 속성은 타원으로 표현한다. ① 개체는 사각형, ③ 관계는 마름모로 표현한다. ④ 카디널리티는 관계를 연결하는 선 위에 1, N, M 등으로 표시하며 도형으로 표현하지 않는다."},{"id":"S2-14","s":2,"topic":"물리 데이터베이스 설계 · 키","q":"기본키(Primary Key)의 특성으로 옳지 않은 것은?","o":["유일성을 만족해야 한다","최소성을 만족해야 한다","NULL 값을 허용하지 않는다","중복 값을 허용하되 NULL만 허용하지 않는다"],"a":3,"e":"정답 ④ 기본키는 후보키 중 선택된 키로 유일성과 최소성을 만족하며 NULL과 중복 값을 모두 허용하지 않는다. ①~③은 기본키의 조건이고, ④는 중복을 허용한다고 했으므로 틀렸다."},{"id":"S2-15","s":2,"topic":"물리 데이터베이스 설계 · 무결성","q":"외래키 값은 NULL이거나 참조하는 릴레이션의 기본키 값과 같아야 한다는 무결성 규칙은?","o":["개체 무결성","참조 무결성","도메인 무결성","사용자 정의 무결성"],"a":1,"e":"정답 ② 참조 무결성은 외래키와 참조 대상 기본키의 일관성을 보장한다. ① 개체 무결성은 기본키가 NULL·중복을 가질 수 없다는 규칙, ③ 도메인 무결성은 속성 값이 정의된 도메인(타입·범위)에 속해야 한다는 규칙, ④ 사용자 정의 무결성은 업무 규칙에 따른 제약이다."},{"id":"S2-16","s":2,"topic":"물리 데이터베이스 설계 · 반정규화","q":"반정규화(Denormalization)에 대한 설명으로 가장 적절한 것은?","o":["조회 성능 향상을 위해 의도적으로 중복·통합을 허용한다","이상현상을 제거하기 위해 테이블을 최대한 분해한다","무결성을 위해 모든 외래키를 제거한다","정규화를 완전히 대체하는 설계 기법이다"],"a":0,"e":"정답 ① 반정규화는 성능과 개발 편의를 위해 중복 컬럼·파생 컬럼·테이블 병합/분할 등을 의도적으로 허용한다. ②는 정규화, ③은 무결성과 무관하며 관계를 끊는 잘못된 설명, ④ 반정규화는 정규화 후 성능 문제가 있을 때 적용하는 보완 기법이다."},{"id":"S2-17","s":2,"topic":"물리 데이터베이스 설계 · 파티셔닝","q":"파티셔닝 유형 중 해시(Hash) 파티셔닝에 대한 설명으로 옳은 것은?","o":["파티션 키 값을 해시 함수에 적용해 데이터를 균등 분산한다","날짜나 값의 범위를 기준으로 나눈다","특정 값의 목록을 기준으로 나눈다","두 가지 이상의 방식을 조합한다"],"a":0,"e":"정답 ① 해시 파티셔닝은 해시 함수 결과로 파티션을 결정해 데이터를 고르게 분산한다. ②는 범위(Range) 파티셔닝, ③은 목록(List) 파티셔닝, ④는 컴포지트(Composite) 파티셔닝이다."},{"id":"S2-18","s":2,"topic":"물리 데이터베이스 설계 · 분산 DB","q":"분산 데이터베이스에서 사용자가 데이터의 물리적 저장 위치를 알 필요 없이 논리적 이름으로 접근할 수 있는 투명성은?","o":["위치 투명성","중복 투명성","병행 투명성","장애 투명성"],"a":0,"e":"정답 ① 위치 투명성은 데이터가 어느 사이트에 있는지 몰라도 사용할 수 있게 한다. ② 중복 투명성은 데이터가 여러 곳에 중복 저장되어도 사용자가 의식하지 않게 하는 것, ③ 병행 투명성은 동시에 수행되는 트랜잭션의 일관성을 보장하는 것, ④ 장애 투명성은 일부 사이트에 장애가 생겨도 정상 서비스를 제공하는 것이다."},{"id":"S2-19","s":2,"topic":"데이터 전환 · ETL","q":"원천 시스템에서 데이터를 추출(Extract)하고 정제·변환(Transform)한 뒤 목적 시스템에 적재(Load)하는 데이터 전환 과정을 의미하는 것은?","o":["ETL","OLAP","CRUD","DML"],"a":0,"e":"정답 ① ETL은 추출·변환·적재의 데이터 전환 과정이다. ② OLAP은 다차원 데이터 분석, ③ CRUD는 생성·조회·수정·삭제의 기본 연산, ④ DML은 데이터를 조작하는 SQL 명령이다."},{"id":"S2-20","s":2,"topic":"SQL 응용 · 트랜잭션","q":"트랜잭션의 특성 중 '트랜잭션이 정상 완료되면 그 결과가 영구적으로 데이터베이스에 반영된다'는 것은?","o":["원자성(Atomicity)","일관성(Consistency)","격리성(Isolation)","지속성(Durability)"],"a":3,"e":"정답 ④ 지속성은 완료된 트랜잭션의 결과가 장애가 발생해도 유지되는 성질이다. ① 원자성은 모두 수행되거나 모두 취소되어야 하는 것(All or Nothing), ② 일관성은 트랜잭션 전후로 데이터베이스 제약을 만족하는 것, ③ 격리성은 동시에 수행되는 트랜잭션이 서로 영향을 주지 않아야 하는 성질이다."},{"id":"S3-01","s":3,"topic":"프로그래밍 언어 활용 · C 포인터","q":"다음 C 프로그램의 출력 결과는?\n\nint a[] = {1, 2, 3, 4, 5};\nint *p = a;\nprintf(\"%d\", *(p + 2) + a[1]);","o":["3","5","6","7"],"a":1,"e":"정답 ② p는 배열 a의 첫 주소를 가리키므로 *(p + 2)는 a[2]인 3이고, a[1]은 2다. 따라서 3 + 2 = 5가 출력된다. ① 3은 *(p+2)만 계산한 값, ③ 6은 a[1]을 3으로 착각한 값, ④ 7은 인덱스를 하나씩 밀어 계산한 값이다."},{"id":"S3-02","s":3,"topic":"프로그래밍 언어 활용 · C 제어문","q":"다음 C 프로그램의 출력 결과는?\n\nint i, sum = 0;\nfor (i = 1; i <= 10; i++) {\n    if (i % 2 == 0) continue;\n    sum += i;\n}\nprintf(\"%d\", sum);","o":["25","30","45","55"],"a":0,"e":"정답 ① continue는 아래 문장을 건너뛰고 다음 반복으로 넘어가므로 짝수는 더해지지 않는다. 1+3+5+7+9 = 25가 출력된다. ② 30은 짝수의 합(2+4+6+8+10), ③ 45는 1~9의 합, ④ 55는 1~10 전체의 합이다."},{"id":"S3-03","s":3,"topic":"프로그래밍 언어 활용 · C static","q":"다음 C 프로그램의 출력 결과는?\n\nint f(int n) {\n    static int s = 0;\n    s += n;\n    return s;\n}\n\nint main() {\n    f(1);\n    f(2);\n    printf(\"%d\", f(3));\n    return 0;\n}","o":["3","5","6","1"],"a":2,"e":"정답 ③ static 지역 변수 s는 프로그램이 끝날 때까지 값을 유지한다. f(1)에서 s=1, f(2)에서 s=3, f(3)에서 s=6이 되어 6이 출력된다. ① 3은 마지막 호출만 계산한 값, ② 5는 f(2)+f(3)만 더한 값, ④ 1은 static을 매번 초기화한다고 착각한 값이다."},{"id":"S3-04","s":3,"topic":"프로그래밍 언어 활용 · Java 상속","q":"다음 Java 프로그램의 출력 결과는?\n\nclass A {\n    void print() { System.out.print(\"A\"); }\n}\nclass B extends A {\n    void print() { System.out.print(\"B\"); }\n    void call() { super.print(); print(); }\n}\npublic class Main {\n    public static void main(String[] args) { new B().call(); }\n}","o":["AA","AB","BA","BB"],"a":1,"e":"정답 ② B의 call()에서 super.print()는 부모 A의 print()를 호출해 A를, 이어서 print()는 오버라이딩된 B의 print()를 호출해 B를 출력하므로 AB가 된다. ① super를 쓰지 않은 경우, ③ 호출 순서를 바꾼 경우, ④ 두 번 모두 오버라이딩 메서드를 호출한다고 착각한 결과다."},{"id":"S3-05","s":3,"topic":"프로그래밍 언어 활용 · Java 다형성","q":"다음 Java 프로그램의 출력 결과는?\n\nclass Parent { int x = 10; int get() { return x; } }\nclass Child extends Parent { int x = 20; int get() { return x; } }\npublic class Main {\n    public static void main(String[] args) {\n        Parent p = new Child();\n        System.out.print(p.x + \" \" + p.get());\n    }\n}","o":["10 10","10 20","20 10","20 20"],"a":1,"e":"정답 ② 필드는 참조 변수의 타입을 기준으로 정적으로 결정되므로 p.x는 Parent의 x인 10이다. 반면 메서드는 동적 바인딩되어 실제 객체 Child의 get()이 호출되므로 20이 된다. 따라서 '10 20'이 출력된다. ③·④는 필드도 오버라이딩된다고 착각한 결과다."},{"id":"S3-06","s":3,"topic":"프로그래밍 언어 활용 · Python 리스트","q":"다음 Python 프로그램의 출력 결과는?\n\na = [1, 2, 3]\nb = a\nb[0] = 100\nprint(a)","o":["[1, 2, 3]","[100, 2, 3]","[1, 2, 100]","오류가 발생한다"],"a":1,"e":"정답 ② b = a는 리스트를 복사하지 않고 같은 객체를 가리키게 하므로 b를 수정하면 a도 함께 바뀐다. 그래서 [100, 2, 3]이 출력된다. ①은 복사가 일어났다고 착각한 값이고, 별도 리스트가 필요하면 b = a[:] 또는 b = list(a)를 사용한다. ③·④는 인덱스나 참조 방식을 잘못 이해한 결과다."},{"id":"S3-07","s":3,"topic":"프로그래밍 언어 활용 · Python 컴프리헨션","q":"다음 Python 프로그램의 출력 결과는?\n\nprint(sum([i for i in range(1, 11) if i % 2 == 0]))","o":["25","30","55","60"],"a":1,"e":"정답 ② range(1, 11)은 1~10을 만들고, 조건에 따라 짝수 2, 4, 6, 8, 10만 남아 합이 30이 된다. ① 25는 홀수의 합, ③ 55는 1~10 전체의 합, ④ 60은 range의 끝값을 11까지 포함해 계산한 값이다."},{"id":"S3-08","s":3,"topic":"프로그래밍 언어 활용 · Python 재귀","q":"다음 Python 프로그램의 출력 결과는?\n\ndef f(n):\n    if n <= 1:\n        return 1\n    return n * f(n - 1)\n\nprint(f(5))","o":["24","60","120","720"],"a":2,"e":"정답 ③ f(n)은 n!을 계산하므로 f(5) = 5×4×3×2×1 = 120이다. ① 24는 f(4), ④ 720은 f(6)의 결과다. ② 60은 중간 계산을 잘못 곱한 값이다."},{"id":"S3-09","s":3,"topic":"프로그래밍 언어 활용 · 자료구조","q":"중위 표기식 A + B * C - D를 후위 표기식으로 옳게 변환한 것은?","o":["A B C * + D -","A B + C * D -","A B C + * D -","A B * C + D -"],"a":0,"e":"정답 ① 곱셈이 덧셈보다 우선이므로 B * C를 먼저 후위로 쓰면 B C *이고, A + (B C *)는 A B C * +가 된다. 마지막으로 - D를 붙이면 A B C * + D -다. ②는 (A+B)*C로, ③은 A*(B+C)로, ④는 (A*B)+C로 해석되는 잘못된 변환이다."},{"id":"S3-10","s":3,"topic":"프로그래밍 언어 활용 · 트리 순회","q":"이진 트리가 루트 A, A의 왼쪽 자식 B, 오른쪽 자식 C이고 B의 왼쪽 자식이 D일 때, 후위(Postorder) 순회 결과는?","o":["D B C A","A B D C","D B A C","B D C A"],"a":0,"e":"정답 ① 후위 순회는 왼쪽 → 오른쪽 → 루트 순서다. B의 서브트리에서 D를 먼저 방문하고 B, 그다음 C, 마지막으로 루트 A를 방문해 D B C A가 된다. ②는 전위(A B D C), ③은 순서를 잘못 섞은 값, ④는 D와 B의 순서를 바꾼 값이다."},{"id":"S3-11","s":3,"topic":"응용 SW 기초 · OSI 7계층","q":"OSI 7계층 중 종단 간(end-to-end) 신뢰성 있는 데이터 전송과 흐름 제어·오류 제어를 담당하는 계층은?","o":["네트워크 계층","전송 계층","세션 계층","데이터 링크 계층"],"a":1,"e":"정답 ② 전송 계층(4계층)은 TCP/UDP를 통해 종단 간 통신, 흐름 제어, 오류 제어, 분할·재조립을 담당한다. ① 네트워크 계층은 IP 주소 기반 경로 선택, ③ 세션 계층은 연결 세션의 설정·유지·종료, ④ 데이터 링크 계층은 인접 노드 간 프레임 전송과 오류 검출을 담당한다."},{"id":"S3-12","s":3,"topic":"응용 SW 기초 · 서브네팅","q":"192.168.10.0/26 네트워크에서 사용 가능한 호스트 주소의 수는?","o":["30개","32개","62개","64개"],"a":2,"e":"정답 ③ /26이면 호스트 비트가 32-26=6개이므로 전체 주소는 2^6=64개다. 여기서 네트워크 주소와 브로드캐스트 주소를 제외한 62개를 호스트에 사용할 수 있다. ② 32개는 2^5, ④ 64개는 네트워크·브로드캐스트 주소를 빼지 않은 값이다."},{"id":"S3-13","s":3,"topic":"응용 SW 기초 · TCP/UDP","q":"UDP에 대한 설명으로 옳은 것은?","o":["연결 설정 없이 데이터를 보내는 비연결형 프로토콜이다","전송 순서를 보장하고 재전송으로 신뢰성을 제공한다","TCP보다 느리지만 오류 제어가 뛰어나다","3-way handshake로 연결을 설정한다"],"a":0,"e":"정답 ① UDP는 비연결형·비신뢰형이지만 오버헤드가 적어 실시간 스트리밍, DNS 등에 쓰인다. ②와 ④는 TCP의 특징이고, ③은 반대로 UDP가 TCP보다 빠르며 오류 제어를 하지 않는다."},{"id":"S3-14","s":3,"topic":"응용 SW 기초 · 스케줄링","q":"다음 중 비선점(Non-Preemptive) 스케줄링 기법은?","o":["라운드 로빈(RR)","SRT","SJF","선점 우선순위"],"a":2,"e":"정답 ③ SJF(Shortest Job First)는 실행 중인 프로세스가 끝날 때까지 CPU를 빼앗지 않는 비선점 기법이다. ① RR은 시간 할당량마다 교체하는 선점 기법, ② SRT는 남은 실행 시간이 가장 짧은 프로세스로 교체하는 선점 기법, ④ 선점 우선순위는 높은 우선순위 프로세스가 CPU를 빼앗는다."},{"id":"S3-15","s":3,"topic":"응용 SW 기초 · 페이지 교체","q":"페이지 참조 순서가 1, 2, 3, 4, 1, 2, 5, 1, 2, 3, 4, 5이고 프레임이 3개일 때, FIFO 페이지 교체 알고리즘의 페이지 부재(Page Fault) 횟수는?","o":["7회","8회","9회","10회"],"a":2,"e":"정답 ③ FIFO는 가장 먼저 들어온 페이지를 교체한다. 1·2·3은 부재(3회), 이어 4·1·2·5는 각각 1·2·3·4를 교체(4회, 누적 7회). 다음 1·2는 적중하고, 3은 5를, 4는 1을 교체(2회, 누적 9회), 마지막 5는 적중한다. ④ 10회는 LRU의 결과이고, ① 7회는 OPT의 결과다."},{"id":"S3-16","s":3,"topic":"응용 SW 기초 · 리눅스","q":"리눅스에서 chmod 755로 파일 권한을 설정했을 때의 권한 표시는?","o":["rwxr-xr-x","rwxrwxrwx","rw-r--r--","r-xr-xr-x"],"a":0,"e":"정답 ① 숫자 7은 rwx, 5는 r-x, 5는 r-x이므로 소유자 rwx, 그룹 r-x, 기타 r-x가 된다. ② 777, ③ 644, ④ 555에 해당한다."},{"id":"S3-17","s":3,"topic":"서버 프로그램 구현 · MVC","q":"MVC 패턴에서 사용자 요청을 받아 모델과 뷰를 연결하고 전체 흐름을 제어하는 구성 요소는?","o":["모델(Model)","뷰(View)","컨트롤러(Controller)","리포지토리(Repository)"],"a":2,"e":"정답 ③ 컨트롤러는 사용자 입력을 처리하고 모델과 뷰를 연결해 흐름을 제어한다. ① 모델은 데이터와 비즈니스 로직을 담당, ② 뷰는 사용자에게 보여 주는 화면을 담당, ④ 리포지토리는 데이터 접근을 캡슐화하는 계층으로 MVC의 3요소가 아니다."},{"id":"S3-18","s":3,"topic":"프로그래밍 언어 활용 · 스크립트 언어","q":"다음 중 스크립트 언어에 해당하지 않는 것은?","o":["JavaScript","Python","PHP","C"],"a":3,"e":"정답 ④ C는 컴파일 언어로, 소스 코드를 기계어로 번역한 뒤 실행한다. JavaScript, Python, PHP는 별도의 컴파일 없이 인터프리터로 실행되는 스크립트 언어로 분류한다."},{"id":"S3-19","s":3,"topic":"응용 SW 기초 · TCP 연결","q":"TCP의 3-way handshake 연결 설정 순서로 옳은 것은?","o":["SYN → SYN+ACK → ACK","SYN → ACK → SYN+ACK","ACK → SYN → SYN+ACK","SYN+ACK → SYN → ACK"],"a":0,"e":"정답 ① 클라이언트가 SYN을 보내고, 서버가 SYN+ACK로 응답하며, 클라이언트가 ACK를 보내 연결이 성립된다. ②~④는 순서가 바뀐 오답으로, 연결 종료는 FIN·ACK를 주고받는 4-way handshake로 이루어진다."},{"id":"S3-20","s":3,"topic":"응용 SW 기초 · 교착상태","q":"교착상태(Deadlock) 발생의 4가지 필요조건에 해당하지 않는 것은?","o":["상호 배제","점유 및 대기","선점(Preemption)","순환 대기"],"a":2,"e":"정답 ③ 교착상태의 필요조건은 상호 배제, 점유 및 대기, 비선점(No Preemption), 순환 대기다. '선점'이 허용되면 다른 프로세스가 자원을 빼앗을 수 있어 교착상태가 성립하지 않으므로, 선점은 조건이 아니라 교착상태를 막는 방법이다."},{"id":"S4-01","s":4,"topic":"IT 프로젝트 · 스토리지","q":"동일한 데이터를 두 개 이상의 디스크에 똑같이 저장(미러링)하여 한 디스크가 고장 나도 데이터를 유지하는 RAID 레벨은?","o":["RAID 0","RAID 1","RAID 5","RAID 6"],"a":1,"e":"정답 ② RAID 1은 미러링으로 최소 2개 디스크가 필요하고 전체 용량의 절반만 사용한다. ① RAID 0은 스트라이핑만 하여 성능은 좋지만 복구 기능이 없다. ③ RAID 5는 패리티를 디스크에 분산 저장하며 최소 3개, ④ RAID 6은 이중 패리티로 디스크 2개 고장까지 견디며 최소 4개가 필요하다."},{"id":"S4-02","s":4,"topic":"IT 프로젝트 · 스토리지","q":"네트워크에 직접 연결되어 파일 단위로 데이터를 공유하는 스토리지 방식은?","o":["DAS","NAS","SAN","RAID"],"a":1,"e":"정답 ② NAS는 이더넷 등 네트워크에 연결해 파일 단위(NFS/SMB)로 접근한다. ① DAS는 서버에 직접 연결하는 방식, ③ SAN은 파이버 채널 같은 전용망에서 블록 단위로 접근하는 스토리지 전용 네트워크, ④ RAID는 여러 디스크를 묶어 성능·가용성을 높이는 기술이다."},{"id":"S4-03","s":4,"topic":"IT 프로젝트 · 네트워크 장비","q":"OSI 7계층 중 네트워크 계층(3계층)에서 IP 주소를 기반으로 최적의 경로를 결정하는 장비는?","o":["리피터","브리지","라우터","게이트웨이"],"a":2,"e":"정답 ③ 라우터는 3계층에서 IP 주소를 보고 경로를 선택한다. ① 리피터는 1계층에서 약해진 신호를 증폭, ② 브리지는 2계층에서 MAC 주소로 프레임을 전달, ④ 게이트웨이는 서로 다른 프로토콜을 사용하는 네트워크를 연결한다."},{"id":"S4-04","s":4,"topic":"IT 프로젝트 · 고가용성","q":"여러 서버에 트래픽을 분산시켜 특정 서버에 부하가 집중되지 않게 하고, 장애 시 정상 서버로 우회시키는 장비나 기술은?","o":["로드 밸런서(Load Balancer)","프록시 서버(Proxy Server)","방화벽(Firewall)","스위치(Switch)"],"a":0,"e":"정답 ① 로드 밸런서는 부하 분산과 장애 극복으로 가용성을 높인다. ② 프록시 서버는 클라이언트 대신 요청을 중계하며 캐시·접근 제어에 쓰이고, ③ 방화벽은 정책에 따라 트래픽을 허용·차단하며, ④ 스위치는 같은 네트워크에서 프레임을 전달한다."},{"id":"S4-05","s":4,"topic":"IT 프로젝트 · 클라우드","q":"클라우드 서비스 중 서버·스토리지·네트워크 같은 인프라를 가상화해 제공하고, 사용자가 운영체제와 애플리케이션을 직접 관리하는 형태는?","o":["IaaS","PaaS","SaaS","DaaS"],"a":0,"e":"정답 ① IaaS는 인프라를 서비스로 제공한다. ② PaaS는 개발·실행 플랫폼을 제공하고 사용자는 애플리케이션만 관리, ③ SaaS는 완성된 소프트웨어를 서비스로 제공, ④ DaaS는 가상 데스크톱을 서비스로 제공한다."},{"id":"S4-06","s":4,"topic":"IT 프로젝트 · 신기술","q":"빅데이터의 3V에 해당하지 않는 것은?","o":["규모(Volume)","다양성(Variety)","속도(Velocity)","정확성(Veracity)"],"a":3,"e":"정답 ④ 정확성(Veracity)은 5V(3V + Veracity + Value)에 포함되는 특성이지만 3V에는 해당하지 않는다. ① 규모, ② 다양성, ③ 속도가 빅데이터의 3V다."},{"id":"S4-07","s":4,"topic":"IT 프로젝트 · DB 구축 관리","q":"DBMS의 필수 기능 3가지에 해당하지 않는 것은?","o":["정의 기능","조작 기능","제어 기능","번역 기능"],"a":3,"e":"정답 ④ DBMS의 필수 기능은 데이터 정의(DDL), 조작(DML), 제어(DCL)다. 번역 기능은 컴파일러나 인터프리터의 역할로 DBMS의 필수 기능이 아니다."},{"id":"S4-08","s":4,"topic":"SW 개발 보안 · 암호화","q":"다음 중 비대칭 키(공개 키) 암호화 알고리즘이 아닌 것은?","o":["RSA","ECC","AES","DSA"],"a":2,"e":"정답 ③ AES는 대표적인 대칭 키 암호 알고리즘이다. ① RSA는 소인수분해의 어려움을 이용한 비대칭 알고리즘, ② ECC는 타원곡선 기반 비대칭 알고리즘, ④ DSA는 전자서명에 사용하는 비대칭 알고리즘이다. 대칭 키에는 DES, 3DES, AES, SEED, ARIA 등이 있다."},{"id":"S4-09","s":4,"topic":"SW 개발 보안 · 해시","q":"해시(Hash) 함수에 대한 설명으로 옳지 않은 것은?","o":["임의 길이의 입력을 고정 길이의 값으로 변환한다","일방향성이 있어 해시값으로 원문을 복원하기 어렵다","무결성 검증에 사용된다","같은 입력에 대해 매번 다른 해시값이 나온다"],"a":3,"e":"정답 ④ 해시 함수는 같은 입력에 항상 같은 값을 출력하는 결정성을 가진다. ①~③은 해시의 특징이며, 무결성 검증은 원본과 전송본의 해시값을 비교해 수행한다. 대표적으로 SHA-256, MD5 등이 있다."},{"id":"S4-10","s":4,"topic":"SW 개발 보안 · 전자서명","q":"전자서명에서 송신자가 자신의 개인키로 서명하고 수신자가 송신자의 공개키로 검증할 때 보장되는 성질로 가장 적절한 것은?","o":["기밀성","부인방지","가용성","익명성"],"a":1,"e":"정답 ② 개인키로 서명하면 그 키의 소유자만 서명을 만들 수 있으므로 송신자가 전송 사실을 부인하지 못한다(부인방지). ① 기밀성은 암호화로 내용을 숨기는 성질, ③ 가용성은 서비스를 지속적으로 제공하는 성질, ④ 익명성은 전자서명의 목적과 거리가 멀다."},{"id":"S4-11","s":4,"topic":"SW 개발 보안 · 시큐어 코딩","q":"SQL 삽입(SQL Injection) 공격을 방어하기 위한 방법으로 가장 적절한 것은?","o":["입력값을 문자열로 연결해 쿼리를 만든다","Prepared Statement(매개변수 바인딩)를 사용한다","오류 메시지를 사용자에게 그대로 노출한다","클라이언트에서만 입력값을 검증한다"],"a":1,"e":"정답 ② Prepared Statement는 쿼리 구조와 입력값을 분리해 조작된 SQL이 실행되지 않게 한다. ① 문자열 연결은 취약점의 원인이고, ③ 오류 메시지 노출은 공격자에게 정보를 주는 위험한 방식이며, ④ 클라이언트 검증만으로는 우회될 수 있어 서버 측 검증이 필수다."},{"id":"S4-12","s":4,"topic":"SW 개발 보안 · XSS","q":"크로스사이트 스크립트(XSS) 공격에 대한 설명으로 옳은 것은?","o":["악성 스크립트를 다른 사용자의 브라우저에서 실행시킨다","SQL 쿼리를 조작해 데이터베이스 정보를 빼낸다","대량의 패킷을 보내 서버를 마비시킨다","네트워크 패킷을 몰래 도청한다"],"a":0,"e":"정답 ① XSS는 게시글이나 URL에 스크립트를 넣어 다른 사용자의 브라우저에서 실행되게 한다. 대응은 출력 시 HTML 인코딩, 입력값 검증, 쿠키 HttpOnly 설정 등이다. ②는 SQL 삽입, ③은 DoS/DDoS, ④는 스니핑이다."},{"id":"S4-13","s":4,"topic":"SW 개발 보안 · 보안 3요소","q":"정보 보안의 3대 요소(CIA)에 해당하지 않는 것은?","o":["기밀성(Confidentiality)","무결성(Integrity)","가용성(Availability)","확장성(Scalability)"],"a":3,"e":"정답 ④ 확장성은 성능·구조적 특성으로 보안 3요소가 아니다. ① 기밀성은 인가된 사용자만 정보를 볼 수 있게 하는 것, ② 무결성은 정보가 허용 없이 변조되지 않은 것, ③ 가용성은 필요할 때 서비스를 사용할 수 있는 것이다."},{"id":"S4-14","s":4,"topic":"시스템 보안 · 서비스 공격","q":"다음 중 서비스 거부(DoS/DDoS) 공격에 해당하지 않는 것은?","o":["SYN Flooding","UDP Flooding","Ping of Death","스니핑(Sniffing)"],"a":3,"e":"정답 ④ 스니핑은 네트워크를 지나가는 패킷을 도청하는 수동적 공격으로 서비스 마비와 다르다. ① SYN Flooding은 TCP 연결 대기 큐를 고갈시키고, ② UDP Flooding은 대량의 UDP 패킷을 보내며, ③ Ping of Death는 비정상적으로 큰 ICMP 패킷으로 시스템을 다운시킨다."},{"id":"S4-15","s":4,"topic":"시스템 보안 · 접근통제","q":"사용자에게 직접 권한을 주지 않고 조직 내 역할(직무)에 권한을 부여한 뒤 사용자를 역할에 배정하는 접근통제 모델은?","o":["MAC(강제적 접근통제)","DAC(임의적 접근통제)","RBAC(역할 기반 접근통제)","DAC와 MAC의 혼합"],"a":2,"e":"정답 ③ RBAC은 역할에 권한을 매핑해 권한 관리 부담을 줄인다. ① MAC은 보안 등급(레이블)과 정책에 따라 시스템이 강제하며 사용자가 임의로 권한을 넘길 수 없다. ② DAC는 데이터 소유자가 권한을 임의로 부여한다. ④는 별도의 혼합 개념이다."},{"id":"S4-16","s":4,"topic":"시스템 보안 · 보안 솔루션","q":"IDS와 IPS에 대한 설명으로 옳은 것은?","o":["IDS는 인라인으로 트래픽을 차단하고 IPS는 탐지만 한다","IPS는 탐지한 공격을 차단할 수 있고 IDS는 주로 탐지·경고한다","둘 다 암호화만 담당한다","IDS는 서버 백신, IPS는 방화벽의 다른 이름이다"],"a":1,"e":"정답 ② IPS는 인라인으로 트래픽을 검사해 공격을 차단할 수 있고, IDS는 미러링된 트래픽을 분석해 탐지·경고한다. ①은 반대 설명이다. ③ 암호화는 암호 알고리즘의 역할, ④ 백신·방화벽과는 다른 솔루션이다."},{"id":"S4-17","s":4,"topic":"시스템 보안 · 로그 분석","q":"리눅스에서 로그인 실패 기록을 저장하는 로그 파일은?","o":["/var/log/wtmp","/var/log/btmp","/var/log/lastlog","/var/log/messages"],"a":1,"e":"정답 ② /var/log/btmp는 실패한 로그인 시도를 기록한다. ① wtmp는 로그인·로그아웃 등 성공 기록과 시스템 상태, ③ lastlog는 각 사용자의 마지막 로그인 정보, ④ messages는 커널·시스템의 일반 메시지를 기록한다."},{"id":"S4-18","s":4,"topic":"시스템 보안 · 취약점 분석","q":"다음 중 네트워크 대상의 열린 포트와 서비스를 스캔하는 취약점 분석 도구는?","o":["nmap","tcpdump","Tripwire","John the Ripper"],"a":0,"e":"정답 ① nmap은 포트 스캔과 서비스·OS 탐지에 쓰인다. ② tcpdump는 패킷 캡처, ③ Tripwire는 파일 무결성 점검, ④ John the Ripper는 비밀번호 크래킹 도구다."},{"id":"S4-19","s":4,"topic":"IT 프로젝트 · 일정 관리","q":"작업 간 의존 관계를 네트워크로 표현하고, 가장 긴 경로인 임계 경로(Critical Path)를 찾아 프로젝트 최소 완료 기간을 구하는 기법은?","o":["간트 차트(Gantt Chart)","PERT","CPM(Critical Path Method)","LOC"],"a":2,"e":"정답 ③ CPM은 임계 경로를 계산해 프로젝트 최소 완료 기간을 구한다. ① 간트 차트는 시간 축에 작업을 막대로 표시하지만 의존 관계와 임계 경로 계산에는 적합하지 않다. ② PERT는 낙관·기대·비관치로 기간을 확률적으로 추정하고, ④ LOC는 코드 라인 수로 규모를 산정하는 비용산정 기법이다."},{"id":"S4-20","s":4,"topic":"IT 프로젝트 · 위험 관리","q":"위험 대응 전략 중 보험 가입이나 외주 계약으로 위험의 영향을 제3자에게 넘기는 것은?","o":["회피(Avoid)","전가(Transfer)","완화(Mitigate)","수용(Accept)"],"a":1,"e":"정답 ② 전가는 위험을 보험이나 계약으로 제3자에게 이전한다. ① 회피는 위험 원인을 제거하거나 계획을 바꾸는 것, ③ 완화는 발생 확률이나 영향을 줄이는 것, ④ 수용은 위험을 감수하기로 결정하고 예비비를 두는 것이다."}],"notes":[{"s":1,"t":"요구사항 개발 프로세스 · 분석 기법","tags":"요구사항 도출 분석 명세 확인 델파이 브레인스토밍 롤플레잉 SRS 기능 비기능","html":"<h4>4단계 프로세스</h4><div class='tw'><table class='tbl'><thead><tr><th>단계</th><th>내용</th><th>대표 기법</th></tr></thead><tbody><tr><td>도출</td><td>이해관계자의 요구를 수집</td><td>인터뷰, 설문, 브레인스토밍, 델파이, 롤플레잉, 워크숍, 벤치마킹</td></tr><tr><td>분석</td><td>요구를 구조화·검증</td><td>자료 흐름도(DFD), 자료 사전(DD), UML, CASE</td></tr><tr><td>명세</td><td>문서로 확정</td><td>요구사항 명세서(SRS), 기능/비기능 요구사항</td></tr><tr><td>확인</td><td>요구가 맞는지 검증</td><td>요구사항 검토, 프로토타이핑, 인수 테스트</td></tr></tbody></table></div><h4>분류</h4><p><b>기능 요구사항</b>: 시스템이 무엇을 해야 하는가(입력·처리·출력). <b>비기능 요구사항</b>: 성능, 보안, 품질, 인터페이스, 제약.</p><div class='tip'><b>암기 팁</b> 도출은 '사람에게 묻는 일'(인터뷰·설문·델파이), 분석은 '그림으로 정리하는 일'(DFD·UML), 확인은 '다시 물어보는 일'(검토·프로토타입).</div><div class='trap'><b>함정</b> 델파이 기법은 '전문가 합의' 방식이라 사용자 인터뷰와 구분된다. 롤플레잉은 사용자가 직접 역할을 연기해 요구를 끌어내는 기법이다.</div>"},{"s":1,"t":"UML 다이어그램 13종 (구조 6 · 행위 7)","tags":"UML 구조적 행위적 클래스 객체 컴포넌트 배치 패키지 복합체 유스케이스 시퀀스 커뮤니케이션 상태 활동","html":"<div class='tw'><table class='tbl'><thead><tr><th>구분</th><th>다이어그램</th><th>핵심</th></tr></thead><tbody><tr><td rowspan='6'>구조적<br>(정적)</td><td>클래스</td><td>클래스·속성·메서드·관계</td></tr><tr><td>객체</td><td>인스턴스와 연결</td></tr><tr><td>컴포넌트</td><td>물리적 모듈과 의존 관계</td></tr><tr><td>배치</td><td>하드웨어 노드에 컴포넌트 배치</td></tr><tr><td>패키지</td><td>요소를 그룹으로 묶음</td></tr><tr><td>복합체 구조</td><td>클래스 내부 구조</td></tr><tr><td rowspan='7'>행위적<br>(동적)</td><td>유스케이스</td><td>사용자 관점 기능</td></tr><tr><td>시퀀스</td><td>시간 순서 메시지</td></tr><tr><td>커뮤니케이션</td><td>객체 간 연결 중심 메시지</td></tr><tr><td>상태</td><td>객체 상태 변화</td></tr><tr><td>활동</td><td>업무 흐름(순서도)</td></tr><tr><td>상호작용 개요</td><td>활동 + 시퀀스</td></tr><tr><td>타이밍</td><td>시간 제약</td></tr></tbody></table></div><div class='tip'><b>암기 팁</b> '구조는 무엇이 있는가(클·객·컴·배·패·복)', '행위는 무엇이 움직이는가(유·시·커·상·활·상호·타)'.</div>"},{"s":1,"t":"UML 관계 6가지 · 다중도","tags":"UML 관계 연관 집합 포함 일반화 의존 실체화 다중도","html":"<div class='tw'><table class='tbl'><thead><tr><th>관계</th><th>표기</th><th>의미</th></tr></thead><tbody><tr><td>연관</td><td>실선</td><td>사물 간 연결(사용·소유 등)</td></tr><tr><td>집합</td><td>빈 마름모</td><td>약한 소유, 부분이 독립 가능(팀–선수)</td></tr><tr><td>포함</td><td>채운 마름모</td><td>강한 소유, 전체가 사라지면 부분도 사라짐(주문–주문항목)</td></tr><tr><td>일반화</td><td>빈 삼각형 실선</td><td>상속(부모–자식)</td></tr><tr><td>의존</td><td>점선 화살표</td><td>한쪽이 다른 쪽을 일시적으로 사용</td></tr><tr><td>실체화</td><td>점선 + 빈 삼각형</td><td>인터페이스를 구현</td></tr></tbody></table></div><p>다중도: 1(정확히 하나), 0..1(없거나 하나), *(0 이상), 1..*(1 이상).</p><div class='trap'><b>함정</b> 마름모가 '채워져 있으면 포함(강한 소유)', '비어 있으면 집합(약한 소유)'이다. 문제에서 '생명주기에 종속'이라는 말이 나오면 포함이다.</div>"},{"s":1,"t":"럼바우 분석 · CASE · 추적성 매트릭스","tags":"럼바우 객체 모델링 동적 기능 자료흐름도 상태 CASE 요구사항 추적성 매트릭스","html":"<div class='tw'><table class='tbl'><thead><tr><th>모델링</th><th>다이어그램</th><th>관점</th></tr></thead><tbody><tr><td>객체 모델링</td><td>객체 다이어그램</td><td>정적 구조(객체·속성·관계)</td></tr><tr><td>동적 모델링</td><td>상태 다이어그램</td><td>상태 변화·이벤트</td></tr><tr><td>기능 모델링</td><td>자료 흐름도(DFD)</td><td>입력→처리→출력</td></tr></tbody></table></div><p>순서는 <b>객체 → 동적 → 기능</b> 모델링이다.</p><h4>요구사항 추적성 매트릭스</h4><p>요구사항이 설계·구현·테스트까지 어떻게 반영됐는지 추적하는 표. 요구사항 ID를 행·열로 놓고 연결 관계를 표시한다.</p><h4>CASE</h4><p>요구사항 분석·설계·구현을 자동화하는 도구. 상위 CASE(분석·설계), 하위 CASE(구현·테스트), 통합 CASE로 나뉜다.</p>"},{"s":1,"t":"UI 설계 도구 · UI 원칙 · 감성공학","tags":"UI 와이어프레임 스토리보드 목업 프로토타입 직관성 유효성 학습성 유연성 감성공학","html":"<div class='tw'><table class='tbl'><thead><tr><th>도구</th><th>특징</th></tr></thead><tbody><tr><td>와이어프레임</td><td>뼈대·영역 배치를 선으로. 디자인 전 구조 검토</td></tr><tr><td>스토리보드</td><td>화면 흐름 + 설명·인터랙션까지 문서화. 가장 상세한 설계 문서</td></tr><tr><td>목업</td><td>실제 화면처럼 보이는 정적 모형</td></tr><tr><td>프로토타입</td><td>동작을 흉내 내 상호작용 검증</td></tr></tbody></table></div><h4>UI 4원칙</h4><p><b>직관성</b>(누구나 쉽게 이해), <b>유효성</b>(목적 달성), <b>학습성</b>(쉽게 배움), <b>유연성</b>(오류 최소화·다양한 요구 수용).</p><h4>감성공학 3단계</h4><p>① 감성 어휘 수집·분류 → ② 감성 요소와 물리적 디자인 특성의 관계 규명 → ③ 구현.</p><div class='tip'><b>구분 팁</b> '화면 흐름과 설명이 함께 있으면 스토리보드', '색 없이 네모·선만 있으면 와이어프레임', '눌러서 움직이면 프로토타입'.</div>"},{"s":1,"t":"소프트웨어 아키텍처 패턴","tags":"아키텍처 계층 클라이언트 서버 MVC 파이프 필터 브로커 이벤트버스 블랙보드","html":"<div class='tw'><table class='tbl'><thead><tr><th>패턴</th><th>구조</th><th>적합한 예</th></tr></thead><tbody><tr><td>계층(Layered)</td><td>상위가 하위에만 의존하는 층</td><td>OSI, 일반 애플리케이션</td></tr><tr><td>클라이언트-서버</td><td>요청자와 제공자 분리</td><td>웹, DB 서버</td></tr><tr><td>MVC</td><td>모델·뷰·컨트롤러 분리</td><td>GUI, 웹 프레임워크</td></tr><tr><td>파이프-필터</td><td>데이터 스트림을 단계별 처리</td><td>컴파일러, 신호 처리</td></tr><tr><td>브로커</td><td>중개자가 컴포넌트 연결</td><td>분산 시스템, 미들웨어</td></tr><tr><td>이벤트-버스</td><td>이벤트 채널로 송수신</td><td>이벤트 기반 시스템</td></tr><tr><td>블랙보드</td><td>공유 저장소를 여러 전문가가 갱신</td><td>AI, 음성 인식</td></tr></tbody></table></div><div class='trap'><b>함정</b> '컴파일러'가 나오면 파이프-필터다. '경로 선택'이 나오면 라우터(네트워크 장비)이고 아키텍처 패턴과 혼동하지 말 것.</div>"},{"s":1,"t":"결합도 · 응집도 순서 (단골 1문제)","tags":"결합도 응집도 자료 스탬프 제어 외부 공통 내용 우연 논리 시간 절차 통신 순차 기능","html":"<h4>결합도: 낮을수록 좋다</h4><div class='tw'><table class='tbl'><thead><tr><th>낮음 → 높음</th><th>의미</th></tr></thead><tbody><tr><td>자료(Data)</td><td>값만 주고받음</td></tr><tr><td>스탬프(Stamp)</td><td>자료구조(객체) 전체를 전달</td></tr><tr><td>제어(Control)</td><td>제어 플래그·신호를 전달</td></tr><tr><td>외부(External)</td><td>외부 환경·장치에 의존</td></tr><tr><td>공통(Common)</td><td>전역 변수를 공유</td></tr><tr><td>내용(Content)</td><td>다른 모듈 내부에 직접 접근</td></tr></tbody></table></div><h4>응집도: 높을수록 좋다</h4><div class='tw'><table class='tbl'><thead><tr><th>낮음 → 높음</th><th>의미</th></tr></thead><tbody><tr><td>우연적</td><td>아무 관련 없는 요소가 모임</td></tr><tr><td>논리적</td><td>비슷한 성격의 처리(if로 분기)</td></tr><tr><td>시간적</td><td>특정 시점에 함께 처리(초기화)</td></tr><tr><td>절차적</td><td>정해진 순서로 처리</td></tr><tr><td>통신적(교환적)</td><td>같은 입력·출력을 사용</td></tr><tr><td>순차적</td><td>앞 처리 결과가 뒤 처리 입력</td></tr><tr><td>기능적</td><td>하나의 기능만 수행</td></tr></tbody></table></div><div class='tip'><b>암기 팁</b> 결합도 '<b>자·스·제·외·공·내</b>', 응집도 '<b>우·논·시·절·통·순·기</b>'. 문제에 '가장 나쁜/가장 높은'과 '가장 좋은/가장 높은'이 뒤섞여 나오니 결합도·응집도 단어를 먼저 확인할 것.</div>"},{"s":1,"t":"객체지향 5원칙(SOLID) · 디자인 패턴 분류","tags":"SOLID SRP OCP LSP ISP DIP 디자인 패턴 생성 구조 행위 싱글턴 퍼사드 전략 옵서버","html":"<div class='tw'><table class='tbl'><thead><tr><th>원칙</th><th>한 줄</th></tr></thead><tbody><tr><td>SRP</td><td>클래스는 하나의 책임만</td></tr><tr><td>OCP</td><td>확장에는 열림, 변경에는 닫힘</td></tr><tr><td>LSP</td><td>자식은 부모를 대체할 수 있어야</td></tr><tr><td>ISP</td><td>인터페이스를 목적별로 작게 분리</td></tr><tr><td>DIP</td><td>구현이 아닌 추상화에 의존</td></tr></tbody></table></div><h4>GoF 패턴 분류</h4><div class='tw'><table class='tbl'><thead><tr><th>분류</th><th>패턴</th></tr></thead><tbody><tr><td>생성(5)</td><td>Abstract Factory, Builder, Factory Method, Prototype, Singleton</td></tr><tr><td>구조(7)</td><td>Adapter, Bridge, Composite, Decorator, Facade, Flyweight, Proxy</td></tr><tr><td>행위(11)</td><td>Chain of Responsibility, Command, Interpreter, Iterator, Mediator, Memento, Observer, State, Strategy, Template Method, Visitor</td></tr></tbody></table></div><div class='tip'><b>한 줄 정의</b> 퍼사드=복잡한 것을 하나의 창구로, 어댑터=규격 변환, 데코레이터=기능을 덧붙임, 프록시=대리 접근, 옵서버=변화 통지, 전략=알고리즘 교체, 템플릿 메서드=골격 고정·세부 교체.</div>"},{"s":1,"t":"SDLC 모델 · 애자일(XP·스크럼)","tags":"생명주기 폭포수 프로토타입 나선형 반복 점진 V모델 애자일 XP 스크럼 스프린트 백로그 번다운","html":"<div class='tw'><table class='tbl'><thead><tr><th>모델</th><th>핵심</th><th>장·단점</th></tr></thead><tbody><tr><td>폭포수</td><td>단계를 순차 진행</td><td>명확·문서화 좋음 / 변경 어려움</td></tr><tr><td>프로토타입</td><td>시제품으로 요구 확인</td><td>요구 불명확할 때 / 관리 부담</td></tr><tr><td>나선형</td><td>계획→위험분석→개발→평가 반복</td><td>대규모·고위험 / 위험 분석 비용</td></tr><tr><td>반복/점진</td><td>기능을 나눠 여러 번 개발</td><td>빠른 피드백 / 통합 관리 필요</td></tr><tr><td>V 모델</td><td>설계 단계와 테스트 단계 대응</td><td>검증 강조 / 유연성 낮음</td></tr></tbody></table></div><h4>XP 5가치</h4><p>의사소통, 단순성, 피드백, 용기, 존중. 실천: 짧은 릴리스, 페어 프로그래밍, 테스트 주도 개발(TDD), 리팩터링, 지속적 통합.</p><h4>스크럼</h4><p>제품 백로그 → 스프린트 백로그 → 스프린트(2~4주) → 데일리 스크럼 → 스프린트 리뷰·회고. 번다운 차트로 남은 작업을 표시.</p><div class='trap'><b>함정</b> XP 가치에 '문서화'는 없다. 나선형의 핵심은 '위험 분석'이다.</div>"},{"s":1,"t":"비용산정 · 일정 관리","tags":"비용산정 LOC FP COCOMO 델파이 푸트남 간트 CPM PERT 임계경로","html":"<div class='tw'><table class='tbl'><thead><tr><th>기법</th><th>내용</th></tr></thead><tbody><tr><td>LOC</td><td>코드 라인 수 기준. 작업량은 쉽지만 사전 추정이 어렵고 언어에 좌우됨</td></tr><tr><td>FP(기능 점수)</td><td>입력·출력·조회·파일·인터페이스 수로 규모 산정. 언어 독립적</td></tr><tr><td>COCOMO</td><td>조직형(&lt;5만), 반분리형(5만~30만), 내장형(&gt;30만)</td></tr><tr><td>델파이</td><td>전문가 여러 명의 추정치를 반복 합의</td></tr><tr><td>푸트남</td><td>생명주기 전 단계의 노력 분포를 확률로 추정</td></tr></tbody></table></div><h4>일정 관리</h4><p><b>간트 차트</b>: 작업을 막대로 시간 축에 표시. <b>CPM</b>: 의존 관계 네트워크에서 임계 경로(가장 긴 경로)=최소 완료 기간. <b>PERT</b>: (낙관+4×기대+비관)/6로 기간을 확률 추정.</p><div class='tip'><b>브룩스 법칙</b> '늦어진 프로젝트에 사람을 더 넣으면 더 늦어진다' — 인력 추가가 일정 단축을 보장하지 않는다.</div>"},{"s":1,"t":"테스트 기법 · 커버리지 강도","tags":"화이트박스 블랙박스 기초경로 조건 루프 동등분할 경계값 결정테이블 문장 결정 다중조건 MC/DC","html":"<div class='tw'><table class='tbl'><thead><tr><th>구분</th><th>기법</th><th>기준</th></tr></thead><tbody><tr><td rowspan='4'>화이트박스</td><td>기초 경로 검사</td><td>순환 복잡도만큼 경로 수행</td></tr><tr><td>조건 검사</td><td>각 조건의 참·거짓</td></tr><tr><td>루프 검사</td><td>0회·1회·다수·경계 반복</td></tr><tr><td>데이터 흐름 검사</td><td>변수 정의·사용 경로</td></tr><tr><td rowspan='4'>블랙박스</td><td>동등 분할</td><td>같은 결과가 나오는 입력을 묶음</td></tr><tr><td>경계값 분석</td><td>경계에서 오류가 많다는 가정</td></tr><tr><td>결정 테이블</td><td>조건 조합별 동작</td></tr><tr><td>상태 전이·오류 추정</td><td>상태 변화·경험 기반 오류</td></tr></tbody></table></div><h4>커버리지 강도</h4><p>문장 &lt; 결정(분기) &lt; 조건 &lt; 조건/결정 &lt; 변경조건/결정(MC/DC) &lt; 다중조건.</p><div class='trap'><b>함정</b> '경계값 분석'은 블랙박스다. '문장 커버리지 100%면 모든 분기를 수행했다'는 틀린 말이다(if 없이 실행되는 문장만 수행할 수 있음).</div>"},{"s":1,"t":"통합 테스트 · 테스트 오라클 · 하네스","tags":"통합 테스트 빅뱅 상향식 하향식 샌드위치 드라이버 스텁 오라클 하네스","html":"<div class='tw'><table class='tbl'><thead><tr><th>방식</th><th>특징</th><th>대역</th></tr></thead><tbody><tr><td>빅뱅</td><td>모든 모듈을 한 번에 통합</td><td>-</td></tr><tr><td>상향식</td><td>하위 모듈부터 통합</td><td>드라이버</td></tr><tr><td>하향식</td><td>상위 모듈부터 통합</td><td>스텁</td></tr><tr><td>샌드위치</td><td>상향·하향 혼합</td><td>둘 다</td></tr></tbody></table></div><h4>테스트 오라클</h4><p>참(모든 입력 정확) · 샘플링(일부만) · 휴리스틱(일부 정확+추정) · 추정(결과 추정).</p><h4>테스트 하네스 구성</h4><p>테스트 드라이버, 스텁, 테스트 케이스·스크립트, 테스트 슈트, 목 오브젝트.</p><div class='tip'><b>구분</b> 드라이버는 '테스트를 호출하는 상위 대역'(상향식), 스텁은 '호출받는 하위 대역'(하향식). 오라클은 판정 기준이라 하네스 구성요소가 아니다.</div>"},{"s":1,"t":"제품 소프트웨어 패키징 · DRM","tags":"패키징 DRM 콘텐츠 제공자 패키저 클리어링하우스 DRM 컨트롤러 보안 컨테이너","html":"<p>패키징: 개발된 소프트웨어를 사용자가 설치·실행할 수 있는 형태로 묶고, 매뉴얼·버전·릴리스 노트를 포함해 배포하는 과정.</p><h4>DRM 구성 요소</h4><div class='tw'><table class='tbl'><thead><tr><th>요소</th><th>역할</th></tr></thead><tbody><tr><td>콘텐츠 제공자</td><td>콘텐츠를 소유·공급</td></tr><tr><td>콘텐츠 분배자</td><td>유통(마켓)</td></tr><tr><td>패키저</td><td>콘텐츠를 암호화해 패키징</td></tr><tr><td>DRM 컨트롤러</td><td>사용 권한 제어</td></tr><tr><td>보안 컨테이너</td><td>암호화된 콘텐츠 보관</td></tr><tr><td>클리어링 하우스</td><td>라이선스 발급·결제·정산</td></tr><tr><td>콘텐츠 소비자</td><td>콘텐츠 사용</td></tr></tbody></table></div><div class='trap'><b>함정</b> '라이선스 발급·정산'은 클리어링 하우스, '암호화·묶음'은 패키저, '권한 제어'는 DRM 컨트롤러다.</div>"},{"s":1,"t":"인터페이스 설계·구현 (EAI·JSON·AJAX)","tags":"인터페이스 EAI ESB 포인트투포인트 허브앤스포크 메시지버스 JSON XML AJAX REST SOAP","html":"<h4>EAI 구축 유형</h4><div class='tw'><table class='tbl'><thead><tr><th>유형</th><th>특징</th></tr></thead><tbody><tr><td>Point-to-Point</td><td>1:1 직접 연결, 시스템 늘면 복잡</td></tr><tr><td>Hub &amp; Spoke</td><td>중앙 허브 중계, 허브 장애 시 전체 영향</td></tr><tr><td>Message Bus</td><td>버스로 연결, 확장성·결합도 낮음</td></tr><tr><td>Hybrid</td><td>그룹 내 허브 + 그룹 간 버스</td></tr></tbody></table></div><h4>데이터 교환</h4><p><b>JSON</b>: 키-값 쌍, 가볍고 파싱이 쉬움. <b>XML</b>: 태그 기반, 구조 검증(DTD/XSD)에 강함. <b>AJAX</b>: 비동기 요청으로 화면 일부만 갱신. <b>REST</b>: 자원을 URI로 표현하고 HTTP 메서드(GET/POST/PUT/DELETE)를 사용. <b>SOAP</b>: XML 기반 엄격한 규약.</p><div class='tip'><b>보안</b> 인터페이스 구간은 IPSec(네트워크 계층), SSL/TLS(전송 계층)로 암호화하고, 데이터 무결성은 해시·전자서명으로 확인한다.</div>"},{"s":2,"t":"SQL 분류 (DDL·DML·DCL·TCL)","tags":"DDL DML DCL TCL CREATE ALTER DROP TRUNCATE INSERT UPDATE DELETE GRANT REVOKE COMMIT ROLLBACK","html":"<div class='tw'><table class='tbl'><thead><tr><th>분류</th><th>명령</th><th>설명</th></tr></thead><tbody><tr><td>DDL</td><td>CREATE, ALTER, DROP, TRUNCATE, RENAME</td><td>구조 정의·변경(자동 COMMIT)</td></tr><tr><td>DML</td><td>SELECT, INSERT, UPDATE, DELETE</td><td>데이터 조작</td></tr><tr><td>DCL</td><td>GRANT, REVOKE</td><td>권한 부여·회수</td></tr><tr><td>TCL</td><td>COMMIT, ROLLBACK, SAVEPOINT</td><td>트랜잭션 제어</td></tr></tbody></table></div><h4>DELETE vs TRUNCATE vs DROP</h4><div class='tw'><table class='tbl'><thead><tr><th>명령</th><th>성격</th><th>ROLLBACK</th></tr></thead><tbody><tr><td>DELETE</td><td>DML, 행 단위 삭제</td><td>가능</td></tr><tr><td>TRUNCATE</td><td>DDL, 전체 행 삭제(구조 유지)</td><td>불가</td></tr><tr><td>DROP</td><td>DDL, 테이블 자체 삭제</td><td>불가</td></tr></tbody></table></div><div class='trap'><b>함정</b> SELECT는 자주 DML로 분류되지만 '질의어(DQL)'로 따로 구분하기도 한다. 시험 선택지에서는 DML 묶음에 들어가는 경우가 많다.</div>"},{"s":2,"t":"SELECT 논리적 실행 순서","tags":"SELECT 실행순서 FROM WHERE GROUP BY HAVING ORDER BY","html":"<p>작성 순서: <span class='code'>SELECT → FROM → WHERE → GROUP BY → HAVING → ORDER BY</span></p><p>실행(논리) 순서: <b>FROM → WHERE → GROUP BY → HAVING → SELECT → ORDER BY</b></p><div class='tip'><b>왜 중요한가</b> SELECT에서 붙인 별칭(ALIAS)은 WHERE에서 사용할 수 없지만 ORDER BY에서는 사용할 수 있다(ORDER BY가 SELECT 뒤에 실행). 집계 함수는 WHERE에 쓸 수 없고 HAVING에 쓴다.</div><p><b>NULL</b>: 비교 연산으로 판정할 수 없어 IS NULL / IS NOT NULL을 사용. NVL(오라클), IFNULL(MySQL), COALESCE(표준)로 치환한다.</p>"},{"s":2,"t":"JOIN 총정리 · 결과 행 수 계산","tags":"JOIN INNER LEFT RIGHT FULL CROSS SELF OUTER 조인 행수","html":"<div class='tw'><table class='tbl'><thead><tr><th>조인</th><th>결과</th></tr></thead><tbody><tr><td>INNER JOIN</td><td>양쪽에 일치하는 행만</td></tr><tr><td>LEFT OUTER</td><td>왼쪽 전부 + 일치하는 오른쪽(없으면 NULL)</td></tr><tr><td>RIGHT OUTER</td><td>오른쪽 전부 + 일치하는 왼쪽</td></tr><tr><td>FULL OUTER</td><td>양쪽 전부(없는 쪽 NULL)</td></tr><tr><td>CROSS JOIN</td><td>모든 조합(행 수 = A×B)</td></tr><tr><td>SELF JOIN</td><td>같은 테이블을 별칭으로 두 번</td></tr></tbody></table></div><div class='tip'><b>계산 요령</b> LEFT OUTER JOIN 결과 행 수는 '왼쪽 행 수'가 기준이다. 단, 한 행에 여러 상대가 매칭되면 그만큼 늘어난다. 문제에서 '각각 1행과 일치'라는 조건을 꼭 확인할 것.</div><div class='trap'><b>함정</b> 조인 조건을 WHERE에 쓰는 것(암시적 조인)과 ON에 쓰는 것은 INNER에서는 같지만 OUTER JOIN에서는 결과가 달라진다.</div>"},{"s":2,"t":"서브쿼리 · 집합 연산자","tags":"서브쿼리 IN ANY ALL EXISTS UNION INTERSECT MINUS","html":"<h4>서브쿼리</h4><div class='tw'><table class='tbl'><thead><tr><th>구분</th><th>연산자</th></tr></thead><tbody><tr><td>단일 행</td><td>=, &lt;&gt;, &gt;, &lt;, &gt;=, &lt;=</td></tr><tr><td>다중 행</td><td>IN, ANY, ALL, EXISTS</td></tr></tbody></table></div><p>스칼라 서브쿼리는 SELECT 절에서 한 행·한 컬럼만 반환하고, 인라인 뷰는 FROM 절에서 사용한다.</p><h4>집합 연산자</h4><div class='tw'><table class='tbl'><thead><tr><th>연산자</th><th>의미</th><th>중복</th></tr></thead><tbody><tr><td>UNION</td><td>합집합</td><td>제거</td></tr><tr><td>UNION ALL</td><td>합집합</td><td>유지(빠름)</td></tr><tr><td>INTERSECT</td><td>교집합</td><td>제거</td></tr><tr><td>MINUS/EXCEPT</td><td>차집합</td><td>제거</td></tr></tbody></table></div><div class='trap'><b>함정</b> 집합 연산자는 컬럼 수와 타입이 같아야 하며, ORDER BY는 맨 마지막에 한 번만 쓴다. '='는 다중 행 서브쿼리에서 오류.</div>"},{"s":2,"t":"그룹 함수 · 윈도우 함수","tags":"ROLLUP CUBE GROUPING SETS RANK DENSE_RANK ROW_NUMBER LAG LEAD NTILE","html":"<h4>그룹 함수</h4><div class='tw'><table class='tbl'><thead><tr><th>함수</th><th>결과 집합 수(2개 인수)</th></tr></thead><tbody><tr><td>GROUP BY</td><td>1</td></tr><tr><td>ROLLUP(a,b)</td><td>3 : (a,b), (a), 전체</td></tr><tr><td>CUBE(a,b)</td><td>4 : (a,b), (a), (b), 전체</td></tr><tr><td>GROUPING SETS</td><td>지정한 조합만</td></tr></tbody></table></div><h4>순위 함수</h4><div class='tw'><table class='tbl'><thead><tr><th>함수</th><th>100, 100, 90</th></tr></thead><tbody><tr><td>RANK()</td><td>1, 1, 3</td></tr><tr><td>DENSE_RANK()</td><td>1, 1, 2</td></tr><tr><td>ROW_NUMBER()</td><td>1, 2, 3</td></tr></tbody></table></div><p>그 외: LAG/LEAD(이전·다음 행), NTILE(n)(n등분), SUM/AVG OVER(PARTITION BY ... ORDER BY ...) 누적 합.</p><div class='tip'><b>암기</b> 'RANK는 건너뛰고, DENSE는 빽빽하게, ROW_NUMBER는 무조건 줄 세우기'.</div>"},{"s":2,"t":"트리거 · 프로시저 · 사용자 정의 함수","tags":"트리거 프로시저 함수 절차형SQL 이벤트 OLD NEW","html":"<div class='tw'><table class='tbl'><thead><tr><th>구분</th><th>실행</th><th>반환</th></tr></thead><tbody><tr><td>트리거</td><td>이벤트 발생 시 자동</td><td>없음</td></tr><tr><td>프로시저</td><td>CALL로 직접 호출</td><td>없거나 OUT 파라미터</td></tr><tr><td>사용자 정의 함수</td><td>SELECT 문에서 호출</td><td>단일 값 RETURN</td></tr></tbody></table></div><p>트리거 구성: <b>이벤트</b>(INSERT/UPDATE/DELETE) + <b>조건</b>(WHEN) + <b>동작</b>(BEGIN~END). 행 레벨(FOR EACH ROW)과 문장 레벨이 있다.</p><div class='trap'><b>함정</b> 트리거는 '직접 호출'이 아니라 '자동 실행'이다. 프로시저는 SELECT 문 안에서 호출할 수 없고, 함수는 가능하다.</div><p>절차형 SQL는 조건문·반복문·예외 처리를 포함해 모듈화한 SQL이다.</p>"},{"s":2,"t":"키 6종 · 무결성 4종","tags":"기본키 후보키 대체키 슈퍼키 외래키 유일성 최소성 개체 참조 도메인","html":"<div class='tw'><table class='tbl'><thead><tr><th>키</th><th>정의</th></tr></thead><tbody><tr><td>슈퍼키</td><td>유일성만 만족(최소성 X)</td></tr><tr><td>후보키</td><td>유일성 + 최소성</td></tr><tr><td>기본키</td><td>후보키 중 선택, NULL·중복 불가</td></tr><tr><td>대체키</td><td>후보키 중 기본키가 아닌 것</td></tr><tr><td>외래키</td><td>다른 테이블의 기본키를 참조</td></tr><tr><td>복합키</td><td>두 개 이상 컬럼을 묶은 키</td></tr></tbody></table></div><h4>무결성</h4><p><b>개체 무결성</b>: 기본키는 NULL·중복 불가. <b>참조 무결성</b>: 외래키는 NULL이거나 참조 기본키 값과 같아야. <b>도메인 무결성</b>: 값이 정의된 타입·범위에 속해야. <b>사용자 정의 무결성</b>: 업무 규칙.</p>"},{"s":2,"t":"정규화 1~5NF · 이상현상","tags":"정규화 1NF 2NF 3NF BCNF 4NF 5NF 이상현상 함수종속 부분 이행","html":"<div class='tw'><table class='tbl'><thead><tr><th>정규형</th><th>제거 대상</th></tr></thead><tbody><tr><td>1NF</td><td>반복 그룹(모든 속성을 원자값으로)</td></tr><tr><td>2NF</td><td>부분 함수 종속(기본키 일부에만 종속)</td></tr><tr><td>3NF</td><td>이행적 함수 종속(A→B→C)</td></tr><tr><td>BCNF</td><td>모든 결정자가 후보키가 아닌 경우</td></tr><tr><td>4NF</td><td>다치 종속</td></tr><tr><td>5NF</td><td>조인 종속</td></tr></tbody></table></div><h4>이상현상</h4><p><b>삽입 이상</b>: 원하지 않는 값까지 넣어야 함. <b>삭제 이상</b>: 한 행 삭제 시 필요한 정보까지 사라짐. <b>갱신 이상</b>: 중복 저장된 값을 일부만 바꿔 불일치.</p><div class='tip'><b>암기</b> '1원자, 2부분, 3이행, B결정자, 4다치, 5조인'. 정규화는 무결성·중복 감소가 목적이고, 과도한 분해는 조인 증가로 조회 성능을 떨어뜨릴 수 있다(→ 반정규화).</div>"},{"s":2,"t":"뷰 · 인덱스","tags":"뷰 View 인덱스 Index 논리독립성 구체화된뷰 클러스터","html":"<h4>뷰</h4><p>정의만 저장하는 가상 테이블. 장점: 논리적 독립성, 보안(필요 컬럼만 노출), 사용 편의성. 단점: 정의 변경 어려움, 성능 저하 가능, 인덱스 자동 생성 없음.</p><h4>인덱스</h4><div class='tw'><table class='tbl'><thead><tr><th>구분</th><th>내용</th></tr></thead><tbody><tr><td>장점</td><td>검색(SELECT) 속도 향상</td></tr><tr><td>단점</td><td>저장 공간 추가, INSERT/UPDATE/DELETE 성능 저하</td></tr><tr><td>종류</td><td>B-트리, 비트맵, 해시, 클러스터형/비클러스터형</td></tr></tbody></table></div><div class='trap'><b>함정</b> '인덱스가 많을수록 좋다'는 틀린 말이다. 변경이 많은 컬럼, 중복 값이 많은 컬럼, 선택도가 낮은 컬럼에는 인덱스가 비효율적이다.</div>"},{"s":2,"t":"반정규화 · 파티셔닝 · 분산 DB · ETL","tags":"반정규화 파티셔닝 레인지 해시 리스트 컴포지트 분산DB 투명성 ETL 정제","html":"<h4>반정규화</h4><p>성능을 위해 의도적으로 중복 허용: 중복 컬럼, 파생 컬럼(합계·순위), 테이블 병합/분할, 관계 중복. 적용 후 무결성 관리 비용이 늘어난다.</p><h4>파티셔닝</h4><div class='tw'><table class='tbl'><thead><tr><th>유형</th><th>기준</th></tr></thead><tbody><tr><td>범위(Range)</td><td>날짜·값 구간</td></tr><tr><td>해시(Hash)</td><td>해시 함수로 균등 분산</td></tr><tr><td>목록(List)</td><td>특정 값 목록</td></tr><tr><td>컴포지트</td><td>두 가지 이상 조합</td></tr></tbody></table></div><h4>분산 DB 4대 투명성</h4><p>위치(어디 있는지 모름), 중복(중복 저장을 의식하지 않음), 병행(동시 트랜잭션 일관성), 장애(일부 장애에도 정상 서비스).</p><h4>ETL</h4><p>추출(Extract) → 변환(Transform, 정제·통합) → 적재(Load). 데이터 정제는 결측값·중복·이상값을 처리한다.</p>"},{"s":2,"t":"트랜잭션 ACID · 병행제어 · 회복","tags":"트랜잭션 ACID 원자성 일관성 격리성 지속성 로킹 2PL 타임스탬프 REDO UNDO 체크포인트","html":"<div class='tw'><table class='tbl'><thead><tr><th>특성</th><th>의미</th></tr></thead><tbody><tr><td>원자성</td><td>모두 수행 또는 모두 취소(All or Nothing)</td></tr><tr><td>일관성</td><td>전후로 제약·무결성 유지</td></tr><tr><td>격리성</td><td>동시 트랜잭션이 서로 간섭하지 않음</td></tr><tr><td>지속성</td><td>완료 결과는 장애에도 유지</td></tr></tbody></table></div><h4>병행제어</h4><p><b>로킹</b>: 공유 락(S)·배타 락(X). <b>2단계 로킹(2PL)</b>: 확장 단계에서만 락을 얻고 축소 단계에서만 해제. <b>타임스탬프</b>: 트랜잭션 순서를 시간으로 결정. <b>낙관적 검증</b>: 종료 시 충돌 검사. 문제: 갱신 손실, 현황 파악 오류, 모순성, 연쇄 복귀.</p><h4>회복</h4><p>로그를 이용해 <b>REDO</b>(완료된 것 재적용), <b>UNDO</b>(미완료 것 취소). 체크포인트로 회복 범위를 줄인다.</p>"},{"s":3,"t":"자료구조 핵심 (스택·큐·트리·정렬)","tags":"자료구조 스택 큐 리스트 트리 전위 중위 후위 정렬 복잡도","html":"<div class='tw'><table class='tbl'><thead><tr><th>구조</th><th>특징</th><th>활용</th></tr></thead><tbody><tr><td>스택</td><td>LIFO(후입선출)</td><td>후위 표기, 재귀, 인터럽트, 서브루틴 복귀</td></tr><tr><td>큐</td><td>FIFO(선입선출)</td><td>프린터 대기, 프로세스 스케줄링, BFS</td></tr><tr><td>리스트</td><td>순서 있는 나열</td><td>연결 리스트(포인터), 배열</td></tr><tr><td>트리</td><td>계층 구조</td><td>이진 탐색, 힙, 파일 시스템</td></tr></tbody></table></div><h4>이진 트리 순회</h4><p>전위 = 루트→왼→오 / 중위 = 왼→루트→오 / 후위 = 왼→오→루트.</p><h4>정렬 시간 복잡도</h4><div class='tw'><table class='tbl'><thead><tr><th>정렬</th><th>평균</th><th>최악</th></tr></thead><tbody><tr><td>버블·선택·삽입</td><td>O(n²)</td><td>O(n²)</td></tr><tr><td>퀵</td><td>O(n log n)</td><td>O(n²)</td></tr><tr><td>합병·힙</td><td>O(n log n)</td><td>O(n log n)</td></tr><tr><td>기수</td><td>O(dn)</td><td>O(dn)</td></tr></tbody></table></div><div class='tip'><b>후위 표기 변환</b> 연산자 우선순위가 높은 것부터 피연산자 뒤에 붙인다. A+B*C-D → A B C * + D -. 스택은 괄호·연산자 처리에 쓰인다.</div>"},{"s":3,"t":"C 코드 함정 패턴","tags":"C 포인터 배열 static 문자열 증감 비트 연산 sizeof","html":"<h4>포인터와 배열</h4><div class='code'>int a[] = {1,2,3,4,5};\nint *p = a;      // a == &amp;a[0]\n*(p+2) == p[2] == a[2]</div><p>배열 이름은 첫 원소의 주소이고, 포인터에 +1을 하면 '자료형 크기'만큼 이동한다.</p><h4>static</h4><p>함수 안 static 변수는 한 번만 초기화되고 호출이 끝나도 값을 유지한다. 전역처럼 프로그램 종료 시 사라진다.</p><h4>문자열</h4><div class='code'>char s[] = \"ABC\";   // 크기 4 (널 문자 포함)\nstrlen(s)          // 3</div><h4>비트·증감</h4><p><b>a&lt;&lt;1</b>은 ×2, <b>a&gt;&gt;1</b>은 ÷2. <b>i++</b>는 사용 후 증가, <b>++i</b>는 증가 후 사용.</p><div class='trap'><b>함정</b> continue는 반복을 '건너뛰고 계속', break는 반복을 '종료'. 짝수 합/홀수 합 문제는 continue를 놓치면 전체 합을 고른다.</div>"},{"s":3,"t":"Java 코드 함정 패턴","tags":"Java 상속 오버라이딩 오버로딩 super 필드 은닉 static String equals","html":"<h4>오버라이딩 vs 오버로딩</h4><p>오버라이딩: 상속받은 메서드를 같은 시그니처로 재정의(동적 바인딩). 오버로딩: 이름은 같고 매개변수가 다른 메서드를 추가(정적 선택).</p><h4>필드 은닉 vs 메서드 재정의</h4><div class='code'>Parent p = new Child();\np.x      // Parent의 필드 (타입 기준, 10)\np.get()  // Child의 메서드 (실제 객체 기준, 20)</div><p><b>필드는 참조 변수 타입</b>, <b>메서드는 실제 객체 타입</b>을 따른다.</p><h4>super / static</h4><p>super.print()는 부모의 메서드를 호출. static 메서드는 객체가 아니라 클래스에 속하며 오버라이딩되지 않는다(숨김).</p><div class='trap'><b>함정</b> 문자열 비교는 equals(). ==는 같은 객체인지(주소)를 본다. 배열 길이는 length(괄호 없음), 문자열 길이는 length(). 정수끼리 나누면 소수점이 버려진다.</div>"},{"s":3,"t":"Python 코드 함정 패턴","tags":"Python 리스트 참조 복사 슬라이싱 range 컴프리헨션 dict get // **","html":"<h4>리스트는 참조</h4><div class='code'>a = [1,2,3]\nb = a          # 같은 객체\nb[0] = 100     # a도 바뀜\nc = a[:]       # 복사 (별도 객체)</div><h4>range</h4><p>range(1, 11)은 1~10(끝값 미포함). range(0, 10, 2)는 0,2,4,6,8.</p><h4>연산자</h4><p><b>//</b> 정수 나눗셈, <b>**</b> 거듭제곱, <b>%</b> 나머지. 문자열 'ab'*2는 'abab'.</p><h4>슬라이싱</h4><div class='code'>s = \"ABCDE\"\ns[1:3]   # BC\ns[::-1]  # EDCBA</div><div class='trap'><b>함정</b> 리스트 컴프리헨션에서 if는 뒤에 쓴다: [i for i in range(10) if i%2==0]. dict.get(key, 기본값)은 키가 없을 때 기본값을 돌려준다. 기본 인자로 리스트를 쓰면 호출 간에 공유되는 함정이 있다.</div>"},{"s":3,"t":"언어 분류 · 컴파일러 vs 인터프리터","tags":"절차적 객체지향 스크립트 선언형 컴파일 인터프리터 정적 동적 타입","html":"<div class='tw'><table class='tbl'><thead><tr><th>분류</th><th>언어</th><th>특징</th></tr></thead><tbody><tr><td>절차적</td><td>C, Pascal, Fortran</td><td>순서·함수 중심</td></tr><tr><td>객체지향</td><td>Java, C++, Python, C#</td><td>캡슐화·상속·다형성</td></tr><tr><td>스크립트</td><td>JavaScript, Python, PHP, Ruby, Perl</td><td>인터프리터, 짧은 개발</td></tr><tr><td>선언형</td><td>SQL, HTML, LISP, Haskell, Prolog</td><td>무엇을 할지 기술, 부작용 적음</td></tr></tbody></table></div><h4>컴파일 vs 인터프리터</h4><div class='tw'><table class='tbl'><thead><tr><th>구분</th><th>컴파일러</th><th>인터프리터</th></tr></thead><tbody><tr><td>실행</td><td>전체 번역 후 실행</td><td>한 줄씩 번역·실행</td></tr><tr><td>속도</td><td>실행 빠름</td><td>실행 느림(번역 반복)</td></tr><tr><td>오류</td><td>컴파일 시 발견</td><td>실행 중 발견</td></tr></tbody></table></div><div class='trap'><b>함정</b> '선언형=함수형'으로만 외우면 SQL을 놓친다. C는 스크립트 언어가 아니다.</div>"},{"s":3,"t":"프로세스 스케줄링 · 교착상태","tags":"스케줄링 FCFS SJF SRT RR HRRN 선점 비선점 교착상태 은행원","html":"<div class='tw'><table class='tbl'><thead><tr><th>기법</th><th>선점</th><th>기준</th></tr></thead><tbody><tr><td>FCFS</td><td>비선점</td><td>도착 순서</td></tr><tr><td>SJF</td><td>비선점</td><td>실행 시간 짧은 순</td></tr><tr><td>SRT</td><td>선점</td><td>남은 시간 짧은 순</td></tr><tr><td>RR</td><td>선점</td><td>시간 할당량(Time Quantum)</td></tr><tr><td>HRRN</td><td>비선점</td><td>(대기+서비스)/서비스 = 응답률</td></tr><tr><td>다단계 큐</td><td>혼합</td><td>우선순위별 큐</td></tr></tbody></table></div><h4>교착상태 4조건</h4><p>상호 배제, 점유 및 대기, <b>비선점</b>, 순환 대기. 하나라도 부정하면 발생하지 않는다.</p><p>해결: 예방(조건 부정), 회피(은행원 알고리즘), 발견(자원 할당 그래프), 회복(프로세스 종료·자원 선점).</p><div class='trap'><b>함정</b> 선점은 교착상태 '조건'이 아니라 막는 방법이다. RR은 선점, SJF는 비선점으로 구분한다.</div>"},{"s":3,"t":"메모리 관리 · 페이지 교체","tags":"페이징 세그멘테이션 가상메모리 페이지교체 FIFO LRU LFU OPT 스래싱 지역성 벨라디","html":"<div class='tw'><table class='tbl'><thead><tr><th>기법</th><th>내용</th><th>단점</th></tr></thead><tbody><tr><td>페이징</td><td>고정 크기 페이지/프레임</td><td>내부 단편화</td></tr><tr><td>세그멘테이션</td><td>논리 단위로 분할</td><td>외부 단편화</td></tr></tbody></table></div><h4>페이지 교체</h4><div class='tw'><table class='tbl'><thead><tr><th>알고리즘</th><th>교체 대상</th></tr></thead><tbody><tr><td>FIFO</td><td>가장 먼저 들어온 페이지</td></tr><tr><td>LRU</td><td>가장 오래 사용하지 않은 페이지</td></tr><tr><td>LFU</td><td>사용 빈도가 가장 적은 페이지</td></tr><tr><td>OPT</td><td>앞으로 가장 오래 쓰지 않을 페이지(이론적 최적)</td></tr></tbody></table></div><p>지역성: 시간 지역성(최근 쓴 것을 다시 씀), 공간 지역성(인접한 것을 씀). 스래싱은 페이지 부재가 급증해 CPU 이용률이 떨어지는 현상이며, 작업 집합(Working Set)으로 완화한다.</p><div class='trap'><b>벨라디의 모순</b> FIFO는 프레임을 늘렸는데 페이지 부재가 오히려 늘 수 있다. LRU·OPT는 이 현상이 없다.</div>"},{"s":3,"t":"OSI 7계층 · 장비 · 프로토콜","tags":"OSI 계층 물리 데이터링크 네트워크 전송 세션 표현 응용 리피터 브리지 라우터 게이트웨이","html":"<div class='tw'><table class='tbl'><thead><tr><th>계층</th><th>역할</th><th>프로토콜/장비</th></tr></thead><tbody><tr><td>7 응용</td><td>사용자 서비스</td><td>HTTP, FTP, SMTP, DNS, Telnet</td></tr><tr><td>6 표현</td><td>암호화·압축·변환</td><td>SSL/TLS(표현계층에 두기도)</td></tr><tr><td>5 세션</td><td>연결 세션 관리</td><td>-</td></tr><tr><td>4 전송</td><td>종단 간 신뢰성·흐름·오류 제어</td><td>TCP, UDP</td></tr><tr><td>3 네트워크</td><td>경로 선택·주소 지정</td><td>IP, ICMP, ARP, RIP, OSPF, 라우터</td></tr><tr><td>2 데이터링크</td><td>인접 노드 프레임 전송·오류 검출</td><td>이더넷, HDLC, PPP, 스위치, 브리지</td></tr><tr><td>1 물리</td><td>전기 신호 전송</td><td>리피터, 허브</td></tr></tbody></table></div><div class='tip'><b>암기</b> '물데네전세표응' 아래→위. 게이트웨이는 여러 계층에서 프로토콜 변환을 담당한다.</div>"},{"s":3,"t":"IP · 서브네팅 · TCP/UDP","tags":"IP 클래스 사설IP 서브넷 서브넷마스크 TCP UDP 3-way 4-way 포트","html":"<h4>IPv4 클래스</h4><div class='tw'><table class='tbl'><thead><tr><th>클래스</th><th>첫 옥텟</th><th>기본 마스크</th></tr></thead><tbody><tr><td>A</td><td>1~126</td><td>/8</td></tr><tr><td>B</td><td>128~191</td><td>/16</td></tr><tr><td>C</td><td>192~223</td><td>/24</td></tr></tbody></table></div><p>사설 IP: 10.0.0.0/8, 172.16~172.31/16, 192.168.0.0/16.</p><h4>서브넷 공식</h4><p>호스트 비트 h = 32 - 프리픽스 → 전체 주소 2^h, <b>사용 가능 호스트 2^h - 2</b>(네트워크·브로드캐스트 제외). 예: /26 → h=6 → 62개.</p><h4>TCP vs UDP</h4><div class='tw'><table class='tbl'><thead><tr><th>구분</th><th>TCP</th><th>UDP</th></tr></thead><tbody><tr><td>연결</td><td>연결형(3-way)</td><td>비연결형</td></tr><tr><td>신뢰성</td><td>순서·재전송 보장</td><td>보장 없음</td></tr><tr><td>속도</td><td>느림</td><td>빠름</td></tr><tr><td>용도</td><td>웹·메일·파일</td><td>스트리밍·DNS</td></tr></tbody></table></div><p>연결 종료는 4-way handshake(FIN·ACK). 주요 포트: 22 SSH, 25 SMTP, 53 DNS, 80 HTTP, 443 HTTPS.</p>"},{"s":3,"t":"서버 프로그램 구현 · 배치 · 쉘","tags":"MVC 프레임워크 스프링 API 배치 시큐어코딩 chmod cron 쉘스크립트","html":"<h4>MVC</h4><p>모델(데이터·비즈니스 로직) / 뷰(화면) / 컨트롤러(요청 처리·흐름 제어).</p><h4>프레임워크 특징</h4><p>모듈화, 재사용성, 확장성, <b>제어의 역흐름(IoC)</b>. 대표적으로 Spring(Java), Django(Python), Express(Node.js).</p><h4>배치(Batch)</h4><p>정해진 시간에 대량 작업을 일괄 처리. 스케줄러(cron)로 실행하며, 실패 시 재처리·로그가 중요하다.</p><h4>리눅스 권한·쉘</h4><div class='code'>chmod 755  # rwxr-xr-x\nchmod 644  # rw-r--r--</div><p>쉘 스크립트는 변수($변수), 조건(if), 반복(for/while)을 사용하며 cron으로 주기 실행한다. 환경 변수는 export로 설정한다.</p><div class='tip'><b>시큐어 코딩</b> 서버 코드에서는 입력값 검증, SQL 매개변수 바인딩, 인증·권한 확인, 오류 메시지 최소화가 기본이다.</div>"},{"s":4,"t":"스토리지 · RAID","tags":"DAS NAS SAN RAID 미러링 스트라이핑 패리티","html":"<div class='tw'><table class='tbl'><thead><tr><th>방식</th><th>연결</th><th>접근 단위</th></tr></thead><tbody><tr><td>DAS</td><td>서버에 직접 연결</td><td>블록</td></tr><tr><td>NAS</td><td>네트워크(이더넷)</td><td>파일</td></tr><tr><td>SAN</td><td>전용망(파이버 채널)</td><td>블록</td></tr></tbody></table></div><h4>RAID</h4><div class='tw'><table class='tbl'><thead><tr><th>레벨</th><th>방식</th><th>최소 디스크</th></tr></thead><tbody><tr><td>0</td><td>스트라이핑(속도, 복구 없음)</td><td>2</td></tr><tr><td>1</td><td>미러링(복구)</td><td>2</td></tr><tr><td>5</td><td>스트라이핑 + 패리티 분산</td><td>3</td></tr><tr><td>6</td><td>이중 패리티(2개 고장 허용)</td><td>4</td></tr><tr><td>10</td><td>미러링 + 스트라이핑</td><td>4</td></tr></tbody></table></div><div class='trap'><b>함정</b> '패리티'가 나오면 RAID 5, '이중 패리티'는 RAID 6, '미러링'은 RAID 1이다. RAID 0은 안전성이 없다.</div>"},{"s":4,"t":"네트워크 장비 · 클라우드 · IT 신기술","tags":"라우터 스위치 게이트웨이 백본 IaaS PaaS SaaS 빅데이터 블록체인 디지털트윈 SDN NFV","html":"<div class='tw'><table class='tbl'><thead><tr><th>장비</th><th>계층</th><th>역할</th></tr></thead><tbody><tr><td>허브·리피터</td><td>1</td><td>신호 재생·분배</td></tr><tr><td>브리지·스위치</td><td>2</td><td>MAC 주소로 프레임 전달</td></tr><tr><td>라우터</td><td>3</td><td>IP 기반 경로 선택</td></tr><tr><td>게이트웨이</td><td>4~7</td><td>서로 다른 프로토콜 연결</td></tr><tr><td>백본 스위치</td><td>2/3</td><td>대규모 트래픽 중계</td></tr></tbody></table></div><h4>클라우드</h4><p><b>IaaS</b>(인프라), <b>PaaS</b>(플랫폼), <b>SaaS</b>(소프트웨어). 배포 모델: 퍼블릭·프라이빗·하이브리드.</p><h4>신기술 키워드</h4><p>빅데이터 3V(규모·다양성·속도), IoT, 블록체인(분산 원장), 디지털 트윈(가상 복제), 메타버스, SDN(소프트웨어 정의 네트워크), NFV(네트워크 기능 가상화), 양자 컴퓨팅, 하둡(분산 저장·처리).</p>"},{"s":4,"t":"IT 프로젝트 관리 (일정·위험·비용)","tags":"CPM PERT 간트 위험관리 회피 전가 완화 수용 비용산정","html":"<div class='tw'><table class='tbl'><thead><tr><th>기법</th><th>핵심</th></tr></thead><tbody><tr><td>간트 차트</td><td>시간 축에 작업 막대 표시</td></tr><tr><td>CPM</td><td>임계 경로(가장 긴 경로) = 최소 완료 기간</td></tr><tr><td>PERT</td><td>(낙관+4×기대+비관)/6 확률 추정</td></tr></tbody></table></div><h4>위험 관리 절차</h4><p>식별 → 분석(확률·영향) → 대응 계획 → 통제.</p><div class='tw'><table class='tbl'><thead><tr><th>전략</th><th>예</th></tr></thead><tbody><tr><td>회피</td><td>계획 변경·범위 제외</td></tr><tr><td>전가</td><td>보험·외주 계약</td></tr><tr><td>완화</td><td>프로토타입·교육·예비 자원</td></tr><tr><td>수용</td><td>예비비 확보 후 감수</td></tr></tbody></table></div><div class='tip'><b>함정</b> '임계 경로'는 가장 <b>긴</b> 경로다(가장 짧은 경로가 아니다). CPM은 확정적 기간, PERT는 확률적 기간 추정에 강하다.</div>"},{"s":4,"t":"암호화 (대칭·비대칭·해시·전자서명)","tags":"대칭키 비대칭키 공개키 해시 SHA AES RSA ECC 전자서명 IPSec SSL 솔트","html":"<div class='tw'><table class='tbl'><thead><tr><th>구분</th><th>키</th><th>알고리즘</th><th>용도</th></tr></thead><tbody><tr><td>대칭 키</td><td>같은 키</td><td>DES, 3DES, AES, SEED, ARIA</td><td>대량 데이터 암호화(빠름)</td></tr><tr><td>비대칭 키</td><td>공개키+개인키</td><td>RSA, ECC, DSA, ElGamal</td><td>키 교환, 전자서명</td></tr><tr><td>해시</td><td>없음(일방향)</td><td>SHA-256, MD5</td><td>무결성, 비밀번호 저장</td></tr></tbody></table></div><h4>전자서명</h4><p>송신자 <b>개인키로 서명</b> → 수신자 <b>공개키로 검증</b>. 보장: 인증, 무결성, 부인방지(기밀성은 아님).</p><h4>구간 암호화</h4><p>IPSec(네트워크 계층, AH/ESP), SSL/TLS(전송 계층). 비밀번호는 솔트(salt)를 붙여 해시한다.</p><div class='trap'><b>함정</b> 해시는 복호화할 수 없다. '해시로 원문 복원'은 틀린 설명이다. 대칭 키는 키 배송 문제, 비대칭 키는 속도 문제가 단점이다.</div>"},{"s":4,"t":"시큐어 코딩 취약점 7종","tags":"시큐어코딩 SQL인젝션 XSS CSRF 경로조작 불충분한인증 형변환 자원삽입 NULL","html":"<div class='tw'><table class='tbl'><thead><tr><th>취약점</th><th>원리</th><th>대응</th></tr></thead><tbody><tr><td>SQL 삽입</td><td>입력값으로 쿼리 조작</td><td>Prepared Statement, 최소 권한</td></tr><tr><td>XSS</td><td>스크립트를 다른 사용자 브라우저에서 실행</td><td>출력 인코딩, HttpOnly</td></tr><tr><td>CSRF</td><td>사용자의 인증을 이용한 위조 요청</td><td>토큰 검증, Referer 확인</td></tr><tr><td>경로 조작</td><td>../로 접근 범위를 벗어남</td><td>경로 검증·허용 목록</td></tr><tr><td>불충분한 인증·인가</td><td>권한 확인 누락</td><td>서버 측 권한 검사</td></tr><tr><td>위험한 형변환</td><td>범위를 넘는 값 변환</td><td>범위 검사</td></tr><tr><td>자원 삽입</td><td>외부 입력으로 명령·자원 제어</td><td>입력 검증, 화이트리스트</td></tr></tbody></table></div><p>추가: NULL 포인터 역참조, 제어문 제거, 세션 고정, 부적절한 예외 처리(오류 메시지 노출).</p><div class='tip'><b>구분</b> SQL 삽입은 'DB', XSS는 '다른 사용자 브라우저', CSRF는 '사용자가 의도하지 않은 요청'이다.</div>"},{"s":4,"t":"접근통제 · 인증","tags":"접근통제 MAC DAC RBAC 인증 지식 소유 생체 SSO","html":"<div class='tw'><table class='tbl'><thead><tr><th>모델</th><th>권한 결정</th></tr></thead><tbody><tr><td>MAC</td><td>시스템이 보안 등급·정책으로 강제, 사용자 임의 변경 불가</td></tr><tr><td>DAC</td><td>데이터 소유자가 임의로 권한 부여</td></tr><tr><td>RBAC</td><td>역할(직무)에 권한을 부여하고 사용자를 역할에 배정</td></tr></tbody></table></div><h4>인증 3요소</h4><p>지식(비밀번호), 소유(토큰·OTP), 생체(지문·홍채). 2개 이상이면 다중 인증(MFA).</p><p><b>SSO</b>: 한 번 인증으로 여러 시스템 이용. <b>Kerberos</b>: 티켓 기반 인증.</p><div class='trap'><b>함정</b> RBAC은 '사용자-권한' 직접 연결이 아니라 '사용자-역할-권한'이다. MAC은 관리자가 정한 등급, DAC는 소유자 재량이다.</div>"},{"s":4,"t":"시스템 공격 기법","tags":"DoS DDoS SYN플러딩 스니핑 스푸핑 세션하이재킹 MITM APT 랜섬웨어 사회공학","html":"<div class='tw'><table class='tbl'><thead><tr><th>공격</th><th>핵심</th></tr></thead><tbody><tr><td>SYN Flooding</td><td>TCP 연결 대기 큐 고갈</td></tr><tr><td>UDP Flooding</td><td>대량 UDP 패킷</td></tr><tr><td>Ping of Death</td><td>비정상적으로 큰 ICMP 패킷</td></tr><tr><td>Smurf</td><td>ICMP 브로드캐스트 증폭</td></tr><tr><td>스니핑</td><td>패킷 도청(수동적)</td></tr><tr><td>스푸핑</td><td>IP·MAC 위조</td></tr><tr><td>세션 하이재킹</td><td>세션 가로채기</td></tr><tr><td>MITM</td><td>중간에서 통신 가로채기</td></tr><tr><td>APT</td><td>지능형 지속 위협(장기 잠복)</td></tr><tr><td>랜섬웨어</td><td>파일 암호화 후 금전 요구</td></tr></tbody></table></div><p>사회공학(피싱·스미싱), 무차별 대입(Brute Force), 사전 공격, 논리 폭탄, 백도어, 트로이 목마.</p><div class='tip'><b>구분</b> 스니핑은 '엿보기', 스푸핑은 '속이기', 하이재킹은 '가로채기'다. DoS는 서비스 마비가 목적이다.</div>"},{"s":4,"t":"보안 솔루션 · 로그 · 취약점 도구","tags":"방화벽 IDS IPS WAF VPN NAC DLP ESM SIEM 허니팟 wtmp btmp nmap tcpdump tripwire","html":"<div class='tw'><table class='tbl'><thead><tr><th>솔루션</th><th>역할</th></tr></thead><tbody><tr><td>방화벽</td><td>정책 기반 트래픽 허용·차단</td></tr><tr><td>IDS</td><td>탐지·경고(미러링)</td></tr><tr><td>IPS</td><td>탐지 후 차단(인라인)</td></tr><tr><td>WAF</td><td>웹 애플리케이션 공격 방어</td></tr><tr><td>VPN</td><td>암호화 터널</td></tr><tr><td>NAC</td><td>네트워크 접근 통제</td></tr><tr><td>DLP</td><td>정보 유출 방지</td></tr><tr><td>ESM/SIEM</td><td>로그·이벤트 통합 관제</td></tr><tr><td>허니팟</td><td>유인용 가짜 시스템</td></tr><tr><td>샌드박스</td><td>격리 실행 후 행위 분석</td></tr></tbody></table></div><h4>리눅스 로그</h4><p>wtmp(로그인 성공·시스템 상태), btmp(로그인 실패), lastlog(마지막 로그인), messages(일반 메시지), secure(인증).</p><h4>취약점 도구</h4><p>nmap(포트 스캔), tcpdump(패킷 캡처), Tripwire(파일 무결성), John the Ripper(비밀번호 크래킹), sqlmap(SQL 삽입 점검).</p>"},{"s":4,"t":"Secure SDLC · DB 보안","tags":"Secure SDLC OWASP 개인정보 암호화 감사 DB보안 표준화","html":"<p><b>Secure SDLC</b>: 요구분석(보안 요구·위협 모델링) → 설계(보안 설계) → 구현(시큐어 코딩) → 테스트(취약점 점검) → 유지보수(패치·모니터링)의 전 단계에 보안 활동을 넣는 개발 방법론.</p><h4>DB 보안</h4><p>개인정보·비밀번호 컬럼 암호화, 최소 권한과 역할 기반 접근통제, 감사 로그, 주기적 백업·복구 훈련, 전송 구간 암호화.</p><h4>데이터 표준화</h4><p>표준 단어·도메인·용어·코드를 정해 데이터 이름과 형식을 일관되게 관리한다. 품질 기준: 정확성, 완전성, 일관성, 유일성, 유효성.</p><div class='tip'><b>시험 포인트</b> '보안 3요소'는 기밀성·무결성·가용성. 'Secure SDLC'는 개발 방법론, '보안 프레임워크'는 관리체계(ISMS 등)로 구분한다.</div>"}],"roadmap":[{"d":1,"ph":"1과목 · 소프트웨어 개발","t":"요구사항 확인 ① — 요구사항과 UML","time":"100분","c":"요구사항 개발 프로세스(도출→분석→명세→확인), 기능/비기능 요구사항 구분, 도출 기법(인터뷰·설문·브레인스토밍·델파이·롤플레잉), UML 유스케이스·액티비티 다이어그램, 요구사항 명세서(SRS)","p":"앱 1과목 1~2번 + 기출 요구사항 파트 20문항. 틀린 문제는 해설을 읽고 '왜 다른 보기가 틀렸는지' 한 줄씩 적기","r":"UML 13종을 구조 6 / 행위 7로 나눠 빈 종이에 적어 보기. 오늘 틀린 문제 3개만 골라 해설 복기","k":"구조: 클래스·객체·컴포넌트·배치·패키지·복합체 / 행위: 유스케이스·시퀀스·커뮤니케이션·상태·활동·상호작용개요·타이밍","q":["S1-01","S1-02"]},{"d":2,"ph":"1과목 · 소프트웨어 개발","t":"화면 설계 + 아키텍처 기초","time":"100분","c":"UI 표준·지침, 스토리보드·와이어프레임·목업·프로토타입, UI 4원칙(직관성·유효성·학습성·유연성), 감성공학 3단계, 소프트웨어 아키텍처 패턴(계층·클라이언트-서버·MVC·파이프-필터·브로커)","p":"앱 1과목 5·8번 + 기출 화면 설계·아키텍처 20문항","r":"네 가지 UI 도구를 '무엇을 보여 주는가'로 구분해 말하기. 아키텍처 패턴 5개에 예시 하나씩 붙이기","k":"디자인 전 뼈대=와이어프레임, 화면 흐름+설명=스토리보드, 눌러서 동작=프로토타입, 실제처럼 보이는 정적 모형=목업","q":["S1-05","S1-08"]},{"d":3,"ph":"1과목 · 소프트웨어 개발","t":"애플리케이션 설계 — 결합도·응집도·패턴","time":"100분","c":"모듈화와 정보 은닉, 결합도 6단계, 응집도 7단계, 객체지향 5원칙(SOLID), GoF 디자인 패턴 23종 분류(생성 5·구조 7·행위 11)","p":"앱 1과목 6·7·9·10번 + 기출 설계 파트 20문항","r":"'자스제외공내 / 우논시절통순기'를 표 없이 적고, 디자인 패턴 5개를 분류와 함께 말하기","k":"결합도는 낮을수록 좋고, 응집도는 높을수록 좋다. 문제에서 '결합도'인지 '응집도'인지 먼저 확인","q":["S1-06","S1-07","S1-09","S1-10"]},{"d":4,"ph":"1과목 · 소프트웨어 개발","t":"인터페이스 설계 + 방법론 ①","time":"100분","c":"인터페이스 요구사항 확인·설계, 시스템 인터페이스, SDLC 모델(폭포·프로토타입·나선형·반복·점진·V모델), 애자일(XP 5가치·스크럼)","p":"앱 1과목 4·12번 + 기출 방법론 20문항","r":"나선형 4단계를 순서대로, XP 5가치를 빈 종이에 적기. 스크럼 진행 순서 말하기","k":"나선형=계획→위험분석→개발→고객평가. XP 5가치(의사소통·단순성·피드백·용기·존중)에 '문서화'는 없다","q":["S1-04","S1-12"]},{"d":5,"ph":"1과목 · 소프트웨어 개발","t":"방법론 ② — 요구공학·비용·프레임워크","time":"100분","c":"요구공학, 비용산정(LOC·FP·COCOMO·델파이·푸트남), 일정 관리(간트·CPM·PERT), 개발 표준과 테일러링, 프레임워크 특징","p":"앱 1과목 13·14번 + 기출 비용·일정 20문항","r":"COCOMO 3유형의 라인 수 구간을 표로 정리. CPM과 PERT의 차이 한 문장","k":"조직형 5만 이하, 반분리형 30만 이하, 내장형 30만 초과. 프레임워크의 핵심은 '제어의 역흐름'","q":["S1-13","S1-14"]},{"d":6,"ph":"1과목 · 소프트웨어 개발","t":"통합 구현 + 제품 패키징","time":"100분","c":"통합 구현(단위 모듈·모듈 연동·형상 관리), 제품 소프트웨어 패키징, DRM 구성요소 7가지, 릴리스 노트와 버전 관리","p":"앱 1과목 18·19번 + 기출 패키징 15문항","r":"DRM 7요소를 '누가 무엇을 하는지'로 연결해 말하기","k":"라이선스·정산=클리어링 하우스, 암호화·묶음=패키저, 권한 제어=DRM 컨트롤러","q":["S1-18","S1-19"]},{"d":7,"ph":"1과목 · 소프트웨어 개발","t":"테스트 관리 ① — 기법과 커버리지","time":"100분","c":"화이트박스(기초 경로·조건·루프), 블랙박스(동등 분할·경계값·결정 테이블·상태 전이), 커버리지 강도, 순환 복잡도 계산","p":"앱 1과목 3·15·16·17번 + 기출 테스트 25문항","r":"순환 복잡도 공식으로 3문제 직접 계산하고, 커버리지 6단계를 순서대로 적기","k":"V(G)=간선-노드+2. 커버리지: 문장<결정<조건<조건/결정<MC/DC<다중조건","q":["S1-03","S1-15","S1-16","S1-17"]},{"d":8,"ph":"1과목 · 소프트웨어 개발","t":"테스트 관리 ② + 1과목 실전 20문항","time":"120분","split":[40,60,20],"c":"통합 테스트 4방식(드라이버·스텁), 테스트 오라클·하네스, 테스트 자동화, 인터페이스 구현(JSON/XML/AJAX·EAI)","p":"1과목 모의고사 20문항(30분 타이머) → 오답 5개 재풀이 + 앱 11·20번 해설 정독","r":"틀린 문항 해설만 다시 읽고, 1과목 암기노트를 처음부터 훑기","k":"상향식=드라이버, 하향식=스텁. 오라클은 테스트 하네스 구성요소가 아니다","timer":30,"mock":true,"q":["@S1"]},{"d":9,"ph":"2과목 · 데이터베이스 구축","t":"SQL 응용 ① — SQL 분류와 SELECT","time":"100분","c":"SQL 분류(DDL/DML/DCL/TCL), CREATE·ALTER·DROP·TRUNCATE, SELECT의 논리적 실행 순서, WHERE·ORDER BY, NULL 처리","p":"앱 2과목 2·5번 + 기출 SQL 기본 25문항","r":"DELETE·TRUNCATE·DROP 차이를 표로 정리. SELECT 실행 순서를 소리 내어 말하기","k":"실행 순서 FROM→WHERE→GROUP BY→HAVING→SELECT→ORDER BY. SELECT 별칭은 ORDER BY에서만 사용 가능","q":["S2-02","S2-05"]},{"d":10,"ph":"2과목 · 데이터베이스 구축","t":"SQL 응용 ② — 트리거·그룹·윈도우 함수","time":"100분","c":"트리거·이벤트·사용자 정의 함수, 절차형 SQL, 그룹 함수(ROLLUP·CUBE·GROUPING SETS), 윈도우 함수(RANK·DENSE_RANK·ROW_NUMBER·LAG·LEAD·NTILE)","p":"앱 2과목 1·3·4번 + 기출 그룹·윈도우 20문항","r":"ROLLUP과 CUBE의 결과 집합 수를 2개 컬럼 기준으로 직접 세어 보기","k":"ROLLUP(a,b)=3, CUBE(a,b)=4. RANK는 건너뛰고 DENSE는 빽빽하게, ROW_NUMBER는 무조건 1씩","q":["S2-01","S2-03","S2-04"]},{"d":11,"ph":"2과목 · 데이터베이스 구축","t":"SQL 활용 ① — JOIN·서브쿼리·집합 연산자","time":"100분","c":"INNER/LEFT/RIGHT/FULL/CROSS/SELF JOIN, 조인 결과 행 수 계산, 단일 행·다중 행 서브쿼리, UNION·INTERSECT·MINUS","p":"앱 2과목 6·7·10번 + 기출 조인 25문항","r":"A 3행·B 4행 예시로 INNER/LEFT/CROSS 결과를 직접 계산해 보기","k":"LEFT는 왼쪽 전부 유지, CROSS는 A×B. 다중 행 서브쿼리에는 '=' 사용 불가","q":["S2-06","S2-07","S2-10"]},{"d":12,"ph":"2과목 · 데이터베이스 구축","t":"SQL 활용 ② — 뷰·인덱스·SQL 결과","time":"100분","c":"뷰의 장단점과 생성·삭제, 인덱스 종류와 장단점, 실행 계획, SQL 실행 결과 계산 문제 훈련","p":"앱 2과목 8·9번 + 기출 SQL 결과 20문항","r":"뷰와 인덱스의 장단점을 각각 3개씩 말하고, SELECT 결과를 손으로 표로 그려 보기","k":"뷰는 실제 저장하지 않고 인덱스도 자동 생성되지 않는다. 인덱스는 조회↑ 변경↓","q":["S2-08","S2-09"]},{"d":13,"ph":"2과목 · 데이터베이스 구축","t":"논리 데이터베이스 설계 — ER·정규화","time":"100분","c":"데이터 모델링 3단계(개념·논리·물리), E-R 다이어그램(개체·속성·관계·카디널리티), 관계 대수, 정규화 1~5NF·BCNF, 이상현상","p":"앱 2과목 11·12·13번 + 기출 정규화 25문항","r":"1NF→2NF→3NF에서 각각 무엇을 제거하는지 빈 종이에 적기","k":"1원자, 2부분, 3이행, B결정자, 4다치, 5조인. 이상현상=삽입·삭제·갱신","q":["S2-11","S2-12","S2-13"]},{"d":14,"ph":"2과목 · 데이터베이스 구축","t":"물리 데이터베이스 설계 — 키·무결성·분산","time":"100분","c":"키 6종, 무결성 4종, 반정규화, 파티셔닝, 분산 DB 4대 투명성, 스토리지, 데이터베이스 이중화·암호화·접근통제","p":"앱 2과목 14~18번 + 기출 물리 설계 25문항","r":"슈퍼키·후보키·기본키·대체키의 포함 관계를 그림으로 그리기","k":"후보키=유일성+최소성, 기본키는 NULL·중복 불가. 분산 투명성=위치·중복·병행·장애","q":["S2-14","S2-15","S2-16","S2-17","S2-18"]},{"d":15,"ph":"2과목 · 데이터베이스 구축","t":"데이터 전환 + 2과목 실전 20문항","time":"120분","split":[40,60,20],"c":"데이터 전환 절차, ETL, 데이터 정제(결측·중복·이상값), 데이터 품질, 트랜잭션 ACID와 병행제어","p":"2과목 실전 20문항 + 앱 19·20번 + 오답 5개 재풀이","r":"ACID 4가지를 한 문장씩 설명하고, 2과목 암기노트 훑기","k":"ETL=추출·변환·적재. 지속성=완료된 트랜잭션 결과가 영구 반영","timer":30,"mock":true,"q":["@S2"]},{"d":16,"ph":"3과목 · 프로그래밍 언어 활용","t":"서버 프로그램 구현 + 자료구조","time":"100분","c":"개발 환경·프레임워크, MVC, API, 배치 프로그램, 시큐어 코딩 기초, 스택·큐·리스트·트리, 후위 표기 변환, 정렬 시간 복잡도","p":"앱 3과목 9·10·17·18번 + 기출 자료구조 20문항","r":"A+B*C-D를 후위로 바꿔 보고, 트리 순회 3가지를 말하기","k":"스택 LIFO(후위 표기), 큐 FIFO. 전위=루트 먼저, 후위=루트 마지막","q":["S3-09","S3-10","S3-17","S3-18"]},{"d":17,"ph":"3과목 · 프로그래밍 언어 활용","t":"C 코드 실행 패턴","time":"100분","c":"포인터와 배열 관계, *(p+i)와 a[i], static 변수, continue/break, 문자열과 널 문자, 비트 연산, 전위·후위 증감","p":"앱 3과목 1·2·3번 + 기출 C 코드 25문항. 코드는 손으로 변수 표를 그리며 추적","r":"포인터 문제 3개를 변수 표로 다시 추적","k":"static은 한 번 초기화 후 값 유지. continue는 건너뛰기, break는 종료","q":["S3-01","S3-02","S3-03"]},{"d":18,"ph":"3과목 · 프로그래밍 언어 활용","t":"Java·Python 코드 실행 패턴","time":"100분","c":"상속·오버라이딩·super, 필드 은닉과 동적 바인딩, static, Python 리스트 참조·복사, 슬라이싱, range, 컴프리헨션, 재귀","p":"앱 3과목 4~8번 + 기출 Java·Python 25문항","r":"필드와 메서드의 바인딩 차이를 예시 코드로 설명하기","k":"필드는 참조 타입 기준, 메서드는 실제 객체 기준. b=a는 복사가 아니라 같은 객체","q":["S3-04","S3-05","S3-06","S3-07","S3-08"]},{"d":19,"ph":"3과목 · 프로그래밍 언어 활용","t":"운영체제 — 스케줄링·페이지 교체","time":"100분","c":"프로세스 상태, 스케줄링(FCFS·SJF·SRT·RR·HRRN), 교착상태 4조건과 해결, 페이징·세그멘테이션, 페이지 교체(FIFO·LRU·OPT), 지역성·스래싱, chmod·쉘","p":"앱 3과목 14·15·16·20번 + 기출 OS 25문항","r":"FIFO 페이지 부재 문제를 프레임 표로 직접 풀기","k":"SJF=비선점, SRT·RR=선점. 교착상태 조건에 '선점'은 없다(비선점이 조건)","q":["S3-14","S3-15","S3-16","S3-20"]},{"d":20,"ph":"3과목 · 프로그래밍 언어 활용","t":"네트워크 — OSI·서브넷·TCP","time":"100분","c":"OSI 7계층과 장비·프로토콜, IP 클래스·사설 IP, 서브넷마스크와 호스트 수, TCP/UDP, 3-way/4-way handshake, 주요 포트","p":"앱 3과목 11·12·13·19번 + 기출 네트워크 25문항","r":"서브넷 4문제 직접 계산(/24 /26 /27 /30)","k":"사용 가능 호스트 2^h-2. TCP=연결형·신뢰성, UDP=비연결·속도","q":["S3-11","S3-12","S3-13","S3-19"]},{"d":21,"ph":"3과목 · 프로그래밍 언어 활용","t":"3과목 실전 20문항","time":"120분","split":[40,60,20],"c":"3과목 오답 유형 정리: 코드 추적 실수, 트리 순회, OS 계산, 네트워크 공식","p":"3과목 실전 20문항(타이머 30분) + 오답 전부 재풀이","r":"틀린 코드 문제는 해설을 보지 않고 다시 추적","k":"코드 문제는 변수 표를 그리고 한 줄씩 값 적기. 막히면 표시하고 넘어가기","timer":30,"mock":true,"q":["@S3"]},{"d":22,"ph":"4과목 · 정보시스템 구축관리","t":"IT 프로젝트 ① — 장비·스토리지·RAID","time":"100분","c":"네트워크 장비(허브·브리지·스위치·라우터·게이트웨이), 스토리지 DAS/NAS/SAN, RAID 0·1·5·6·10, 고가용성(이중화·로드 밸런서)","p":"앱 4과목 1~4번 + 기출 네트워크 장비·스토리지 20문항","r":"RAID 레벨별 최소 디스크 수와 허용 고장 수를 표로 정리","k":"미러링=1, 패리티=5, 이중 패리티=6. NAS는 파일 단위, SAN은 블록 단위","q":["S4-01","S4-02","S4-03","S4-04"]},{"d":23,"ph":"4과목 · 정보시스템 구축관리","t":"IT 프로젝트 ② — 일정·위험·클라우드·신기술","time":"100분","c":"CPM·PERT·간트, 위험 관리 4전략, 클라우드 IaaS/PaaS/SaaS, 빅데이터 3V, IT 신기술, DBMS 필수 기능과 데이터 표준화","p":"앱 4과목 5·6·7·19·20번 + 기출 프로젝트 관리 20문항","r":"위험 대응 4가지를 예시와 함께 말하기","k":"임계 경로는 가장 긴 경로. 전가=보험·외주. DBMS 필수 기능=정의·조작·제어","q":["S4-05","S4-06","S4-07","S4-19","S4-20"]},{"d":24,"ph":"4과목 · 정보시스템 구축관리","t":"SW 개발 보안 ① — 암호화","time":"100분","c":"대칭 키·비대칭 키·해시, 전자서명(개인키 서명·공개키 검증), IPSec/SSL, 솔트, 키 배송 문제와 성능","p":"앱 4과목 8·9·10번 + 기출 암호화 25문항","r":"대칭/비대칭/해시를 '키·속도·용도'로 비교표 만들기","k":"AES는 대칭, RSA·ECC·DSA는 비대칭. 해시는 복호화 불가, 전자서명은 부인방지","q":["S4-08","S4-09","S4-10"]},{"d":25,"ph":"4과목 · 정보시스템 구축관리","t":"SW 개발 보안 ② — 시큐어 코딩","time":"100분","c":"보안 3요소(CIA), Secure SDLC, 시큐어 코딩 취약점(SQL 삽입·XSS·CSRF·경로 조작·불충분한 인증·위험한 형변환·자원 삽입)","p":"앱 4과목 11·12·13번 + 기출 시큐어 코딩 25문항","r":"취약점 7종을 '원리→대응' 한 줄씩 정리","k":"SQL 삽입=Prepared Statement, XSS=출력 인코딩, CSRF=토큰 검증","q":["S4-11","S4-12","S4-13"]},{"d":26,"ph":"4과목 · 정보시스템 구축관리","t":"시스템 보안 + 4과목 실전 20문항","time":"130분","split":[40,60,30],"c":"DoS/DDoS 유형, 스니핑·스푸핑·세션 하이재킹, 접근통제(MAC·DAC·RBAC), 보안 솔루션(방화벽·IDS·IPS·WAF·VPN), 로그 파일, 취약점 도구","p":"4과목 실전 20문항 + 앱 14~18번 + 오답 재풀이","r":"IDS와 IPS, MAC과 DAC를 각각 한 문장으로 구분","k":"IDS=탐지, IPS=차단. btmp=로그인 실패, wtmp=성공. nmap=포트 스캔","timer":30,"mock":true,"q":["@S4"]},{"d":27,"ph":"실전 · 마무리","t":"1·2과목 반쪽 모의고사 (40문항)","time":"120분","split":[40,60,20],"c":"시험 전 1·2과목 암기노트 훑기 — 결합도·응집도, 정규화, 조인, 그룹 함수","p":"1·2과목 40문항을 60분 타이머로 풀고, 20분 동안 오답 분석","r":"과락(40점 미만)이 나온 과목의 암기노트만 다시 읽기","k":"40문항 중 24문항 이상이면 합격권. 시간 배분은 1문항 90초","timer":60,"mock":true,"q":["@S1","@S2"]},{"d":28,"ph":"실전 · 마무리","t":"3·4과목 반쪽 모의고사 (40문항)","time":"120분","split":[40,60,20],"c":"3·4과목 암기노트 훑기 — 코드 패턴, OS 공식, 암호화, 접근통제","p":"3·4과목 40문항을 60분 타이머로 풀고, 20분 동안 오답 분석","r":"코드 문제에서 반복해서 틀리는 유형에 표시하고 해설 정리","k":"3과목은 계산·추적, 4과목은 용어 구분이 승부처","timer":60,"mock":true,"q":["@S3","@S4"]},{"d":29,"ph":"실전 · 마무리","t":"80문항 실전 모의고사","time":"150분","split":[10,120,20],"c":"실전 준비 10분 — 조용한 환경, 타이머 120분, 해설·검색 금지. 모르는 문제는 표시하고 넘어가기","p":"80문항 풀 모의고사(120분) → 제출 후 과목별 점수·과락 확인 → 오답노트 자동 저장","r":"틀린 문항 20개를 해설과 함께 다시 읽기","k":"목표: 전 과목 40점 이상 + 평균 60점 이상. 한 과목 8문항 미만이면 즉시 그 과목 보강","timer":120,"mock":true,"q":["@ALL"]},{"d":30,"ph":"실전 · 마무리","t":"최종 정리 — 오답노트 30문항","time":"90분","split":[30,40,20],"c":"새 문제는 풀지 않는다. 오답노트 상위 30문항만 다시 풀고, 4과목 암기노트를 마지막으로 훑기","p":"오답노트 재도전 → 맞히면 자동 해제. 남은 오답이 10개 이하가 될 때까지","r":"시험 당일 준비물·이동 시간·수험표 출력 확인","k":"지금까지 틀린 것만 확실히. 시험은 2시간·80문항, 한 문항 평균 1분 30초","q":[]}]};
+</script>
+<script>
+(function () {
+  'use strict';
+  var DATA = window.__EIP_DATA__ || { questions: [], notes: [], roadmap: [] };
+  var QS = DATA.questions || [];
+  var ROAD = DATA.roadmap || [];
+  var NOTES = DATA.notes || [];
+  var SUBJ = { 1: '소프트웨어 개발', 2: '데이터베이스 구축', 3: '프로그래밍 언어 활용', 4: '정보시스템 구축관리' };
+  var NUM = ['①', '②', '③', '④'];
+  var byId = {};
+  QS.forEach(function (q) { byId[q.id] = q; });
+
+  var KEYS = { road: 'eip2027.road.v1', wrong: 'eip2027.wrong.v1', hist: 'eip2027.hist.v1', session: 'eip2027.session.v1' };
+
+  function lsGet(k, d) {
+    try { var v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; }
+  }
+  function lsSet(k, v) {
+    try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {}
+  }
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c];
+    });
+  }
+  function $(sel) { return document.querySelector(sel); }
+  function pad(n) { return (n < 10 ? '0' : '') + n; }
+
+  var roadState = lsGet(KEYS.road, { done: [], startDate: '' });
+  if (!Array.isArray(roadState.done)) roadState.done = [];
+  var wrongState = lsGet(KEYS.wrong, {});
+  if (!wrongState || typeof wrongState !== 'object') wrongState = {};
+  var histState = lsGet(KEYS.hist, []);
+  if (!Array.isArray(histState)) histState = [];
+
+  var tab = 'road';
+  var openDays = {};
+  var notesFilter = 0;
+  var noteQuery = '';
+  var notesOpenAll = false;
+  var cbtView = 'home';
+  var exam = null;
+  var result = null;
+  var tick = null;
+  var reviewOnlyWrong = true;
+  var memSession = null;
+
+  function idsBySubject(s) {
+    return QS.filter(function (q) { return q.s === s; }).map(function (q) { return q.id; });
+  }
+  function expandIds(list) {
+    var out = [];
+    (list || []).forEach(function (x) {
+      if (x === '@ALL') { QS.forEach(function (q) { out.push(q.id); }); }
+      else if (/^@S[1-4]$/.test(x)) { idsBySubject(parseInt(x.slice(2), 10)).forEach(function (id) { out.push(id); }); }
+      else if (byId[x]) out.push(x);
+    });
+    var seen = {};
+    return out.filter(function (id) { if (seen[id]) return false; seen[id] = 1; return true; });
+  }
+  function wrongIds() {
+    return Object.keys(wrongState).filter(function (id) { return !!byId[id]; })
+      .sort(function (a, b) { return (wrongState[b].ts || 0) - (wrongState[a].ts || 0); });
+  }
+  function todayISO() {
+    var d = new Date();
+    return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate());
+  }
+  function todayDayNum() {
+    if (!roadState.startDate) return 0;
+    var a = new Date(roadState.startDate + 'T00:00:00');
+    var b = new Date(todayISO() + 'T00:00:00');
+    if (isNaN(a.getTime())) return 0;
+    var n = Math.floor((b - a) / 86400000) + 1;
+    return Math.max(1, Math.min(30, n));
+  }
+  function fmtMin(sec) {
+    sec = Math.max(0, Math.round(sec));
+    var m = Math.floor(sec / 60), s = sec % 60;
+    return m + ':' + pad(s);
+  }
+  function fmtDate(ts) {
+    var d = new Date(ts);
+    return (d.getMonth() + 1) + '/' + d.getDate() + ' ' + pad(d.getHours()) + ':' + pad(d.getMinutes());
+  }
+  function toast(msg) {
+    var t = document.getElementById('toast');
+    if (!t) return;
+    t.textContent = msg;
+    t.className = 'on';
+    clearTimeout(t._h);
+    t._h = setTimeout(function () { t.className = ''; }, 2200);
+  }
+
+  /* ---------------- shell ---------------- */
+  function updateTop() {
+    var top = document.getElementById('topstat');
+    if (!top) return;
+    var done = roadState.done.length;
+    var w = wrongIds().length;
+    top.innerHTML = '<span>진도 <b>' + done + '/30</b></span><span>오답 <b>' + w + '</b></span>';
+  }
+
+  function route(t) {
+    if (exam && tab === 'cbt' && cbtView === 'exam' && t !== 'cbt') {
+      if (!confirm('시험을 나갈까요? 진행 상황은 저장되며, CBT 탭에서 이어서 풀 수 있습니다.')) return;
+      pauseExam();
+      saveSession();
+      clearInterval(tick);
+      exam = null;
+      cbtView = 'home';
+    }
+    tab = t;
+    document.querySelectorAll('.tabbtn').forEach(function (b) { b.classList.toggle('on', b.getAttribute('data-tab') === t); });
+    render();
+    window.scrollTo(0, 0);
+  }
+
+  function render() {
+    var view = document.getElementById('view');
+    if (!view) return;
+    if (tab === 'road') view.innerHTML = roadHTML();
+    else if (tab === 'notes') view.innerHTML = notesHTML();
+    else if (tab === 'cbt') view.innerHTML = cbtHTML();
+    else view.innerHTML = wrongHTML();
+    updateTop();
+  }
+
+  /* ---------------- roadmap ---------------- */
+  function roadHTML() {
+    var doneSet = {};
+    roadState.done.forEach(function (d) { doneSet[d] = 1; });
+    var done = roadState.done.length;
+    var pct = Math.round(done / ROAD.length * 100);
+    var next = null;
+    for (var i = 0; i < ROAD.length; i++) { if (!doneSet[ROAD[i].d]) { next = ROAD[i]; break; } }
+    var today = todayDayNum();
+    var todayPlan = today ? ROAD[today - 1] : null;
+
+    var h = '';
+    h += '<section class="hero">';
+    h += '<div class="eyebrow">2027년 1회 대비 · 4과목 80문항 · 2시간</div>';
+    h += '<h1>정보처리기사 필기<br>30일 합격 로드맵</h1>';
+    h += '<p class="sub">하루 1시간 40분 — 개념 40분 · 문제 40분 · 복습 20분</p>';
+    h += '<div class="row"><div class="hero-stats">';
+    h += '<div class="hstat">완료<b>' + done + ' / 30일</b></div>';
+    h += '<div class="hstat">남은 학습<b>' + (30 - done) + '일</b></div>';
+    h += '<div class="hstat">오답노트<b>' + wrongIds().length + '문항</b></div>';
+    h += '</div><div class="ring" style="--p:' + pct + '"><span>' + pct + '%</span></div></div>';
+
+    if (next) {
+      var note;
+      if (!todayPlan) note = '시작일을 정하면 오늘 할 분량을 알려드려요';
+      else if (todayDay < next.d) note = '오늘은 Day ' + todayDay + ' · 이미 앞서가고 있어요';
+      else if (todayDay > next.d) note = '오늘은 Day ' + todayDay + ' · 밀린 Day ' + next.d + '부터 이어가세요';
+      else note = '오늘은 Day ' + todayDay + ' · 딱 맞춰 진행 중';
+      h += '<div class="next"><div class="txt">다음 학습 <b>Day ' + next.d + '</b> · ' + esc(next.t) + '<br><span style="opacity:.8;font-size:12px">' + esc(note) + ' · ' + esc(next.time) + ' 분량</span></div>';
+      h += '<button class="go" data-act="open-today" data-d="' + next.d + '">Day ' + next.d + ' 열기</button></div>';
+    } else {
+      h += '<div class="next"><div class="txt"><b>30일 완주!</b> 마지막으로 80문항 실전 모의고사를 풀어 보세요.</div><button class="go" data-act="tab" data-tab="cbt">모의고사 가기</button></div>';
+    }
+    h += '</section>';
+
+    h += '<div class="sec"><h2>30일 커리큘럼</h2><div class="muted">체크하면 자동 저장됩니다 · 시작일 ' + (roadState.startDate ? esc(roadState.startDate) : '미설정') + '</div></div>';
+    h += '<div class="progress" style="margin-bottom:5px"><i style="width:' + pct + '%"></i></div>';
+    h += '<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px">';
+    h += '<button class="btn sm" data-act="start-today">' + (roadState.startDate ? '시작일을 오늘로 변경' : '오늘부터 시작') + '</button>';
+    h += '<button class="btn sm ghost" data-act="expand-next">다음 Day 펼치기</button>';
+    h += '<button class="btn sm ghost danger" data-act="reset-road">진도 초기화</button>';
+    h += '</div>';
+
+    var lastPh = '';
+    ROAD.forEach(function (day) {
+      if (day.ph !== lastPh) {
+        h += '<div class="phase">' + esc(day.ph) + '</div>';
+        lastPh = day.ph;
+      }
+      var isDone = !!doneSet[day.d];
+      var isNext = next && next.d === day.d;
+      var open = !!openDays[day.d] || isNext;
+      var ids = expandIds(day.q);
+      h += '<article class="day' + (isDone ? ' done' : '') + (isNext ? ' next' : '') + (open ? ' open' : '') + '" id="day-' + day.d + '">';
+      h += '<div class="day-head" data-act="open-day" data-d="' + day.d + '">';
+      h += '<button class="check" data-act="check-day" data-d="' + day.d + '" aria-label="Day ' + day.d + ' 완료 표시" aria-pressed="' + isDone + '">✓</button>';
+      h += '<div class="day-title"><span class="dn">DAY ' + day.d + (isDone ? ' · 완료' : '') + '</span><h3>' + esc(day.t) + '</h3><p>' + esc(day.time) + ' · ' + esc(day.c.slice(0, 42)) + (day.c.length > 42 ? '…' : '') + '</p></div>';
+      h += '<span class="caret">▾</span></div>';
+      h += '<div class="day-body">';
+      h += '<div class="blocks">';
+      var sp = day.split || [40, 40, 20];
+      h += '<div class="blk"><b>개념 ' + sp[0] + '분</b><p>' + esc(day.c) + '</p></div>';
+      h += '<div class="blk b2"><b>문제 ' + sp[1] + '분</b><p>' + esc(day.p) + '</p></div>';
+      h += '<div class="blk b3"><b>복습 ' + sp[2] + '분</b><p>' + esc(day.r) + '</p></div>';
+      h += '</div>';
+      h += '<div class="kbox"><b>오늘의 암기 체크</b>' + esc(day.k) + '</div>';
+      h += '<div class="day-actions">';
+      if (ids.length) h += '<button class="btn sm primary" data-act="day-exam" data-d="' + day.d + '">' + (day.mock ? '이 Day 모의고사' : '이 Day 문제 풀기') + ' (' + ids.length + '문항' + (day.timer ? ' · ' + day.timer + '분' : '') + ')</button>';
+      h += '<button class="btn sm" data-act="check-day" data-d="' + day.d + '">' + (isDone ? '완료 취소' : '완료로 표시') + '</button>';
+      h += '</div></div></article>';
+    });
+    h += '<p class="tiny" style="text-align:center;margin:22px 0 4px">2027.1.1 적용 출제기준(4과목 80문항·2시간) 기준 · 진도·오답은 이 기기의 브라우저에만 저장됩니다.</p>';
+    return h;
+  }
+
+  /* ---------------- notes ---------------- */
+  function noteMatches(n) {
+    if (notesFilter && n.s !== notesFilter) return false;
+    if (!noteQuery) return true;
+    var q = noteQuery.toLowerCase();
+    var hay = (n.t + ' ' + (n.tags || '') + ' ' + String(n.html).replace(/<[^>]*>/g, ' ')).toLowerCase();
+    return hay.indexOf(q) !== -1;
+  }
+  function notesHTML() {
+    var h = '';
+    h += '<div class="sec" style="margin-top:4px"><h2>4과목 초압축 암기노트</h2><div class="muted">시험에 나오는 것만 · ' + NOTES.length + '개 주제</div></div>';
+    h += '<div class="chips" id="notechips">';
+    h += '<button class="chip' + (notesFilter === 0 ? ' on' : '') + '" data-act="note-filter" data-s="0">전체</button>';
+    [1, 2, 3, 4].forEach(function (s) {
+      h += '<button class="chip' + (notesFilter === s ? ' on' : '') + '" data-act="note-filter" data-s="' + s + '">' + s + '과목</button>';
+    });
+    h += '</div>';
+    h += '<div class="searchbox"><span class="ico">🔍</span><input id="notesearch" type="search" placeholder="키워드 검색 (예: 정규화, RAID, 스텁)" value="' + esc(noteQuery) + '" autocomplete="off"><button class="btn sm ghost" data-act="notes-openall" style="flex:none">' + (notesOpenAll ? '모두 접기' : '모두 펼치기') + '</button></div>';
+    h += '<div id="notelist">' + notesListHTML() + '</div>';
+    return h;
+  }
+  function notesListHTML() {
+    var list = NOTES.filter(noteMatches);
+    if (!list.length) {
+      return '<div class="empty"><span class="em">🔎</span><h3>검색 결과가 없어요</h3><p>다른 키워드로 찾아보세요. 예: 응집도, 조인, 페이지 교체, RAID</p></div>';
+    }
+    var h = '<div class="tiny" style="margin:0 2px 6px">' + list.length + '개 주제</div>';
+    list.forEach(function (n) {
+      h += '<details class="note"' + (notesOpenAll ? ' open' : '') + '>';
+      h += '<summary><span class="pill s' + n.s + '">' + n.s + '과목</span><span class="nt">' + esc(n.t) + '</span><span class="plus">＋</span></summary>';
+      h += '<div class="note-body">' + n.html + '</div>';
+      h += '</details>';
+    });
+    return h;
+  }
+  function refreshNotesList() {
+    var el = document.getElementById('notelist');
+    if (el) el.innerHTML = notesListHTML();
+  }
+
+  /* ---------------- CBT ---------------- */
+  function allIds() {
+    return QS.map(function (q) { return q.id; });
+  }
+  function sessionSummary(s) {
+    if (!s || !s.ids) return '';
+    var answered = Object.keys(s.answers || {}).filter(function (id) { return s.answers[id] !== undefined; }).length;
+    return answered + ' / ' + s.ids.length + '문항 응답';
+  }
+  function cbtHTML() {
+    if (cbtView === 'exam' && exam) return examHTML();
+    if (cbtView === 'result' && result) return resultHTML();
+    if (cbtView === 'review' && result) return reviewHTML();
+    return cbtHomeHTML();
+  }
+  function cbtHomeHTML() {
+    var saved = lsGet(KEYS.session, null) || memSession;
+    var wl = wrongIds();
+    var h = '';
+    h += '<section class="exam-hero"><h2>실전 CBT 모의고사</h2><p>2027년 출제기준 4과목 · 과목당 20문항 · 80문항 120분</p>';
+    h += '<div class="hero-stats" style="margin-top:12px"><div class="hstat">합격 기준<b>평균 60점 · 과목 40점</b></div><div class="hstat">문항당<b>약 1분 30초</b></div></div></section>';
+    h += '<p class="tiny" style="margin:8px 2px 0">문항은 2027 출제기준의 범위와 빈출 유형을 바탕으로 새로 작성한 실전형 80문항입니다(기출 원문 그대로가 아닙니다).</p>';
+
+    if (saved && saved.ids && saved.ids.length) {
+      h += '<div class="card pad" style="margin-top:12px;border-color:var(--brand)">';
+      h += '<div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap"><div style="flex:1;min-width:180px"><b>' + esc(saved.title) + '</b><div class="tiny">' + sessionSummary(saved) + (saved.endsAt ? ' · 남은 시간 ' + fmtMin((saved.endsAt - Date.now()) / 1000) : (saved.remainMs ? ' · 남은 시간 ' + fmtMin(saved.remainMs / 1000) : '')) + '</div></div>';
+      h += '<button class="btn primary sm" data-act="resume">이어서 풀기</button><button class="btn sm ghost danger" data-act="discard">버리기</button></div></div>';
+    }
+
+    h += '<div class="sec"><h2>모의고사 시작</h2><div class="muted">채점은 제출 후 자동으로</div></div>';
+    h += '<div class="starters">';
+    h += '<div class="starter" style="grid-column:1/-1"><div class="head"><span class="pill s1">실전</span><h3>80문항 풀 모의고사</h3></div>';
+    h += '<div class="meta"><span>4과목 × 20문항</span><span>과목별 100점 환산</span><span>과락 자동 판정</span></div>';
+    h += '<div class="row"><label class="selectbox">시간<select id="full-timer"><option value="120">120분(실전)</option><option value="90">90분</option><option value="60">60분</option><option value="0">무제한</option></select></label>';
+    h += '<label class="selectbox" style="flex:none;gap:7px"><input type="checkbox" id="full-instant" style="width:16px;height:16px;accent-color:var(--brand)"> 즉시 채점</label>';
+    h += '<button class="btn primary" data-act="start-full" style="flex:none">시작</button></div></div>';
+
+    [1, 2, 3, 4].forEach(function (s) {
+      h += '<div class="starter"><div class="head"><span class="pill s' + s + '">' + s + '과목</span><h3>' + SUBJ[s] + '</h3></div>';
+      h += '<div class="meta"><span>20문항</span><span>연습 모드 · 즉시 채점</span></div>';
+      h += '<div class="row"><label class="selectbox">시간<select data-s="' + s + '"><option value="0">무제한</option><option value="30">30분</option><option value="20">20분</option></select></label>';
+      h += '<button class="btn sm primary" data-act="start-subject" data-s="' + s + '" style="flex:none">풀기</button></div></div>';
+    });
+    h += '</div>';
+
+    if (wl.length) {
+      h += '<div class="sec"><h2>오답 재도전</h2><div class="muted">' + wl.length + '문항 대기 중</div></div>';
+      h += '<div class="card pad" style="display:flex;gap:10px;align-items:center;flex-wrap:wrap"><div style="flex:1;min-width:160px"><b>틀린 문제만 모아서 풀기</b><div class="tiny">정답을 맞히면 오답노트에서 자동으로 해제됩니다</div></div><button class="btn primary sm" data-act="wrong-exam">오답 ' + wl.length + '문항 풀기</button></div>';
+    }
+
+    if (histState.length) {
+      h += '<div class="sec"><h2>최근 응시 기록</h2><div class="muted">최대 6회 저장</div></div><div class="hist">';
+      histState.slice(0, 6).forEach(function (r) {
+        var bd = r.judged ? (r.pass ? '<span class="bd pass">합격</span>' : '<span class="bd fail">불합격</span>') : '<span class="bd">연습</span>';
+        h += '<div class="histrow"><div><b>' + esc(r.title) + '</b><div class="tiny">' + fmtDate(r.ts) + ' · ' + r.correct + '/' + r.ids + '문항</div></div>' + bd + '<span class="sc">' + r.total + '점</span></div>';
+      });
+      h += '</div>';
+    }
+    return h;
+  }
+
+  function startExam(opts) {
+    exam = {
+      title: opts.title,
+      ids: opts.ids.slice(),
+      answers: {},
+      instant: !!opts.instant,
+      index: 0,
+      timerMin: opts.timerMin || 0,
+      endsAt: opts.timerMin ? Date.now() + opts.timerMin * 60000 : 0,
+      startedAt: Date.now(),
+      mode: opts.mode || 'practice',
+      subject: opts.subject || 0
+    };
+    result = null;
+    cbtView = 'exam';
+    tab = 'cbt';
+    document.querySelectorAll('.tabbtn').forEach(function (b) { b.classList.toggle('on', b.getAttribute('data-tab') === 'cbt'); });
+    saveSession();
+    render();
+    window.scrollTo(0, 0);
+    startTimer();
+  }
+
+  function saveSession() {
+    memSession = exam || null;
+    if (!exam) { lsSet(KEYS.session, null); return; }
+    lsSet(KEYS.session, exam);
+  }
+  function pauseExam() {
+    if (exam && exam.endsAt) {
+      exam.remainMs = Math.max(0, exam.endsAt - Date.now());
+      exam.endsAt = 0;
+    }
+  }
+  function startTimer() {
+    clearInterval(tick);
+    if (!exam || !exam.endsAt) return;
+    tick = setInterval(function () {
+      if (!exam) { clearInterval(tick); return; }
+      var left = (exam.endsAt - Date.now()) / 1000;
+      var el = document.getElementById('ex-timer');
+      if (el) {
+        el.textContent = fmtMin(left);
+        if (left <= 300) el.classList.add('warn');
+      }
+      if (left <= 0) {
+        clearInterval(tick);
+        toast('시험 시간이 종료되어 자동 제출합니다');
+        submitExam(true);
+      }
+    }, 500);
+  }
+
+  function examHTML() {
+    var n = exam.ids.length;
+    var i = Math.min(exam.index, n - 1);
+    var q = byId[exam.ids[i]];
+    var picked = exam.answers[q.id];
+    var revealed = exam.instant && picked !== undefined;
+    var h = '';
+
+    h += '<div class="exambar">';
+    h += '<button class="btn sm ghost danger" data-act="exit-exam" style="padding:6px 9px">✕</button>';
+    h += '<div class="ttl">' + esc(exam.title) + '</div>';
+    if (exam.endsAt) h += '<div class="timer" id="ex-timer">' + fmtMin((exam.endsAt - Date.now()) / 1000) + '</div>';
+    h += '<button class="btn sm primary" data-act="submit" style="flex:none;padding:7px 12px">제출</button>';
+    h += '</div>';
+
+    h += '<div class="qcard">';
+    h += '<div class="qmeta"><span class="pill s' + q.s + '">' + q.s + '과목</span><span class="pill">' + esc(q.topic) + '</span><span class="num">' + (i + 1) + ' / ' + n + '</span>';
+    if (exam.instant) h += '<span class="pill" style="margin-left:auto">즉시 채점</span>';
+    h += '</div>';
+    h += '<div class="qtext">' + esc(q.q) + '</div>';
+    h += '<div class="opts">';
+    q.o.forEach(function (o, k) {
+      var cls = 'opt';
+      if (revealed) {
+        if (k === q.a) cls += ' correct';
+        else if (k === picked) cls += ' wrong';
+        else cls += ' dim';
+      } else if (picked === k) cls += ' sel';
+      h += '<button class="' + cls + '" data-act="pick" data-i="' + k + '"><span class="num">' + NUM[k] + '</span><span class="txt">' + esc(o) + '</span></button>';
+    });
+    h += '</div>';
+
+    if (revealed) {
+      var ok = picked === q.a;
+      h += '<div class="explain"><div class="hd">' + (ok ? '<span class="res o">정답</span>' : '<span class="res x">오답</span>') + ' 정답 ' + NUM[q.a] + ' · 핵심 해설</div><div style="white-space:pre-wrap">' + esc(q.e) + '</div></div>';
+    }
+    h += '</div>';
+
+    h += '<div class="gridnav' + (exam._grid ? ' on' : '') + '">';
+    exam.ids.forEach(function (id, k) {
+      var cls = 'gbtn';
+      var ans = exam.answers[id];
+      if (ans !== undefined) cls += ' ans';
+      if (exam.instant && ans !== undefined) cls += (ans === byId[id].a ? ' ok' : ' no');
+      if (k === i) cls += ' cur';
+      h += '<button class="' + cls + '" data-act="jump" data-i="' + k + '">' + (k + 1) + '</button>';
+    });
+    h += '</div>';
+    h += '<div class="legend"><span><i style="background:var(--brand-soft);border:1px solid var(--brand)"></i>응답</span><span><i style="background:var(--brand)"></i>현재</span><span><i style="background:var(--good-soft);border:1px solid var(--good)"></i>정답</span><span><i style="background:var(--bad-soft);border:1px solid var(--bad)"></i>오답</span></div>';
+
+    h += '<div class="navbar">';
+    h += '<button class="btn sm" data-act="prev"' + (i === 0 ? ' disabled' : '') + '>← 이전</button>';
+    h += '<button class="btn sm ghost" data-act="toggle-grid">문제 목록</button>';
+    h += '<span class="grow"></span>';
+    if (i < n - 1) h += '<button class="btn primary" data-act="next">다음 →</button>';
+    else h += '<button class="btn primary" data-act="submit">제출하기</button>';
+    h += '</div>';
+
+    h += '<p class="tiny" style="text-align:center;margin-top:12px">' + (i + 1) + ' / ' + n + ' · 답은 자동 저장됩니다</p>';
+    return h;
+  }
+
+  function pickAnswer(idx) {
+    if (!exam) return;
+    var q = byId[exam.ids[exam.index]];
+    exam.answers[q.id] = idx;
+    if (exam.instant) {
+      if (idx === q.a) {
+        if (wrongState[q.id]) { delete wrongState[q.id]; lsSet(KEYS.wrong, wrongState); toast('정답! 오답노트에서 해제했어요'); }
+      } else {
+        wrongState[q.id] = { ts: Date.now(), mine: idx };
+        lsSet(KEYS.wrong, wrongState);
+      }
+    }
+    saveSession();
+    render();
+  }
+
+  function go(delta) {
+    if (!exam) return;
+    var n = exam.ids.length;
+    exam.index = Math.max(0, Math.min(n - 1, exam.index + delta));
+    saveSession();
+    render();
+    var card = document.querySelector('.qcard');
+    if (card) window.scrollTo({ top: Math.max(0, card.offsetTop - 70), behavior: 'smooth' });
+  }
+
+  function gradeExam(ex) {
+    var per = { 1: { c: 0, n: 0 }, 2: { c: 0, n: 0 }, 3: { c: 0, n: 0 }, 4: { c: 0, n: 0 } };
+    var correct = 0;
+    ex.ids.forEach(function (id) {
+      var q = byId[id];
+      per[q.s].n++;
+      if (ex.answers[id] === q.a) { per[q.s].c++; correct++; }
+    });
+    var subjects = [1, 2, 3, 4].filter(function (s) { return per[s].n > 0; });
+    var scores = {};
+    subjects.forEach(function (s) { scores[s] = Math.round(per[s].c / per[s].n * 100); });
+    var total = Math.round(correct / ex.ids.length * 100);
+    var avg = subjects.length ? Math.round(subjects.reduce(function (a, s) { return a + scores[s]; }, 0) / subjects.length) : 0;
+    var full = subjects.length === 4 && subjects.every(function (s) { return per[s].n === 20; });
+    var failSubs = subjects.filter(function (s) { return scores[s] < 40; });
+    var judged = full;
+    var pass = judged && failSubs.length === 0 && avg >= 60;
+    return {
+      per: per, correct: correct, total: total, scores: scores, subjects: subjects,
+      avg: avg, full: full, judged: judged, pass: pass, failSubs: failSubs,
+      elapsed: Math.round((Date.now() - ex.startedAt) / 1000)
+    };
+  }
+
+  function submitExam(auto) {
+    if (!exam) return;
+    var unanswered = exam.ids.filter(function (id) { return exam.answers[id] === undefined; }).length;
+    if (!auto && unanswered > 0) {
+      if (!confirm(unanswered + '문항이 비어 있습니다. 그래도 제출하고 채점할까요?')) return;
+    } else if (!auto && !confirm('제출하고 채점할까요?')) {
+      return;
+    }
+    clearInterval(tick);
+
+    exam.ids.forEach(function (id) {
+      var q = byId[id];
+      var a = exam.answers[id];
+      if (a === q.a) { delete wrongState[id]; }
+      else { wrongState[id] = { ts: Date.now(), mine: a === undefined ? -1 : a }; }
+    });
+    lsSet(KEYS.wrong, wrongState);
+
+    result = gradeExam(exam);
+    result.spec = { title: exam.title, ids: exam.ids.slice(), timerMin: exam.timerMin, instant: exam.instant, mode: exam.mode, subject: exam.subject };
+    result.answers = exam.answers;
+    if (exam.ids.length >= 20) {
+      histState.unshift({
+        ts: Date.now(), title: exam.title, ids: exam.ids.length, correct: result.correct,
+        total: result.total, judged: result.judged, pass: result.pass
+      });
+      histState = histState.slice(0, 6);
+      lsSet(KEYS.hist, histState);
+    }
+
+    exam = null;
+    memSession = null;
+    lsSet(KEYS.session, null);
+    cbtView = 'result';
+    reviewOnlyWrong = true;
+    render();
+    window.scrollTo(0, 0);
+  }
+
+  function resultHTML() {
+    var r = result;
+    var cls = r.judged ? (r.pass ? 'pass' : 'fail') : '';
+    var h = '';
+    h += '<div class="rhero ' + cls + '">';
+    h += '<span class="bd">' + (r.judged ? (r.pass ? '최종 합격' : '불합격') : '연습 결과') + '</span>';
+    h += '<div class="big">' + r.total + '<small>점</small></div>';
+    h += '<div class="sub">' + r.correct + ' / ' + r.spec.ids.length + '문항 정답 · ' + Math.floor(r.elapsed / 60) + '분 ' + (r.elapsed % 60) + '초</div>';
+    h += '</div>';
+
+    h += '<div class="sec"><h2>과목별 점수</h2><div class="muted">과목당 20문항 · 1문항 5점</div></div>';
+    r.subjects.forEach(function (s) {
+      var sc = r.scores[s];
+      var low = sc < 40;
+      h += '<div class="subj"><div class="row1"><span class="pill s' + s + '">' + s + '과목</span><span>' + SUBJ[s] + '</span>';
+      h += (low ? '<span class="bd fail">과락</span>' : '<span class="bd pass">통과</span>');
+      h += '<span class="sc' + (low ? ' low' : '') + '">' + sc + '점</span></div>';
+      h += '<div class="bar"><i class="' + (low ? 'low' : (sc >= 60 ? 'hi' : '')) + '" style="width:' + sc + '%"></i></div>';
+      h += '<div class="tiny" style="margin-top:5px">' + r.per[s].c + ' / ' + r.per[s].n + '문항 정답</div></div>';
+    });
+
+    h += '<div class="rules">';
+    if (r.judged) {
+      h += '<b>' + (r.pass ? '합격 기준을 충족했습니다.' : '합격 기준에 미달했습니다.') + '</b><br>';
+      h += '합격 조건: 매 과목 40점 이상 + 전 과목 평균 60점 이상(80문항 중 48문항 이상). ';
+      h += '내 평균 <b>' + r.avg + '점</b>' + (r.failSubs.length ? ', 과락 과목 <b>' + r.failSubs.map(function (s) { return s + '과목(' + r.scores[s] + '점)'; }).join(', ') + '</b>' : '') + (r.avg < 60 ? ', 평균이 60점 미만' : '') + '.';
+    } else {
+      h += '<b>연습 모드 결과입니다.</b> 80문항 풀 모의고사를 제출하면 합격/불합격을 자동 판정합니다. 과목별 40점 미만이면 과락이라는 점만 기억하세요.';
+    }
+    h += '</div>';
+
+    h += '<div class="actions">';
+    h += '<button class="btn primary" data-act="review-wrong">틀린 문제 복습</button>';
+    h += '<button class="btn" data-act="review-all">전체 해설</button>';
+    h += '<button class="btn" data-act="retry">같은 구성 다시 풀기</button>';
+    h += '<button class="btn ghost" data-act="cbt-home">모의고사 홈</button>';
+    h += '</div>';
+    h += '<p class="tiny" style="text-align:center;margin-top:12px">틀린 문항은 오답노트에 자동 저장되었습니다.</p>';
+    return h;
+  }
+
+  function reviewHTML() {
+    var r = result;
+    var h = '';
+    h += '<div class="exambar"><button class="btn sm ghost" data-act="result-back" style="padding:6px 9px">←</button><div class="ttl">' + esc(r.spec.title) + ' 해설</div><span class="pill">' + r.total + '점</span></div>';
+    h += '<div class="chips" style="margin-top:10px">';
+    h += '<button class="chip' + (reviewOnlyWrong ? ' on' : '') + '" data-act="review-filter" data-v="wrong">틀린 것만</button>';
+    h += '<button class="chip' + (!reviewOnlyWrong ? ' on' : '') + '" data-act="review-filter" data-v="all">전체</button>';
+    h += '</div>';
+    var count = 0;
+    r.spec.ids.forEach(function (id, k) {
+      var q = byId[id];
+      var mine = r.answers[id];
+      var ok = mine === q.a;
+      if (reviewOnlyWrong && ok) return;
+      count++;
+      h += '<div class="rev">';
+      h += '<div class="mini"><span class="pill s' + q.s + '">' + q.s + '과목</span><span class="tiny">' + (k + 1) + '번 · ' + esc(q.topic) + '</span><span class="bd ' + (ok ? 'pass' : 'fail') + '">' + (ok ? '정답' : '오답') + '</span></div>';
+      h += '<div class="qtext">' + esc(q.q) + '</div>';
+      h += '<div class="opts">';
+      q.o.forEach(function (o, oi) {
+        var cls = 'opt';
+        if (oi === q.a) cls += ' correct';
+        else if (oi === mine) cls += ' wrong';
+        else cls += ' dim';
+        h += '<div class="' + cls + '"><span class="num">' + NUM[oi] + '</span><span class="txt">' + esc(o) + '</span></div>';
+      });
+      h += '</div>';
+      h += '<div class="myans">내 답: <b>' + (mine === undefined ? '미응답' : NUM[mine]) + '</b> · 정답: <b>' + NUM[q.a] + '</b></div>';
+      h += '<div class="exp ' + (ok ? 'correct' : 'wrong') + '">' + esc(q.e) + '</div>';
+      h += '</div>';
+    });
+    if (!count) h += '<div class="empty"><span class="em">🎉</span><h3>틀린 문제가 없어요</h3><p>전체 해설로 넘어가 확인해 보세요.</p></div>';
+    h += '<div class="actions"><button class="btn primary" data-act="cbt-home">모의고사 홈으로</button><button class="btn" data-act="wrong-tab">오답노트 보기</button></div>';
+    return h;
+  }
+
+  /* ---------------- wrong note ---------------- */
+  function wrongHTML() {
+    var ids = wrongIds();
+    var h = '';
+    h += '<div class="sec" style="margin-top:4px"><h2>오답노트</h2><div class="muted">' + ids.length + '문항 · 정답을 맞히면 자동 해제</div></div>';
+    if (!ids.length) {
+      h += '<div class="empty"><span class="em">📝</span><h3>아직 저장된 오답이 없어요</h3><p>모의고사를 풀면 틀린 문제가 자동으로 모입니다.<br>과목별 연습 모드로 시작해 보세요.</p><button class="btn primary" data-act="tab" data-tab="cbt">모의고사 풀기</button></div>';
+      return h;
+    }
+    h += '<div class="card pad" style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:12px">';
+    h += '<div style="flex:1;min-width:150px"><b>오답만 다시 풀기</b><div class="tiny">맞히면 목록에서 사라집니다</div></div>';
+    h += '<button class="btn primary sm" data-act="wrong-exam">' + ids.length + '문항 시작</button>';
+    h += '<button class="btn sm ghost danger" data-act="clear-wrong">전체 삭제</button>';
+    h += '</div>';
+    ids.forEach(function (id) {
+      var q = byId[id];
+      var w = wrongState[id] || {};
+      h += '<details class="rev">';
+      h += '<summary><div class="mini"><span class="pill s' + q.s + '">' + q.s + '과목</span><span class="tiny">' + esc(q.topic) + '</span><span class="tiny" style="margin-left:auto">' + (w.ts ? fmtDate(w.ts) : '') + '</span></div>';
+      h += '<div class="qtext" style="font-size:14px;margin-top:6px">' + esc(q.q.length > 70 ? q.q.slice(0, 70) + '…' : q.q) + '</div>';
+      h += '<div class="tiny" style="margin-top:5px">눌러서 해설 보기</div></summary>';
+      h += '<div class="qtext" style="margin-top:10px">' + esc(q.q) + '</div>';
+      h += '<div class="opts">';
+      q.o.forEach(function (o, oi) {
+        var cls = 'opt';
+        if (oi === q.a) cls += ' correct';
+        else if (oi === w.mine) cls += ' wrong';
+        else cls += ' dim';
+        h += '<div class="' + cls + '"><span class="num">' + NUM[oi] + '</span><span class="txt">' + esc(o) + '</span></div>';
+      });
+      h += '</div>';
+      h += '<div class="myans">내 답: <b>' + (w.mine === -1 || w.mine === undefined ? '미응답/오답' : NUM[w.mine]) + '</b> · 정답: <b>' + NUM[q.a] + '</b></div>';
+      h += '<div class="exp wrong">' + esc(q.e) + '</div>';
+      h += '<div style="margin-top:10px"><button class="btn sm primary" data-act="wrong-one" data-id="' + q.id + '">이 문제 다시 풀기</button></div>';
+      h += '</details>';
+    });
+    return h;
+  }
+
+  /* ---------------- events ---------------- */
+  document.addEventListener('click', function (e) {
+    var tgt = e.target;
+    if (!tgt || !tgt.closest) return;
+    var el = tgt.closest('[data-act]');
+    if (!el) return;
+    var act = el.getAttribute('data-act');
+    var d, s;
+
+    if (act === 'tab') { route(el.getAttribute('data-tab')); return; }
+
+    if (act === 'check-day') {
+      d = parseInt(el.getAttribute('data-d'), 10);
+      var i = roadState.done.indexOf(d);
+      if (i >= 0) roadState.done.splice(i, 1); else roadState.done.push(d);
+      roadState.done.sort(function (a, b) { return a - b; });
+      lsSet(KEYS.road, roadState);
+      render();
+      if (i < 0) toast('Day ' + d + ' 완료! ' + Math.round(roadState.done.length / 30 * 100) + '%');
+      return;
+    }
+    if (act === 'open-day') {
+      d = parseInt(el.getAttribute('data-d'), 10);
+      openDays[d] = !openDays[d];
+      render();
+      return;
+    }
+    if (act === 'open-today') {
+      d = parseInt(el.getAttribute('data-d'), 10);
+      openDays[d] = true;
+      render();
+      var node = document.getElementById('day-' + d);
+      if (node) window.scrollTo({ top: node.offsetTop - 70, behavior: 'smooth' });
+      return;
+    }
+    if (act === 'start-today') {
+      roadState.startDate = todayISO();
+      lsSet(KEYS.road, roadState);
+      render();
+      toast('오늘을 시작일로 저장했어요');
+      return;
+    }
+    if (act === 'expand-next') {
+      var doneSet = {};
+      roadState.done.forEach(function (x) { doneSet[x] = 1; });
+      var nx = ROAD.filter(function (x) { return !doneSet[x.d]; })[0];
+      if (nx) { openDays[nx.d] = true; render(); var n2 = document.getElementById('day-' + nx.d); if (n2) window.scrollTo({ top: n2.offsetTop - 70, behavior: 'smooth' }); }
+      return;
+    }
+    if (act === 'reset-road') {
+      if (confirm('30일 진도 체크를 모두 지울까요? 오답노트는 그대로 남습니다.')) {
+        roadState.done = [];
+        lsSet(KEYS.road, roadState);
+        render();
+        toast('진도를 초기화했어요');
+      }
+      return;
+    }
+    if (act === 'day-exam') {
+      d = parseInt(el.getAttribute('data-d'), 10);
+      var day = ROAD.filter(function (x) { return x.d === d; })[0];
+      var ids = expandIds(day.q);
+      if (!ids.length) { toast('이 Day는 실전 복습일이에요. CBT 탭을 이용하세요'); return; }
+      startExam({ title: 'Day ' + d + ' · ' + day.t, ids: ids, timerMin: day.timer || 0, instant: !day.mock, mode: 'day' });
+      return;
+    }
+    if (act === 'note-filter') {
+      notesFilter = parseInt(el.getAttribute('data-s'), 10) || 0;
+      render();
+      return;
+    }
+    if (act === 'notes-openall') {
+      notesOpenAll = !notesOpenAll;
+      render();
+      return;
+    }
+    if (act === 'start-full') {
+      var sel = document.getElementById('full-timer');
+      var t = sel ? parseInt(sel.value, 10) || 0 : 120;
+      var inst = document.getElementById('full-instant');
+      startExam({ title: '실전 모의고사 80문항', ids: allIds(), timerMin: t, instant: !!(inst && inst.checked), mode: 'full' });
+      return;
+    }
+    if (act === 'start-subject') {
+      s = parseInt(el.getAttribute('data-s'), 10);
+      var ss = document.querySelector('select[data-s="' + s + '"]');
+      var tt = ss ? parseInt(ss.value, 10) || 0 : 0;
+      startExam({ title: s + '과목 연습 · ' + SUBJ[s], ids: idsBySubject(s), timerMin: tt, instant: true, mode: 'subject', subject: s });
+      return;
+    }
+    if (act === 'resume') {
+      var sv = lsGet(KEYS.session, null) || memSession;
+      if (!sv || !sv.ids || !sv.ids.length) { toast('이어서 풀 시험이 없어요'); return; }
+      exam = sv;
+      exam.answers = exam.answers || {};
+      exam.index = exam.index || 0;
+      if (exam.remainMs !== undefined && exam.remainMs !== null) {
+        exam.endsAt = exam.remainMs > 0 ? Date.now() + exam.remainMs : Date.now() - 1;
+        delete exam.remainMs;
+        saveSession();
+      }
+      cbtView = 'exam';
+      tab = 'cbt';
+      render();
+      window.scrollTo(0, 0);
+      startTimer();
+      if (exam.endsAt && exam.endsAt < Date.now()) { toast('시간이 지나 자동 제출합니다'); submitExam(true); }
+      return;
+    }
+    if (act === 'discard') {
+      if (confirm('저장된 시험 진행 상황을 버릴까요?')) { memSession = null; lsSet(KEYS.session, null); render(); }
+      return;
+    }
+    if (act === 'pick') {
+      pickAnswer(parseInt(el.getAttribute('data-i'), 10));
+      return;
+    }
+    if (act === 'prev') { go(-1); return; }
+    if (act === 'next') {
+      if (exam.index >= exam.ids.length - 1) { submitExam(false); return; }
+      go(1);
+      return;
+    }
+    if (act === 'jump') {
+      exam.index = parseInt(el.getAttribute('data-i'), 10);
+      exam._grid = false;
+      saveSession();
+      render();
+      return;
+    }
+    if (act === 'toggle-grid') {
+      exam._grid = !exam._grid;
+      render();
+      return;
+    }
+    if (act === 'submit') { submitExam(false); return; }
+    if (act === 'exit-exam') {
+      if (confirm('시험을 나갈까요? 진행 상황은 저장되어 CBT 탭에서 이어서 풀 수 있습니다.')) {
+        pauseExam();
+        saveSession();
+        clearInterval(tick);
+        exam = null;
+        cbtView = 'home';
+        render();
+      }
+      return;
+    }
+    if (act === 'review-wrong') { reviewOnlyWrong = true; cbtView = 'review'; render(); window.scrollTo(0, 0); return; }
+    if (act === 'review-all') { reviewOnlyWrong = false; cbtView = 'review'; render(); window.scrollTo(0, 0); return; }
+    if (act === 'review-filter') { reviewOnlyWrong = el.getAttribute('data-v') === 'wrong'; render(); return; }
+    if (act === 'result-back') { cbtView = 'result'; render(); window.scrollTo(0, 0); return; }
+    if (act === 'retry') {
+      var sp = result.spec;
+      startExam({ title: sp.title, ids: sp.ids, timerMin: sp.timerMin, instant: sp.instant, mode: sp.mode, subject: sp.subject });
+      return;
+    }
+    if (act === 'cbt-home') { cbtView = 'home'; result = null; render(); window.scrollTo(0, 0); return; }
+    if (act === 'wrong-tab') { route('wrong'); return; }
+    if (act === 'wrong-exam') {
+      var wi = wrongIds();
+      if (!wi.length) { toast('오답이 없어요'); return; }
+      startExam({ title: '오답노트 재도전', ids: wi, timerMin: 0, instant: true, mode: 'wrong' });
+      return;
+    }
+    if (act === 'wrong-one') {
+      startExam({ title: '오답 1문항 다시 풀기', ids: [el.getAttribute('data-id')], timerMin: 0, instant: true, mode: 'wrong1' });
+      return;
+    }
+    if (act === 'clear-wrong') {
+      if (confirm('오답노트를 모두 지울까요? 되돌릴 수 없습니다.')) { wrongState = {}; lsSet(KEYS.wrong, wrongState); render(); toast('오답노트를 비웠어요'); }
+      return;
+    }
+  });
+
+  document.addEventListener('input', function (e) {
+    if (e.target && e.target.id === 'notesearch') {
+      noteQuery = e.target.value.trim();
+      refreshNotesList();
+    }
+  });
+
+  document.addEventListener('keydown', function (e) {
+    if (!exam || tab !== 'cbt' || cbtView !== 'exam') return;
+    var tag = (e.target && e.target.tagName) || '';
+    if (tag === 'INPUT' || tag === 'SELECT' || tag === 'TEXTAREA') return;
+    if (e.key >= '1' && e.key <= '4') { pickAnswer(parseInt(e.key, 10) - 1); }
+    else if (e.key === 'ArrowRight') { go(1); }
+    else if (e.key === 'ArrowLeft') { go(-1); }
+  });
+
+  /* ---------------- boot ---------------- */
+  document.querySelectorAll('.tabbtn').forEach(function (b) {
+    b.addEventListener('click', function () { route(b.getAttribute('data-tab')); });
+  });
+  var sv = lsGet(KEYS.session, null);
+  if (sv && sv.ids && sv.ids.length) exam = null; /* resumed only on request */
+  render();
+  updateTop();
+})();
+
+</script>
+</body>
+</html>
