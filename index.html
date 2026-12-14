@@ -2,7 +2,7 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; object-src 'none'; script-src 'sha256-YOy76omMCAeLOFkEiCaLbtXK5uWljMR87uPu7kF5vwE=' 'sha256-R2tY0jLhCWv3r0oqW5M6e9p50A5qMQC0g7PH70/hr9c='; script-src-attr 'none'; style-src 'sha256-LCk4OMWWXsa76ZSA+5xXkb587+z7sHRyiBSEkQS4TK0='; style-src-attr 'none'; img-src data:; connect-src 'none'; worker-src 'none'; frame-src 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; object-src 'none'; script-src 'sha256-YOy76omMCAeLOFkEiCaLbtXK5uWljMR87uPu7kF5vwE=' 'sha256-ppFWPDUZ5C+7BYLFbuoZyMZYLP16Wd2tEl9L1Sb7+5E='; script-src-attr 'none'; style-src 'sha256-iNozj2Mer7ow7s1LIt/OptSjDIHRHYk3KoyUc5CAwGo='; style-src-attr 'none'; img-src data:; connect-src https://zrypgtnldejwbrwvvgkx.supabase.co/rest/v1/rpc/eip_sync_v1; worker-src 'none'; frame-src 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <!-- After editing either inline script, update its CSP sha256 digest using the UTF-8 script body with LF newlines, including leading and trailing whitespace. -->
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -708,7 +708,47 @@ progress::-moz-progress-bar{background:var(--brand)}
   .examRail{min-width:0}.inTest .examRail .legend{margin:12px 4px;gap:12px}
  @media(min-width:941px){.examRail{grid-column:2;grid-row:2/5;position:sticky;top:155px}.inTest .examRail .gridnav{max-height:calc(100vh - 238px)}.inTest #view{grid-template-rows:auto auto auto 1fr}.inTest .navbar{grid-row:3}.inTest #view>p{grid-row:4}}
  @media(max-width:940px){.examRail{display:contents}}
- </style>
+ 
+/* Private device pairing */
+#deviceButton{margin-left:0;flex:none;min-height:44px;display:flex;gap:6px;align-items:center;justify-content:center;border:1px solid var(--line);background:var(--card-soft);color:var(--ink2);font-size:13px;font-weight:750;padding:8px 11px;border-radius:12px}
+#deviceButton svg{width:20px;height:20px}
+#deviceButton[data-status=ok]{color:var(--good);background:var(--good-soft)}
+#deviceButton[data-status=pending]{color:var(--brand);background:var(--brand-soft)}
+#deviceButton[data-status=bad]{color:var(--warn);background:var(--warn-soft)}
+#devices{color:var(--ink);background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow-lg);padding:0 22px 18px;border-radius:20px;width:min(460px,calc(100% - 24px));max-height:88vh;max-height:88dvh;overflow:auto;overscroll-behavior:contain;line-height:1.62;margin:auto}
+#devices::backdrop{background:rgba(5,20,52,.5)}
+body:has(#devices[open]){overflow:hidden}
+#devices [hidden]{display:none!important}
+.syncTop{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 0 10px;position:sticky;top:0;background:var(--card)}
+.syncTop h2{font-size:1.24rem}
+#deviceClose{width:44px;height:44px;border-radius:10px;background:var(--card-soft);font-size:23px}
+#connectionState{border-radius:10px;background:var(--brand-soft);color:var(--brand);padding:10px 13px;font-size:.91rem;font-weight:650}
+#devices.issue #connectionState{background:var(--warn-soft);color:var(--warn)}
+#deviceBody{display:grid;gap:13px;padding-top:14px;font-size:.92rem;color:var(--ink2)}
+#devices h3,#devices label{font-size:1rem;font-weight:800;color:var(--ink);display:block;margin:0 0 5px}
+#devices .pairZone{background:var(--card-soft);border:1px solid var(--line);border-radius:14px;padding:16px}
+#devices .pairZone p{margin:4px 0 12px}
+#devices small{display:block;font-size:.83rem;line-height:1.6;color:var(--ink3)}
+#devices .pairZone small{margin-top:12px}
+#devices .btn{font-size:.92rem;min-height:46px}
+#devices .btn:not(.primary){background:var(--card);border-color:var(--line)}
+#devices .syncWide,[data-sync=reveal]{width:100%}
+#devices .syncActions{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+#devices .syncActions .btn{flex:auto}
+#devices .manage{font-size:.86rem}
+#devices .manage summary,.syncTest{padding:10px 0;color:var(--brand);font-weight:700;min-height:44px}
+#secretCode,#joinCode{display:block;background:var(--card);color:var(--ink);border:1px solid var(--line);padding:12px 10px;border-radius:9px;min-height:48px;min-width:0;width:100%;font-size:16px;line-height:1.6;margin:0 0 10px}
+#secretCode{font-family:ui-monospace,monospace;word-break:keep-all;text-align:center;letter-spacing:.06em;font-weight:750;color:var(--brand);user-select:all;-webkit-user-select:all;text-wrap:balance}
+#deviceBody button:disabled,#deviceClose:disabled{opacity:.55}
+@media(min-width:821px){.top .inner{gap:12px}.tabbar .tabbtn{padding:10px clamp(6px,1vw,14px)}}
+@media(max-width:1150px){.topstat{display:none}.typebtn{margin-left:0}}
+@media(min-width:821px) and (max-width:999px){.top .inner{padding-inline:13px;gap:9px}.tabbar .tabbtn{font-size:14px;gap:5px;padding:10px 5px}.brand .tag{display:none}}
+@media(max-width:820px){.top .inner{gap:8px}#deviceButton{margin-left:auto}.topstat{display:none}.brand{font-size:15px}}
+@media(max-width:475px){.brand .tag{display:none}#deviceButton{font-size:12px;padding:8px;gap:4px}#devices{padding:0 15px 15px}.top .inner{padding-inline:11px;gap:7px}}
+@media(max-width:353px){.brand{font-size:14px}.top .inner{gap:5px;padding-inline:8px}#deviceButton{padding-inline:7px}#deviceButton svg{display:none}.brand .em{font-size:12px;width:32px}}
+
+
+</style>
 </head>
 <body>
 <header class="top">
@@ -721,12 +761,20 @@ progress::-moz-progress-bar{background:var(--brand)}
     <button class="tabbtn" data-tab="wrong" type="button"><svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v18l-7-4-7 4Z"/><path d="M9 10l2 2 4-4"/></svg>오답노트</button>
   </nav>
     <div class="topstat" id="topstat"></div>
+    <button id="deviceButton" type="button" aria-haspopup="dialog" aria-label="기기 동기화" title="기기 동기화">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10a8 8 0 0 1 13.6-4.2L20 8M20 3v5h-5M20 14a8 8 0 0 1-13.6 4.2L4 16M4 21v-5h5"/></svg><span id="deviceLabel">동기화</span>
+    </button>
     <button class="typebtn" type="button" data-act="type" aria-label="큰 글씨" aria-pressed="false">가+</button>
   </div>
 </header>
 <main>
   <div class="wrap" id="view"></div>
 </main>
+<dialog id="devices" aria-labelledby="deviceTitle">
+  <div class="syncTop"><h2 id="deviceTitle">기기 동기화</h2><button id="deviceClose" type="button" aria-label="닫기">×</button></div>
+  <p id="connectionState" role="status" aria-live="polite"></p>
+  <div id="deviceBody"></div>
+</dialog>
 <div id="toast" role="status" aria-live="polite"></div>
 <script>
 window.__EIP_DATA__ = {
@@ -8801,7 +8849,10 @@ window.__EIP_DATA__ = {
 
   var KEYS = { road: 'eip2027.road.v1', wrong: 'eip2027.wrong.v1', hist: 'eip2027.hist.v1', session: 'eip2027.session.v1' };
 
-  function lsGet(k, fallback) {
+  function lsGet(k, fallback){
+    try{return parseSaved(k,localStorage.getItem(k),fallback)}catch{return fallback}
+  }
+  function parseSaved(k,raw,fallback) {
     const obj=x=>x!==null&&typeof x==='object'&&!Array.isArray(x);
     const int=(x,max=8640000000000000,min=0)=>Number.isSafeInteger(x)&&x>=min&&x<=max;
     const title=x=>typeof x==='string'?x.slice(0,150):'학습 기록';
@@ -8813,7 +8864,7 @@ window.__EIP_DATA__ = {
       return {ts:x.ts,n:x.n,correct:x.correct,counts:x.counts,fresh:x.fresh===true};
     }
     try{
-      const raw=localStorage.getItem(k);
+
       if(!raw||raw.length>500000)return fallback;
       const v=JSON.parse(raw);
       if(k===KEYS.hist&&Array.isArray(v))return v.filter(x=>obj(x)&&int(x.ids,QS.length,1)&&int(x.ts)&&int(x.correct,x.ids)).slice(0,6).map(x=>({ts:x.ts,title:title(x.title),ids:x.ids,correct:x.correct,total:formatScore(x.correct,x.ids),judged:x.judged===true,pass:x.pass===true}));
@@ -8868,7 +8919,11 @@ window.__EIP_DATA__ = {
     return fallback;
   }
   function lsSet(k, v) {
-    try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { toast('이 브라우저에서는 학습 기록을 저장할 수 없습니다.'); }
+    try {
+      const before=lsGet(k,null);
+      localStorage.setItem(k,JSON.stringify(v));
+      if(deviceSync)deviceSync.changed(k,before);
+    } catch (e) { toast('이 브라우저에서는 학습 기록을 저장할 수 없습니다.'); }
   }
   function esc(s) {
     return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) {
@@ -9181,8 +9236,8 @@ window.__EIP_DATA__ = {
         <div class="endbar">${action}<button class="btn finish" data-act="check-day" data-d="${d}" aria-pressed="${done}">${done?'✓ 완료 표시 취소':'✓ 오늘 학습 완료'}</button></div>
       </section>
       ${courseStats()}${studyPanel()}${suggest()}${courseIntro()}
-<details class="guide admin"><summary>진도 및 저장 설정</summary><div class="guidebody"><p>${roadState.startDate?'시작일 '+esc(roadState.startDate)+' · ':''}진도와 답안은 지금 쓰는 브라우저에만 저장됩니다. 기록을 유지하려면 같은 기기에서 같은 주소로 접속하세요. 사이트 데이터를 지우면 기록도 사라집니다.</p><button class="btn sm danger" data-act="reset-road">진도 표시 초기화</button></div></details>
-      <p class="footnote">30일 · 36시간　/　연습 160문항 · 자체 모의고사 3회<br>학습 기록은 현재 브라우저에 저장됩니다.</p>
+<details class="guide admin"><summary>진도 및 저장 설정</summary><div class="guidebody"><p>${roadState.startDate?'시작일 '+esc(roadState.startDate)+' · ':''}기본 기록은 현재 브라우저에 저장됩니다. 상단 동기화 메뉴에서 PC와 휴대폰을 연결하면 두 기기에 자동 반영됩니다. 연결 코드를 따로 보관하세요. 연결 중 진도를 초기화하면 다른 기기에도 반영됩니다.</p><button class="btn sm danger" data-act="reset-road">진도 표시 초기화</button></div></details>
+      <p class="footnote">30일 · 36시간　/　연습 160문항 · 자체 모의고사 3회<br>상단 동기화 메뉴에서 PC와 휴대폰의 기록을 연결할 수 있습니다.</p>
     </article></div>`;
   }
   function bookArt(){
@@ -9701,7 +9756,7 @@ window.__EIP_DATA__ = {
     }
 
   if (act === 'reset-road') {
-      if (confirm('30일 진도 체크를 모두 지울까요? 오답노트는 그대로 남습니다.')) {
+      if (confirm('30일 진도 체크를 모두 지울까요? 연결된 다른 기기에도 반영됩니다. 오답노트는 그대로 남습니다.')) {
         roadState.done = [];roadState.startDate="";current=0;
         lsSet(KEYS.road, roadState);
         render();
@@ -9823,7 +9878,7 @@ window.__EIP_DATA__ = {
       return;
     }
     if (act === 'clear-wrong') {
-      if (confirm('오답노트를 모두 지울까요? 되돌릴 수 없습니다.')) { wrongState = {}; lsSet(KEYS.wrong, wrongState); render(); toast('오답노트를 비웠어요'); }
+      if (confirm('오답노트를 모두 지울까요? 연결된 다른 기기에서도 지워집니다. 되돌릴 수 없습니다.')) { wrongState = {}; lsSet(KEYS.wrong, wrongState); render(); toast('오답노트를 비웠어요'); }
       return;
     }
   });
@@ -9837,6 +9892,7 @@ window.__EIP_DATA__ = {
 
   document.addEventListener('keydown', function (e) {
     if(e.target.id==='response'&&e.key==='Enter'&&!e.isComposing){e.preventDefault();$('#view [data-act=verify]').click();return;}
+    if ($("#devices").open) return;
     if (!exam || tab !== 'cbt' || cbtView !== 'exam') return;
     var tag = (e.target && e.target.tagName) || '';
     if (tag === 'INPUT' || tag === 'SELECT' || tag === 'TEXTAREA') return;
@@ -9854,6 +9910,389 @@ window.__EIP_DATA__ = {
   document.querySelectorAll('.tabbtn').forEach(function (b) {
     b.addEventListener('click', function () { route(b.getAttribute('data-tab')); });
   });
+function setupSync(){
+    const ENDPOINT='https://zrypgtnldejwbrwvvgkx.supabase.co/rest/v1/rpc/eip_sync_v1', PUBLIC_KEY='sb_publishable_cSnHyDpPV-RuoKFnhwT_RQ_S3RzvCW9';
+    const STORE='eip2027.devices.v1',alphabet='ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+    const dialog=$('#devices'),panel=$('#deviceBody'),button=$('#deviceButton'),indicator=$('#deviceLabel');
+    const all=[KEYS.road,KEYS.wrong,KEYS.hist,logKey,KEYS.session];
+    const blank=()=>({answers:{},flags:{},days:{},full:{},splits:{A:{},B:{}},first:{}});
+    const defaults=k=>k===KEYS.road?{done:[],startDate:''}:k===KEYS.hist?[]:k===KEYS.session?null:k===logKey?blank():{};
+    const same=(x,y)=>JSON.stringify(x)===JSON.stringify(y);
+    const normalize=s=>s.toUpperCase().replace(/[-\s]/g,'');
+    const valid=s=>typeof s==='string'&&s.length===24&&[...s].every(x=>alphabet.includes(x));
+    const formatted=s=>s.match(/.{4}/g).join('-');
+    const newCode=()=>Array.from(crypto.getRandomValues(new Uint8Array(24)),n=>alphabet[n&31]).join('');
+    const utf=s=>new TextEncoder().encode(s);
+    function bytesTo64(buf){
+      let s='';for(let i=0;i<buf.length;i+=16384)s+=String.fromCharCode(...buf.subarray(i,i+16384));
+      return btoa(s);
+    }
+    async function keys(code){
+      const seed=await crypto.subtle.importKey('raw',utf(code),'HKDF',false,['deriveBits','deriveKey']);
+      const params=purpose=>({name:'HKDF',hash:'SHA-256',salt:utf('eip-2027:sync:v1'),info:utf(purpose)});
+      const token=new Uint8Array(await crypto.subtle.deriveBits(params('api'),seed,256));
+      const key=await crypto.subtle.deriveKey(params('content'),seed,{name:'AES-GCM',length:256},false,['encrypt','decrypt']);
+      return {key,credential:Array.from(token,b=>b.toString(16).padStart(2,'0')).join('')};
+    }
+    const crypt=(iv,v)=>({name:'AES-GCM',iv,additionalData:utf('eip:v1:'+v)});
+    async function seal(key,rows,v){
+      const iv=crypto.getRandomValues(new Uint8Array(12));
+      const data=await crypto.subtle.encrypt(crypt(iv,v),key,utf(JSON.stringify({schema:1,rows})));
+      const buf=new Uint8Array(12+data.byteLength);buf.set(iv);buf.set(new Uint8Array(data),12);
+      return bytesTo64(buf);
+    }
+    async function unseal(key,res){
+      if(!Number.isSafeInteger(res.v)||res.v<1||typeof res.data!=='string'||res.data.length>220000)throw Error('unknown');
+      try{
+        const b=Uint8Array.from(atob(res.data),c=>c.charCodeAt(0));
+        const plain=await crypto.subtle.decrypt(crypt(b.subarray(0,12),res.v),key,b.subarray(12));
+        const data=JSON.parse(new TextDecoder().decode(plain));
+        if(data.schema!==1||!validRows(data.rows))throw Error();
+        return data.rows;
+      }catch{throw Error('damaged')}
+    }
+    async function call(auth,op,seen,ciphertext=null){
+      const signal=new AbortController(),timeout=setTimeout(()=>signal.abort(),13500);
+      const body=JSON.stringify({credential:auth.credential,op,seen,ciphertext});
+      try{
+        const response=await fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json',apikey:PUBLIC_KEY},
+          body,credentials:'omit',referrerPolicy:'no-referrer',cache:'no-store',redirect:'error',keepalive:body.length<60000,signal:signal.signal});
+        if(!response.ok)throw Error('server');
+        const r=await response.json();
+        if(!r||!['ok','same','data','missing','conflict'].includes(r.status))throw Error(r?.status==='busy'?'busy':'server');
+        return r;
+      }finally{clearTimeout(timeout)}
+    }
+    function validateKey(k){
+      const [area,id,part]=k.split(':');
+      if(area==='done'||area==='days')return k===area+':'+id&&String(+id)===id&&!!ROAD[Number(id)-1];
+      if(['wrong','answers','flags'].includes(area))return k===area+':'+id&&!!byId[id];
+      if(area==='split')return /^split:[AB]:[12]$/.test(k);
+      return /^(start|session|full:[ABC]|hist:\d{1,16})$/.test(k);
+    }
+    function validRows(rows){
+      if(!rows||typeof rows!=='object'||Array.isArray(rows)||Object.keys(rows).length>1400)return false;
+      return Object.entries(rows).every(([k,a])=>validateKey(k)&&Array.isArray(a)&&a.length===2&&Number.isSafeInteger(a[0])&&a[0]>0&&a[0]<8640000000000000);
+    }
+    function flatten(k,x){
+      const f={};
+      if(k===KEYS.road){
+        if(x.startDate)f.start=x.startDate;
+        for(const d of x.done)f['done:'+d]=true;
+      }else if(k===KEYS.session){
+        if(x)f.session=x;
+      }else if(k===KEYS.hist){
+        for(const item of x)f['hist:'+item.ts]=item;
+      }else if(k===KEYS.wrong){
+        for(const id of Object.keys(x))f['wrong:'+id]=x[id];
+      }else if(k===logKey){
+        for(const a of ['answers','flags','days','full'])for(const [id,y] of Object.entries(x[a]))f[a+':'+id]=y;
+        for(const b of ['A','B'])for(const [half,y] of Object.entries(x.splits[b]))f['split:'+b+':'+half]=y;
+      }
+      return f;
+    }
+    function localRows(){
+      const rows={};
+      for(const k of all)for(const [id,value] of Object.entries(flatten(k,lsGet(k,defaults(k))))){
+        const ts=value?.ts;
+        rows[id]=[Number.isSafeInteger(ts)&&ts>0?ts:1,value];
+      }
+      return rows;
+    }
+    // A null value is an explicit removal. It must survive offline devices joining later.
+    function merge(a,b){
+      const rows={...a};
+      for(const [k,entry] of Object.entries(b)){
+        const previous=rows[k];
+        if(!previous||entry[0]>previous[0]||(entry[0]===previous[0]&&entry[0]>1&&JSON.stringify(entry[1])>JSON.stringify(previous[1])))rows[k]=entry;
+      }
+      const history=Object.keys(rows).filter(k=>k.startsWith('hist:')).sort((x,y)=>Number(y.slice(5))-Number(x.slice(5)));
+      for(const k of history.slice(6))delete rows[k];
+      return rows;
+    }
+    function unpack(rows){
+      const road=defaults(KEYS.road),stats=blank(),wrong={},history=[];let session=null;
+      for(const [k,[t,x]] of Object.entries(rows)){
+        if(x===null)continue;
+        const [area,id,part]=k.split(':');
+        if(k==='start')road.startDate=x;
+        else if(area==='done'&&x===true)road.done.push(Number(id));
+        else if(area==='wrong')wrong[id]=x;
+        else if(area==='hist')history.push(x);
+        else if(area==='split')stats.splits[id][part]=x;
+        else if(k==='session')session=x;
+        else if(['answers','flags','days','full'].includes(area))stats[area][id]=x;
+      }
+      road.done.sort((a,b)=>a-b);history.sort((a,b)=>b.ts-a.ts);
+      const values=[road,wrong,history,stats,session];
+      return Object.fromEntries(all.map((k,i)=>[k,parseSaved(k,JSON.stringify(values[i]),defaults(k))]));
+    }
+    function hydrate(rows){
+      const values=unpack(rows);
+      let changed=false,changedSession=false;
+      for(const k of all){
+        if(!same(lsGet(k,defaults(k)),values[k])){
+          localStorage.setItem(k,JSON.stringify(values[k]));changed=true;
+          if(k===KEYS.session)changedSession=true;
+        }
+      }
+      if(!changed)return;
+      if(changedSession){
+        memSession=null;
+        if(exam){
+          clearInterval(tick);exam=null;cbtView='home';
+          toast('다른 기기의 최신 풀이가 도착했습니다. 이어서 풀기를 눌러 주세요.');
+        }
+      }
+      roadState=values[KEYS.road];wrongState=values[KEYS.wrong];histState=values[KEYS.hist];
+      Object.assign(study,values[logKey]);
+      if(!exam){
+        if(tab==='road'&&$('#response')?.value||tab==='notes'||tab==='cbt'&&cbtView!=='home'){updateTop();return}
+        const opened=Array.from(document.querySelectorAll('#view details'),el=>el.open);
+        const dayBefore=$('.lesson')?.id;
+        render();
+        if(dayBefore&&dayBefore===$('.lesson')?.id)document.querySelectorAll('#view details').forEach((el,i)=>{if(i<opened.length)el.open=opened[i]});
+      }
+    }
+    let state=null,auth=null,busy=false,manual=false,queued=false,timerID=0,failed=false,message='';
+    function readState(){
+      const raw=localStorage.getItem(STORE);if(!raw)return null;
+      const item=JSON.parse(raw);
+      if(!valid(item?.code)||!Number.isSafeInteger(item.v)||item.v<1||!validRows(item.rows))throw Error('damaged');
+      return item;
+    }
+    function persist(item){
+      try{localStorage.setItem(STORE,JSON.stringify(item));state=item}
+      catch{throw Error('space')}
+    }
+    function show(text,bad=false){
+      message=text;failed=bad;
+      const label=bad?'확인 필요':state?(state.dirty?'저장 중':'연결됨'):'동기화';
+      indicator.textContent=label;
+      button.dataset.status=bad?'bad':state?(state.dirty?'pending':'ok'):'off';
+      button.setAttribute('aria-label','기기 동기화 · '+label);
+      button.title=text||'기기 동기화';
+      if($('#connectionState'))$('#connectionState').textContent=text;
+      if($('#devices'))$('#devices').classList.toggle('issue',bad);
+    }
+    const errorText=e=>({
+      missing:'연결할 기록이 없습니다. 원래 기기의 연결 코드를 다시 확인하세요.',
+      busy:'지금은 새 연결을 만들 수 없습니다. 잠시 후 다시 시도하세요.',
+      damaged:'저장 기록을 확인할 수 없습니다. 기기의 기존 기록은 그대로 둡니다.',
+      space:'기기 저장 공간이 부족하거나 브라우저가 저장을 허용하지 않습니다.',
+      server:'동기화 서버에 연결하지 못했습니다. 인터넷 연결을 확인하세요.',
+      conflict:'다른 기기의 변경이 있습니다. 동기화 후 다시 시도하세요.',
+      unsupported:'최신 Safari 또는 Chrome에서 HTTPS 주소로 열어 주세요.',
+      saved:'두 기기 모두 저장된 시험이 있어 연결을 취소했습니다. 한 기기에서 제출 후 다시 연결하세요.'
+    }[e?.message]||'인터넷 연결을 확인하세요. 기록은 이 기기에 남습니다.');
+    function ready(){
+      if(!crypto?.subtle||!window.isSecureContext)throw Error('unsupported');
+      try{localStorage.setItem(STORE+'.test','1');localStorage.removeItem(STORE+'.test')}catch{throw Error('space')}
+    }
+    function synced(){
+      const label=new Date().toLocaleTimeString('ko-KR',{hour:'2-digit',minute:'2-digit',second:'2-digit'});
+      show('자동 동기화 켜짐 · '+label+' 확인');
+    }
+    function changed(k,oldValue){
+      if(!state||!all.includes(k))return;
+      try{
+        const latest=readState();
+        if(!latest||latest.code!==state.code){state=latest;auth=null;refresh();return}
+        const prev=flatten(k,oldValue??defaults(k)),after=flatten(k,lsGet(k,defaults(k)));
+        const rows={...latest.rows};let updated=false;
+        for(const id of new Set([...Object.keys(prev),...Object.keys(after)])){
+          if(same(prev[id],after[id])||id.startsWith('hist:')&&!after[id])continue;
+          rows[id]=[Math.max(Date.now(),(rows[id]?.[0]||0)+1),after[id]??null];updated=true;
+        }
+        if(!updated)return;
+        persist({...latest,rows:merge(rows,{}),dirty:true});
+        show(navigator.onLine?'변경한 내용을 저장 중입니다.':'오프라인 · 인터넷이 연결되면 자동으로 보냅니다.',!navigator.onLine);
+        schedule(360);
+      }catch(e){show(errorText(e),true)}
+    }
+    function schedule(ms=0){
+      clearTimeout(timerID);
+      if(state)timerID=setTimeout(sync,ms);
+    }
+    async function sync(){
+      if(!state)return;
+      if(busy||manual){queued=true;return}
+      if(!navigator.onLine){show('오프라인 · 연결되면 자동으로 동기화합니다.',true);return}
+      busy=true;queued=false;
+      const code=state.code;
+      try{
+        const pair=auth||await keys(code);if(state?.code!==code)return;auth=pair;
+        for(let i=0;i<5;i++){
+          const pending=state;
+          if(pending?.code!==code)return;
+          const remote=await call(pair,'read',pending.v);
+          if(state?.code!==code)return;
+          if(remote.status==='missing')throw Error('missing');
+          if(remote.status==='data'){
+            const cloud=await unseal(pair.key,remote);
+            if(state?.code!==code)return;
+            if(remote.v<pending.v)throw Error('damaged');
+            const rows=merge(cloud,state.rows);
+            const dirty=Object.keys(rows).length!==Object.keys(cloud).length||Object.keys(rows).some(k=>!same(rows[k],cloud[k]));
+            persist({code,rows,v:remote.v,dirty});
+            hydrate(rows);
+          }else if(remote.status!=='same')throw Error('server');
+          if(!state.dirty){synced();return}
+          const push=state,body=await seal(pair.key,push.rows,push.v+1);
+          if(state?.code!==code)return;
+          const reply=await call(pair,'write',push.v,body);
+          if(state?.code!==code)return;
+          if(reply.status==='conflict')continue;
+          if(reply.status!=='ok'||reply.v!==push.v+1)throw Error('server');
+          persist({...state,v:reply.v,dirty:state.rows!==push.rows});
+          if(!state.dirty){synced();return}
+        }
+        queued=true;
+      }catch(e){
+        if(state?.code===code)show(errorText(e)+(state.dirty?' · 전송 대기 중':''),true);
+      }finally{
+        busy=false;
+        if(queued){queued=false;schedule(400)}
+      }
+    }
+    async function link(code,create){
+      ready();
+      const pair=await keys(code);
+      let rows=localRows(),rev=1,dirty=false;
+      if(create){
+        const r=await call(pair,'create',0,await seal(pair.key,rows,1));
+        if(r.status!=='ok'||r.v!==1)throw Error('conflict');
+      }else{
+        const r=await call(pair,'read',0);
+        if(r.status!=='data')throw Error(r.status==='missing'?'missing':'server');
+        const remote=await unseal(pair.key,r);
+        if(remote.session?.[1]&&rows.session?.[1]&&!same(remote.session[1],rows.session[1]))throw Error('saved');
+        if(!remote.session?.[1]&&rows.session?.[1])rows.session[0]=Math.max(Date.now(),(remote.session?.[0]||0)+1);
+        rows=merge(remote,rows);
+        rev=r.v;dirty=!same(rows,remote);
+      }
+      persist({code,rows,v:rev,dirty});auth=pair;
+      hydrate(rows);
+      if(dirty){show('기존 기록을 합쳐 저장 중입니다.');schedule(0)}else synced();
+      refresh(create);
+    }
+    function unlink(){
+      localStorage.removeItem(STORE);clearTimeout(timerID);
+      state=null;auth=null;queued=false;show('이 기기의 연결을 해제했습니다.');refresh();
+    }
+    function refresh(reveal=false){
+      if(!dialog.open)return;
+      panel.innerHTML=state?`
+        <p class="syncIntro">진도와 제출 결과를 자동으로 맞춥니다. 시험 중 기기를 바꿀 때는 <b>×</b>로 저장하고 다른 기기에서 이어서 풀어 주세요.</p>
+        <div class="pairZone"><h3>다른 기기 추가</h3>
+        <p>다른 기기에서도 이 사이트를 열고 <b>동기화 → 연결 코드 입력</b>에 같은 코드를 입력하세요.</p>
+        <button class="btn" data-sync="reveal">내 연결 코드 보기</button>
+        <div id="codeZone" hidden><output id="secretCode" translate="no"></output>
+        <div class="syncActions"><button class="btn" data-sync="hide">가리기</button><button class="btn primary" data-sync="copy">코드 복사</button></div></div>
+        <small>코드를 아는 사람은 기록을 읽고 변경할 수 있습니다. 본인 기기에서만 사용하세요. 모든 기기에서 코드를 잃어버리면 복구할 수 없습니다.</small></div>
+        <button class="btn primary syncWide" data-sync="refresh">지금 동기화</button>
+        <details class="manage"><summary>연결 관리</summary><p>연결을 끊어도 이 브라우저에 남은 학습 기록은 유지됩니다. 공용 기기에서는 사용하지 마세요.</p>
+        <div class="syncActions"><button class="btn" data-sync="unlink">이 기기 연결 해제</button><button class="btn danger" data-sync="erase">서버 기록 삭제</button></div></details>`:`
+        <p class="syncIntro">PC와 휴대폰의 진도, 오답, 별표, 시험 결과와 저장된 풀이를 함께 관리하세요.</p>
+        <div class="pairZone"><h3>처음 연결하는 기기</h3>
+        <p>먼저 한 기기에서만 코드를 만드세요.</p>
+        <button class="btn primary syncWide" data-sync="create">새 연결 코드 만들기</button></div>
+        <div class="pairZone"><label for="joinCode">연결 코드 입력</label>
+        <p>다른 기기에서 만든 코드를 입력하면 두 기기의 기록을 합칩니다. 같은 항목은 연결된 기록을 우선합니다.</p>
+        <input id="joinCode" type="password" maxlength="60" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="영문과 숫자 24자리" enterkeyhint="go">
+        <button class="btn syncWide" data-sync="join">이 기기 연결하기</button></div>
+        <small>연결을 선택하면 기록을 브라우저에서 암호화해 서울의 Supabase에 저장합니다. 글자 크기와 주관식 입력은 기기에만 남습니다.</small>
+        <button class="syncTest" data-sync="test">서버 연결 확인</button>`;
+      if(reveal)showCode();
+    }
+    function showCode(){
+      if(!state)return;
+      $('#secretCode').textContent=formatted(state.code);
+      $('#codeZone').hidden=false;panel.querySelector('[data-sync="reveal"]').hidden=true;
+    }
+    function hideCode(){
+      if(!$('#secretCode'))return;
+      $('#secretCode').textContent='';$('#codeZone').hidden=true;panel.querySelector('[data-sync="reveal"]').hidden=false;
+    }
+    function lockUI(value){
+      for(const el of panel.querySelectorAll('button,input'))el.disabled=value;
+      $('#deviceClose').disabled=value;
+    }
+    async function action(type){
+      if(manual)return;
+      if(type==='reveal')return showCode();
+      if(type==='hide')return hideCode();
+      if(type==='copy'){
+        try{await navigator.clipboard.writeText(formatted(state.code));show('복사했습니다. 본인 기기에만 입력하세요.')}
+        catch{show('코드를 길게 눌러 복사하세요.')}
+        return;
+      }
+      if(type==='refresh'){show('최신 기록을 확인 중입니다.');await sync();return}
+      if(type==='unlink'&&state){
+        if(confirm((state.dirty?'아직 전송하지 않은 기록이 있습니다. ':'')+'연결을 끊을까요? 다시 연결하려면 같은 코드가 필요합니다.'))unlink();
+        return;
+      }
+      if(type==='erase'&&state){
+        if(busy||state.dirty){show('동기화가 끝나면 다시 시도하세요.');return}
+        if(!confirm('서버의 암호화된 기록을 영구 삭제하고 모든 기기의 연결을 종료할까요? 각 기기 안의 기록은 남습니다.'))return;
+      }
+      if(exam){show('시험에서 ×를 눌러 저장한 다음 연결해 주세요.',true);return}
+      manual=true;lockUI(true);show('연결을 확인하고 있습니다.');
+      try{
+        ready();
+        if(type==='erase'&&state){
+          const r=await call(auth||await keys(state.code),'erase',state.v);
+          if(!['ok','missing'].includes(r.status))throw Error('conflict');
+          unlink();show('서버 기록이 삭제되었습니다. 이 기기의 학습 기록은 유지됩니다.');
+        }else if(type==='test'&&!state){
+          const pair=await keys(newCode());
+          const r=await call(pair,'read',0);
+          if(r.status!=='missing')throw Error('server');
+          show('연결 가능 · 브라우저 암호화와 서버 연결을 확인했습니다.');
+        }else if(type==='create'&&!state)await link(newCode(),true);
+        else if(type==='join'&&!state){
+          const code=normalize($('#joinCode').value);
+          if(!valid(code)){show('연결 코드 24자리를 다시 확인하세요.',true);return}
+          await link(code,false);
+        }
+      }catch(e){show(errorText(e),true)}
+      finally{manual=false;lockUI(false);if(queued){queued=false;schedule(0)}}
+    }
+    button.addEventListener('click',()=>{
+      dialog.showModal();refresh();show(message||'이 기기에만 저장 중입니다.',failed);
+    });
+    $('#deviceClose').addEventListener('click',()=>dialog.close());
+    dialog.addEventListener('cancel',e=>{if(manual)e.preventDefault()});
+    dialog.addEventListener('close',()=>{panel.replaceChildren();if(!state)show('')});
+    panel.addEventListener('click',e=>{const el=e.target.closest('[data-sync]');if(el)action(el.dataset.sync)});
+    panel.addEventListener('keydown',e=>{if(e.target.id==='joinCode'&&e.key==='Enter'&&!e.isComposing){e.preventDefault();action('join')}});
+    window.addEventListener('storage',e=>{
+      if(e.key!==STORE&&e.key!==null)return;
+      try{
+        const next=readState();if(next?.code!==state?.code){auth=null;dialog.close()}
+        state=next;
+        if(!next){show('현재 기기에만 저장합니다.');return}
+        if(!exam){roadState=lsGet(KEYS.road,defaults(KEYS.road));wrongState=lsGet(KEYS.wrong,{});histState=lsGet(KEYS.hist,[]);Object.assign(study,lsGet(logKey,blank()));memSession=null;if(!$('#response')?.value&&tab!=='notes')render()}
+        if(state.dirty)show('다른 탭에서 저장 중입니다.');else synced();
+      }catch(e){show(errorText(e),true)}
+    });
+    window.addEventListener('online',()=>schedule());
+    window.addEventListener('focus',()=>schedule(100));
+    window.addEventListener('pageshow',()=>schedule(100));
+    document.addEventListener('visibilitychange',()=>{
+      if(document.hidden){hideCode();if(state?.dirty)sync()}
+      else schedule();
+    });
+    window.addEventListener('pagehide',()=>{hideCode();if(state?.dirty)sync()});
+    setInterval(()=>{if(state&&!document.hidden&&!busy&&!manual)sync()},20000);
+    try{
+      state=readState();
+      if(state){show('동기화 확인 중');schedule()}
+    }catch(e){show(errorText(e),true)}
+    return {changed};
+}
+
+  const deviceSync=setupSync();
   var sv = lsGet(KEYS.session, null);
   if (sv && sv.ids && sv.ids.length) exam = null; /* resumed only on request */
   render();
